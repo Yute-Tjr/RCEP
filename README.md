@@ -34,9 +34,11 @@
 本项目应用引力模型，基于经济规模、距离和其他促进/阻碍因素解释贸易流 ($Y_{jt}$)。
 
 **回归公式：**
-$$
-\ln(Y_{jt}) = \beta_0 + \beta_1 \ln(GDP_i \times GDP_j) + \beta_2 \ln(DIST_{ij}) + \beta_3 \ln(POP_{jt}) + \beta_4 EFW_{jt} + \beta_5 WGI_{jt} + \beta_6 ASEAN_j + \beta_7 IncomeLevel_{jt}
-$$
+
+```math
+ln(Y_{jt}) = \beta_0 + \beta_1 ln(GDP_i \times GDP_j) + \beta_2 ln(DIST_{ij}) + \beta_3 ln(POP_{jt}) + \beta_4 EFW_{jt} + \beta_5 WGI_{jt} + \beta_6 ASEAN_j + \beta_7 IncomeLevel_{jt}
+```
+
 
 其中：
 *   $Y_{jt}$: 贸易额（中国对伙伴国 $j$ 在时间 $t$ 的出口）
@@ -99,9 +101,11 @@ The analysis integrates the following data points for RCEP countries:
 The project applies a Gravity Model to explain trade flows ($Y_{jt}$) based on economic size, distance, and other facilitators/barriers.
 
 **Regression Formula Used:**
-$$
-\ln(Y_{jt}) = \beta_0 + \beta_1 \ln(GDP_i \times GDP_j) + \beta_2 \ln(DIST_{ij}) + \beta_3 \ln(POP_{jt}) + \beta_4 EFW_{jt} + \beta_5 WGI_{jt} + \beta_6 ASEAN_j + \beta_7 IncomeLevel_{jt}
-$$
+
+```math
+ln(Y_{jt}) = \beta_0 + \beta_1 ln(GDP_i \times GDP_j) + \beta_2 ln(DIST_{ij}) + \beta_3 ln(POP_{jt}) + \beta_4 EFW_{jt} + \beta_5 WGI_{jt} + \beta_6 ASEAN_j + \beta_7 IncomeLevel_{jt}
+```
+
 
 Where:
 *   $Y_{jt}$: Trade value (China to partner $j$ at time $t$)
