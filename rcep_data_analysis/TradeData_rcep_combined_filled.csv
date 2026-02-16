@@ -1,0 +1,673 @@
+year,product_code,refPeriodId,partnerISO,isOriginalClassification,cifvalue,is_imputed
+2003,1,,Australia,1,2003.0,True
+2003,1,,Brunei Darussalam,1,500.0,True
+2003,1,,Cambodia,1,10950.0,True
+2003,1,2003.0,Indonesia,1,15311.0,False
+2003,1,2003.0,Japan,1,1345648.0,False
+2003,1,2003.0,Lao People's Dem. Rep.,1,7656.0,False
+2003,1,2003.0,Malaysia,1,2184.0,False
+2003,1,2003.0,Myanmar,1,138187.0,False
+2003,1,,New Zealand,1,9740.0,True
+2003,1,,Philippines,1,297238.0,True
+2003,1,2003.0,Rep. of Korea,1,338755.0,False
+2003,1,,Singapore,1,472437.0,True
+2003,1,2003.0,Thailand,1,51532.0,False
+2003,1,,Viet Nam,1,6490728.0,True
+2003,2,2003.0,Australia,2,2565.0,False
+2003,2,2003.0,Brunei Darussalam,2,457444.0,False
+2003,2,,Cambodia,2,23791509.0,True
+2003,2,2003.0,Indonesia,2,1261897.0,False
+2003,2,2003.0,Japan,2,112521981.0,False
+2003,2,,Lao People's Dem. Rep.,2,1957469.0,True
+2003,2,2003.0,Malaysia,2,7004969.0,False
+2003,2,2003.0,Myanmar,2,72797.0,False
+2003,2,2003.0,New Zealand,2,850.0,False
+2003,2,2003.0,Philippines,2,763308.0,False
+2003,2,2003.0,Rep. of Korea,2,5280562.0,False
+2003,2,2003.0,Singapore,2,22044036.0,False
+2003,2,2003.0,Thailand,2,7836.0,False
+2003,2,2003.0,Viet Nam,2,668629.0,False
+2003,3,2003.0,Australia,3,28606189.0,False
+2003,3,2003.0,Brunei Darussalam,3,496.0,False
+2003,3,,Cambodia,3,708969.0,True
+2003,3,2003.0,Indonesia,3,16194394.0,False
+2003,3,2003.0,Japan,3,1050762708.0,False
+2003,3,2003.0,Lao People's Dem. Rep.,3,1157.0,False
+2003,3,2003.0,Malaysia,3,28442529.0,False
+2003,3,2003.0,Myanmar,3,27.0,False
+2003,3,2003.0,New Zealand,3,2625688.0,False
+2003,3,2003.0,Philippines,3,23639034.0,False
+2003,3,2003.0,Rep. of Korea,3,691384217.0,False
+2003,3,2003.0,Singapore,3,15779138.0,False
+2003,3,2003.0,Thailand,3,12726831.0,False
+2003,3,2003.0,Viet Nam,3,17693393.0,False
+2003,4,2003.0,Australia,4,3122203.0,False
+2003,4,2003.0,Brunei Darussalam,4,86890.0,False
+2003,4,2003.0,Cambodia,4,12588.0,False
+2003,4,2003.0,Indonesia,4,697524.0,False
+2003,4,2003.0,Japan,4,61036384.0,False
+2003,4,,Lao People's Dem. Rep.,4,45467.0,True
+2003,4,2003.0,Malaysia,4,8979297.0,False
+2003,4,2003.0,Myanmar,4,4159065.0,False
+2003,4,2003.0,New Zealand,4,8100.0,False
+2003,4,2003.0,Philippines,4,271869.0,False
+2003,4,2003.0,Rep. of Korea,4,3584287.0,False
+2003,4,2003.0,Singapore,4,4659389.0,False
+2003,4,2003.0,Thailand,4,435755.0,False
+2003,4,2003.0,Viet Nam,4,1247321.0,False
+2003,5,2003.0,Australia,5,1863544.0,False
+2003,5,,Brunei Darussalam,5,0.0,True
+2003,5,,Cambodia,5,22359766.0,True
+2003,5,2003.0,Indonesia,5,3071616.0,False
+2003,5,2003.0,Japan,5,119490011.0,False
+2003,5,,Lao People's Dem. Rep.,5,52625.0,True
+2003,5,2003.0,Malaysia,5,994766.0,False
+2003,5,2003.0,Myanmar,5,139685.0,False
+2003,5,2003.0,New Zealand,5,290061.0,False
+2003,5,2003.0,Philippines,5,52040.0,False
+2003,5,2003.0,Rep. of Korea,5,19389522.0,False
+2003,5,2003.0,Singapore,5,178518.0,False
+2003,5,2003.0,Thailand,5,11662931.0,False
+2003,5,2003.0,Viet Nam,5,3376417.0,False
+2003,6,2003.0,Australia,6,349657.0,False
+2003,6,2003.0,Brunei Darussalam,6,5610.0,False
+2003,6,,Cambodia,6,1241097.0,True
+2003,6,2003.0,Indonesia,6,99886.0,False
+2003,6,2003.0,Japan,6,13315988.0,False
+2003,6,2003.0,Lao People's Dem. Rep.,6,49.0,False
+2003,6,2003.0,Malaysia,6,671503.0,False
+2003,6,2003.0,Myanmar,6,17722.0,False
+2003,6,2003.0,New Zealand,6,22490.0,False
+2003,6,2003.0,Philippines,6,43373.0,False
+2003,6,2003.0,Rep. of Korea,6,1821819.0,False
+2003,6,2003.0,Singapore,6,915735.0,False
+2003,6,2003.0,Thailand,6,398642.0,False
+2003,6,2003.0,Viet Nam,6,372846.0,False
+2003,7,2003.0,Australia,7,11606153.0,False
+2003,7,2003.0,Brunei Darussalam,7,508533.0,False
+2003,7,2003.0,Cambodia,7,665738.0,False
+2003,7,2003.0,Indonesia,7,76283439.0,False
+2003,7,2003.0,Japan,7,831084104.0,False
+2003,7,2003.0,Lao People's Dem. Rep.,7,2175.0,False
+2003,7,2003.0,Malaysia,7,81040762.0,False
+2003,7,2003.0,Myanmar,7,4469775.0,False
+2003,7,2003.0,New Zealand,7,1637544.0,False
+2003,7,2003.0,Philippines,7,30318147.0,False
+2003,7,2003.0,Rep. of Korea,7,158349051.0,False
+2003,7,2003.0,Singapore,7,21221874.0,False
+2003,7,2003.0,Thailand,7,15959833.0,False
+2003,7,2003.0,Viet Nam,7,39529995.0,False
+2003,8,2003.0,Australia,8,8145586.0,False
+2003,8,2003.0,Brunei Darussalam,8,267695.0,False
+2003,8,2003.0,Cambodia,8,52736.0,False
+2003,8,2003.0,Indonesia,8,40071831.0,False
+2003,8,2003.0,Japan,8,138054609.0,False
+2003,8,2003.0,Lao People's Dem. Rep.,8,352541.0,False
+2003,8,2003.0,Malaysia,8,48341682.0,False
+2003,8,2003.0,Myanmar,8,6487422.0,False
+2003,8,2003.0,New Zealand,8,1682939.0,False
+2003,8,2003.0,Philippines,8,32623479.0,False
+2003,8,2003.0,Rep. of Korea,8,23511440.0,False
+2003,8,2003.0,Singapore,8,31837940.0,False
+2003,8,2003.0,Thailand,8,27968046.0,False
+2003,8,2003.0,Viet Nam,8,46154891.0,False
+2003,9,2003.0,Australia,9,1316879.0,False
+2003,9,2003.0,Brunei Darussalam,9,213756.0,False
+2003,9,2003.0,Cambodia,9,7020.0,False
+2003,9,2003.0,Indonesia,9,10160075.0,False
+2003,9,2003.0,Japan,9,122367205.0,False
+2003,9,2003.0,Lao People's Dem. Rep.,9,267130.0,False
+2003,9,2003.0,Malaysia,9,32097810.0,False
+2003,9,2003.0,Myanmar,9,2068372.0,False
+2003,9,2003.0,New Zealand,9,207443.0,False
+2003,9,2003.0,Philippines,9,1410513.0,False
+2003,9,2003.0,Rep. of Korea,9,29637776.0,False
+2003,9,2003.0,Singapore,9,9413377.0,False
+2003,9,2003.0,Thailand,9,1745445.0,False
+2003,9,2003.0,Viet Nam,9,2982147.0,False
+2003,10,2003.0,Australia,10,1186086.0,False
+2003,10,2003.0,Brunei Darussalam,10,5746.0,False
+2003,10,,Cambodia,10,0.0,True
+2003,10,2003.0,Indonesia,10,214375927.0,False
+2003,10,2003.0,Japan,10,210539707.0,False
+2003,10,,Lao People's Dem. Rep.,10,0.0,True
+2003,10,2003.0,Malaysia,10,263227783.0,False
+2003,10,2003.0,Myanmar,10,2455765.0,False
+2003,10,2003.0,New Zealand,10,1296085.0,False
+2003,10,2003.0,Philippines,10,80961435.0,False
+2003,10,2003.0,Rep. of Korea,10,995514878.0,False
+2003,10,2003.0,Singapore,10,1632438.0,False
+2003,10,2003.0,Thailand,10,2610357.0,False
+2003,10,2003.0,Viet Nam,10,83805288.0,False
+2003,11,2003.0,Australia,11,1606505.0,False
+2003,11,,Brunei Darussalam,11,0.0,True
+2003,11,2003.0,Cambodia,11,63975.0,False
+2003,11,2003.0,Indonesia,11,17435294.0,False
+2003,11,2003.0,Japan,11,13379284.0,False
+2003,11,2003.0,Lao People's Dem. Rep.,11,2900.0,False
+2003,11,2003.0,Malaysia,11,3156124.0,False
+2003,11,2003.0,Myanmar,11,700467.0,False
+2003,11,2003.0,New Zealand,11,25855.0,False
+2003,11,2003.0,Philippines,11,6250842.0,False
+2003,11,2003.0,Rep. of Korea,11,24233884.0,False
+2003,11,2003.0,Singapore,11,1175508.0,False
+2003,11,2003.0,Thailand,11,2232683.0,False
+2003,11,2003.0,Viet Nam,11,2989021.0,False
+2003,12,2003.0,Australia,12,6553547.0,False
+2003,12,2003.0,Brunei Darussalam,12,27879.0,False
+2003,12,2003.0,Cambodia,12,26608.0,False
+2003,12,2003.0,Indonesia,12,15552713.0,False
+2003,12,2003.0,Japan,12,296374581.0,False
+2003,12,2003.0,Lao People's Dem. Rep.,12,14122.0,False
+2003,12,2003.0,Malaysia,12,14511813.0,False
+2003,12,2003.0,Myanmar,12,1760269.0,False
+2003,12,2003.0,New Zealand,12,1166540.0,False
+2003,12,2003.0,Philippines,12,29550528.0,False
+2003,12,2003.0,Rep. of Korea,12,141934835.0,False
+2003,12,2003.0,Singapore,12,13204515.0,False
+2003,12,2003.0,Thailand,12,6503773.0,False
+2003,12,2003.0,Viet Nam,12,32420973.0,False
+2003,13,2003.0,Australia,13,660730.0,False
+2003,13,2003.0,Brunei Darussalam,13,6317.0,False
+2003,13,,Cambodia,13,930773.0,True
+2003,13,2003.0,Indonesia,13,3430205.0,False
+2003,13,2003.0,Japan,13,9311104.0,False
+2003,13,,Lao People's Dem. Rep.,13,9168120.0,True
+2003,13,2003.0,Malaysia,13,3406561.0,False
+2003,13,2003.0,Myanmar,13,4792.0,False
+2003,13,2003.0,New Zealand,13,181097.0,False
+2003,13,2003.0,Philippines,13,356008.0,False
+2003,13,2003.0,Rep. of Korea,13,5407531.0,False
+2003,13,2003.0,Singapore,13,1534610.0,False
+2003,13,2003.0,Thailand,13,1878015.0,False
+2003,13,2003.0,Viet Nam,13,83512.0,False
+2003,14,2003.0,Australia,14,565792.0,False
+2003,14,,Brunei Darussalam,14,94509.0,True
+2003,14,2003.0,Cambodia,14,56.0,False
+2003,14,2003.0,Indonesia,14,33361.0,False
+2003,14,2003.0,Japan,14,18868065.0,False
+2003,14,2003.0,Lao People's Dem. Rep.,14,53.0,False
+2003,14,2003.0,Malaysia,14,349253.0,False
+2003,14,,Myanmar,14,1375.0,True
+2003,14,2003.0,New Zealand,14,186701.0,False
+2003,14,2003.0,Philippines,14,78883.0,False
+2003,14,2003.0,Rep. of Korea,14,2247310.0,False
+2003,14,2003.0,Singapore,14,487923.0,False
+2003,14,2003.0,Thailand,14,314583.0,False
+2003,14,2003.0,Viet Nam,14,347968.0,False
+2003,15,2003.0,Australia,15,1725290.0,False
+2003,15,2003.0,Brunei Darussalam,15,1026.0,False
+2003,15,2003.0,Cambodia,15,752.0,False
+2003,15,2003.0,Indonesia,15,245975.0,False
+2003,15,2003.0,Japan,15,7020281.0,False
+2003,15,,Lao People's Dem. Rep.,15,19098.0,True
+2003,15,2003.0,Malaysia,15,7197004.0,False
+2003,15,2003.0,Myanmar,15,65832.0,False
+2003,15,2003.0,New Zealand,15,366304.0,False
+2003,15,2003.0,Philippines,15,188272.0,False
+2003,15,2003.0,Rep. of Korea,15,15063870.0,False
+2003,15,2003.0,Singapore,15,4912874.0,False
+2003,15,2003.0,Thailand,15,1612467.0,False
+2003,15,2003.0,Viet Nam,15,129744.0,False
+2003,16,2003.0,Australia,16,19621942.0,False
+2003,16,2003.0,Brunei Darussalam,16,408161.0,False
+2003,16,,Cambodia,16,35884452.0,True
+2003,16,2003.0,Indonesia,16,6395033.0,False
+2003,16,2003.0,Japan,16,1661987586.0,False
+2003,16,,Lao People's Dem. Rep.,16,484102.0,True
+2003,16,2003.0,Malaysia,16,38418908.0,False
+2003,16,,Myanmar,16,20940804.0,True
+2003,16,2003.0,New Zealand,16,832798.0,False
+2003,16,2003.0,Philippines,16,9136875.0,False
+2003,16,2003.0,Rep. of Korea,16,72454839.0,False
+2003,16,2003.0,Singapore,16,26855728.0,False
+2003,16,2003.0,Thailand,16,7852341.0,False
+2003,16,2003.0,Viet Nam,16,21157092.0,False
+2003,17,2003.0,Australia,17,7114607.0,False
+2003,17,2003.0,Brunei Darussalam,17,18127.0,False
+2003,17,2003.0,Cambodia,17,180920.0,False
+2003,17,2003.0,Indonesia,17,4959586.0,False
+2003,17,2003.0,Japan,17,7587560.0,False
+2003,17,2003.0,Lao People's Dem. Rep.,17,169194.0,False
+2003,17,2003.0,Malaysia,17,11257124.0,False
+2003,17,2003.0,Myanmar,17,421222.0,False
+2003,17,2003.0,New Zealand,17,743563.0,False
+2003,17,2003.0,Philippines,17,7826011.0,False
+2003,17,2003.0,Rep. of Korea,17,10225457.0,False
+2003,17,2003.0,Singapore,17,4724058.0,False
+2003,17,2003.0,Thailand,17,3435385.0,False
+2003,17,2003.0,Viet Nam,17,1659206.0,False
+2003,18,2003.0,Australia,18,1279648.0,False
+2003,18,2003.0,Brunei Darussalam,18,654.0,False
+2003,18,,Cambodia,18,178836.0,True
+2003,18,2003.0,Indonesia,18,2983862.0,False
+2003,18,2003.0,Japan,18,8452761.0,False
+2003,18,,Lao People's Dem. Rep.,18,33991.0,True
+2003,18,2003.0,Malaysia,18,69424.0,False
+2003,18,2003.0,Myanmar,18,1353.0,False
+2003,18,2003.0,New Zealand,18,6600.0,False
+2003,18,2003.0,Philippines,18,315359.0,False
+2003,18,2003.0,Rep. of Korea,18,4640698.0,False
+2003,18,2003.0,Singapore,18,477339.0,False
+2003,18,2003.0,Thailand,18,864184.0,False
+2003,18,2003.0,Viet Nam,18,50197.0,False
+2003,19,2003.0,Australia,19,18273860.0,False
+2003,19,2003.0,Brunei Darussalam,19,91837.0,False
+2003,19,2003.0,Cambodia,19,249925.0,False
+2003,19,2003.0,Indonesia,19,5143724.0,False
+2003,19,2003.0,Japan,19,166285234.0,False
+2003,19,2003.0,Lao People's Dem. Rep.,19,6086.0,False
+2003,19,2003.0,Malaysia,19,6694149.0,False
+2003,19,2003.0,Myanmar,19,610503.0,False
+2003,19,2003.0,New Zealand,19,2775665.0,False
+2003,19,2003.0,Philippines,19,9367851.0,False
+2003,19,2003.0,Rep. of Korea,19,50655816.0,False
+2003,19,2003.0,Singapore,19,9775500.0,False
+2003,19,2003.0,Thailand,19,11276620.0,False
+2003,19,2003.0,Viet Nam,19,3239044.0,False
+2003,20,2003.0,Australia,20,37499761.0,False
+2003,20,2003.0,Brunei Darussalam,20,498677.0,False
+2003,20,2003.0,Cambodia,20,1073482.0,False
+2003,20,2003.0,Indonesia,20,16704736.0,False
+2003,20,2003.0,Japan,20,718221461.0,False
+2003,20,,Lao People's Dem. Rep.,20,5443091.0,True
+2003,20,2003.0,Malaysia,20,56324455.0,False
+2003,20,2003.0,Myanmar,20,474157.0,False
+2003,20,2003.0,New Zealand,20,8562621.0,False
+2003,20,2003.0,Philippines,20,15691455.0,False
+2003,20,2003.0,Rep. of Korea,20,70975459.0,False
+2003,20,2003.0,Singapore,20,21693781.0,False
+2003,20,2003.0,Thailand,20,24993179.0,False
+2003,20,2003.0,Viet Nam,20,1920747.0,False
+2003,21,2003.0,Australia,21,15298119.0,False
+2003,21,2003.0,Brunei Darussalam,21,232142.0,False
+2003,21,2003.0,Cambodia,21,267947.0,False
+2003,21,2003.0,Indonesia,21,10355480.0,False
+2003,21,2003.0,Japan,21,149893607.0,False
+2003,21,,Lao People's Dem. Rep.,21,1143496.0,True
+2003,21,2003.0,Malaysia,21,11933438.0,False
+2003,21,2003.0,Myanmar,21,427359.0,False
+2003,21,2003.0,New Zealand,21,2143717.0,False
+2003,21,2003.0,Philippines,21,5747335.0,False
+2003,21,2003.0,Rep. of Korea,21,52822607.0,False
+2003,21,2003.0,Singapore,21,14983053.0,False
+2003,21,2003.0,Thailand,21,8953696.0,False
+2003,21,2003.0,Viet Nam,21,1480682.0,False
+2003,22,2003.0,Australia,22,3272716.0,False
+2003,22,2003.0,Brunei Darussalam,22,10740.0,False
+2003,22,2003.0,Cambodia,22,232465.0,False
+2003,22,2003.0,Indonesia,22,273111.0,False
+2003,22,2003.0,Japan,22,79251358.0,False
+2003,22,2003.0,Lao People's Dem. Rep.,22,14143.0,False
+2003,22,2003.0,Malaysia,22,8184778.0,False
+2003,22,2003.0,Myanmar,22,5800057.0,False
+2003,22,2003.0,New Zealand,22,736031.0,False
+2003,22,2003.0,Philippines,22,13493649.0,False
+2003,22,2003.0,Rep. of Korea,22,38162570.0,False
+2003,22,2003.0,Singapore,22,10115172.0,False
+2003,22,2003.0,Thailand,22,1259730.0,False
+2003,22,2003.0,Viet Nam,22,2222502.0,False
+2003,23,2003.0,Australia,23,1393479.0,False
+2003,23,2003.0,Brunei Darussalam,23,854.0,False
+2003,23,,Cambodia,23,16613340.0,True
+2003,23,2003.0,Indonesia,23,2680038.0,False
+2003,23,2003.0,Japan,23,162879192.0,False
+2003,23,,Lao People's Dem. Rep.,23,73030.0,True
+2003,23,2003.0,Malaysia,23,20639814.0,False
+2003,23,2003.0,Myanmar,23,57866.0,False
+2003,23,2003.0,New Zealand,23,132534.0,False
+2003,23,2003.0,Philippines,23,4467027.0,False
+2003,23,2003.0,Rep. of Korea,23,70091829.0,False
+2003,23,2003.0,Singapore,23,3548005.0,False
+2003,23,2003.0,Thailand,23,25608685.0,False
+2003,23,2003.0,Viet Nam,23,22082937.0,False
+2003,24,2003.0,Australia,24,14392377.0,False
+2003,24,,Brunei Darussalam,24,0.0,True
+2003,24,2003.0,Cambodia,24,3407886.0,False
+2003,24,2003.0,Indonesia,24,40838736.0,False
+2003,24,2003.0,Japan,24,12801988.0,False
+2003,24,2003.0,Lao People's Dem. Rep.,24,922038.0,False
+2003,24,2003.0,Malaysia,24,14370454.0,False
+2003,24,2003.0,Myanmar,24,17174002.0,False
+2003,24,2003.0,New Zealand,24,233331.0,False
+2003,24,2003.0,Philippines,24,17569574.0,False
+2003,24,2003.0,Rep. of Korea,24,13093693.0,False
+2003,24,2003.0,Singapore,24,13790817.0,False
+2003,24,2003.0,Thailand,24,6189754.0,False
+2003,24,2003.0,Viet Nam,24,17822851.0,False
+2023,1,2023.0,Australia,1,2003.0,False
+2023,1,2023.0,Brunei Darussalam,1,500.0,False
+2023,1,2023.0,Cambodia,1,10950.0,False
+2023,1,2023.0,Indonesia,1,161960.0,False
+2023,1,2023.0,Japan,1,3480097.0,False
+2023,1,2023.0,Lao People's Dem. Rep.,1,200.0,False
+2023,1,2023.0,Malaysia,1,193519.0,False
+2023,1,,Myanmar,1,138187.0,True
+2023,1,2023.0,New Zealand,1,9740.0,False
+2023,1,2023.0,Philippines,1,297238.0,False
+2023,1,2023.0,Rep. of Korea,1,5584326.0,False
+2023,1,2023.0,Singapore,1,472437.0,False
+2023,1,2023.0,Thailand,1,145150.0,False
+2023,1,2023.0,Viet Nam,1,6490728.0,False
+2023,2,2023.0,Australia,2,4841.0,False
+2023,2,,Brunei Darussalam,2,457444.0,True
+2023,2,2023.0,Cambodia,2,23791509.0,False
+2023,2,2023.0,Indonesia,2,117600.0,False
+2023,2,2023.0,Japan,2,5639955.0,False
+2023,2,2023.0,Lao People's Dem. Rep.,2,1957469.0,False
+2023,2,2023.0,Malaysia,2,28362440.0,False
+2023,2,2023.0,Myanmar,2,897830.0,False
+2023,2,2023.0,New Zealand,2,111167.0,False
+2023,2,2023.0,Philippines,2,851620.0,False
+2023,2,2023.0,Rep. of Korea,2,36891.0,False
+2023,2,,Singapore,2,22044036.0,True
+2023,2,2023.0,Thailand,2,205304.0,False
+2023,2,2023.0,Viet Nam,2,1746192.0,False
+2023,3,2023.0,Australia,3,93294054.0,False
+2023,3,2023.0,Brunei Darussalam,3,1559171.0,False
+2023,3,2023.0,Cambodia,3,708969.0,False
+2023,3,2023.0,Indonesia,3,208872868.0,False
+2023,3,2023.0,Japan,3,1644459943.0,False
+2023,3,2023.0,Lao People's Dem. Rep.,3,2930409.0,False
+2023,3,2023.0,Malaysia,3,219494452.0,False
+2023,3,2023.0,Myanmar,3,205736.0,False
+2023,3,2023.0,New Zealand,3,21492270.0,False
+2023,3,2023.0,Philippines,3,578603242.0,False
+2023,3,2023.0,Rep. of Korea,3,1215446791.0,False
+2023,3,2023.0,Singapore,3,67844152.0,False
+2023,3,2023.0,Thailand,3,321915391.0,False
+2023,3,2023.0,Viet Nam,3,309749218.0,False
+2023,4,2023.0,Australia,4,15041631.0,False
+2023,4,2023.0,Brunei Darussalam,4,836419.0,False
+2023,4,2023.0,Cambodia,4,1079066.0,False
+2023,4,2023.0,Indonesia,4,562581.0,False
+2023,4,2023.0,Japan,4,86732347.0,False
+2023,4,2023.0,Lao People's Dem. Rep.,4,45467.0,False
+2023,4,2023.0,Malaysia,4,6403936.0,False
+2023,4,2023.0,Myanmar,4,868002.0,False
+2023,4,2023.0,New Zealand,4,2190766.0,False
+2023,4,2023.0,Philippines,4,5125380.0,False
+2023,4,2023.0,Rep. of Korea,4,12826361.0,False
+2023,4,2023.0,Singapore,4,17707899.0,False
+2023,4,2023.0,Thailand,4,4902437.0,False
+2023,4,2023.0,Viet Nam,4,191880.0,False
+2023,5,2023.0,Australia,5,1619949.0,False
+2023,5,,Brunei Darussalam,5,0.0,True
+2023,5,2023.0,Cambodia,5,22359766.0,False
+2023,5,2023.0,Indonesia,5,38058102.0,False
+2023,5,2023.0,Japan,5,181212213.0,False
+2023,5,2023.0,Lao People's Dem. Rep.,5,52625.0,False
+2023,5,2023.0,Malaysia,5,5940766.0,False
+2023,5,2023.0,Myanmar,5,30590008.0,False
+2023,5,2023.0,New Zealand,5,80455.0,False
+2023,5,2023.0,Philippines,5,677619.0,False
+2023,5,2023.0,Rep. of Korea,5,35955643.0,False
+2023,5,2023.0,Singapore,5,144597.0,False
+2023,5,2023.0,Thailand,5,58262489.0,False
+2023,5,2023.0,Viet Nam,5,222204554.0,False
+2023,6,2023.0,Australia,6,14301584.0,False
+2023,6,2023.0,Brunei Darussalam,6,192450.0,False
+2023,6,2023.0,Cambodia,6,1241097.0,False
+2023,6,2023.0,Indonesia,6,1866566.0,False
+2023,6,2023.0,Japan,6,111261907.0,False
+2023,6,2023.0,Lao People's Dem. Rep.,6,293684.0,False
+2023,6,2023.0,Malaysia,6,8147795.0,False
+2023,6,2023.0,Myanmar,6,2494699.0,False
+2023,6,2023.0,New Zealand,6,1299877.0,False
+2023,6,2023.0,Philippines,6,10840986.0,False
+2023,6,2023.0,Rep. of Korea,6,73174723.0,False
+2023,6,2023.0,Singapore,6,13202248.0,False
+2023,6,2023.0,Thailand,6,24525036.0,False
+2023,6,2023.0,Viet Nam,6,33040267.0,False
+2023,7,2023.0,Australia,7,84524192.0,False
+2023,7,2023.0,Brunei Darussalam,7,8219981.0,False
+2023,7,2023.0,Cambodia,7,7115116.0,False
+2023,7,2023.0,Indonesia,7,685738998.0,False
+2023,7,2023.0,Japan,7,1378348405.0,False
+2023,7,2023.0,Lao People's Dem. Rep.,7,3851272.0,False
+2023,7,2023.0,Malaysia,7,789238247.0,False
+2023,7,2023.0,Myanmar,7,10346779.0,False
+2023,7,2023.0,New Zealand,7,27375865.0,False
+2023,7,2023.0,Philippines,7,158252662.0,False
+2023,7,2023.0,Rep. of Korea,7,653227658.0,False
+2023,7,2023.0,Singapore,7,106576765.0,False
+2023,7,2023.0,Thailand,7,581678825.0,False
+2023,7,2023.0,Viet Nam,7,1399633028.0,False
+2023,8,2023.0,Australia,8,54967641.0,False
+2023,8,2023.0,Brunei Darussalam,8,665741.0,False
+2023,8,2023.0,Cambodia,8,10620626.0,False
+2023,8,2023.0,Indonesia,8,551790009.0,False
+2023,8,2023.0,Japan,8,118602100.0,False
+2023,8,2023.0,Lao People's Dem. Rep.,8,692874.0,False
+2023,8,2023.0,Malaysia,8,215083660.0,False
+2023,8,2023.0,Myanmar,8,45527764.0,False
+2023,8,2023.0,New Zealand,8,9703445.0,False
+2023,8,2023.0,Philippines,8,326353472.0,False
+2023,8,2023.0,Rep. of Korea,8,44103156.0,False
+2023,8,2023.0,Singapore,8,91989922.0,False
+2023,8,2023.0,Thailand,8,626457897.0,False
+2023,8,2023.0,Viet Nam,8,1272225562.0,False
+2023,9,2023.0,Australia,9,11908675.0,False
+2023,9,2023.0,Brunei Darussalam,9,1815007.0,False
+2023,9,2023.0,Cambodia,9,1098503.0,False
+2023,9,2023.0,Indonesia,9,36510389.0,False
+2023,9,2023.0,Japan,9,192716133.0,False
+2023,9,2023.0,Lao People's Dem. Rep.,9,860556.0,False
+2023,9,2023.0,Malaysia,9,356514705.0,False
+2023,9,2023.0,Myanmar,9,2792226.0,False
+2023,9,2023.0,New Zealand,9,937893.0,False
+2023,9,2023.0,Philippines,9,7985389.0,False
+2023,9,2023.0,Rep. of Korea,9,85273884.0,False
+2023,9,2023.0,Singapore,9,24230794.0,False
+2023,9,2023.0,Thailand,9,89195375.0,False
+2023,9,2023.0,Viet Nam,9,192512017.0,False
+2023,10,2023.0,Australia,10,396657.0,False
+2023,10,2023.0,Brunei Darussalam,10,99235.0,False
+2023,10,,Cambodia,10,0.0,True
+2023,10,2023.0,Indonesia,10,873986.0,False
+2023,10,2023.0,Japan,10,98666686.0,False
+2023,10,,Lao People's Dem. Rep.,10,0.0,True
+2023,10,2023.0,Malaysia,10,261613.0,False
+2023,10,2023.0,Myanmar,10,99634.0,False
+2023,10,2023.0,New Zealand,10,100414.0,False
+2023,10,2023.0,Philippines,10,39147838.0,False
+2023,10,2023.0,Rep. of Korea,10,125126754.0,False
+2023,10,2023.0,Singapore,10,139201.0,False
+2023,10,2023.0,Thailand,10,663844.0,False
+2023,10,2023.0,Viet Nam,10,22277902.0,False
+2023,11,2023.0,Australia,11,29686164.0,False
+2023,11,,Brunei Darussalam,11,0.0,True
+2023,11,2023.0,Cambodia,11,16584034.0,False
+2023,11,2023.0,Indonesia,11,6239391.0,False
+2023,11,2023.0,Japan,11,58097292.0,False
+2023,11,2023.0,Lao People's Dem. Rep.,11,8947228.0,False
+2023,11,2023.0,Malaysia,11,26097367.0,False
+2023,11,2023.0,Myanmar,11,40481067.0,False
+2023,11,2023.0,New Zealand,11,6137095.0,False
+2023,11,2023.0,Philippines,11,16662119.0,False
+2023,11,2023.0,Rep. of Korea,11,60544161.0,False
+2023,11,2023.0,Singapore,11,6380487.0,False
+2023,11,2023.0,Thailand,11,141527907.0,False
+2023,11,2023.0,Viet Nam,11,40531501.0,False
+2023,12,2023.0,Australia,12,27142022.0,False
+2023,12,2023.0,Brunei Darussalam,12,52539.0,False
+2023,12,2023.0,Cambodia,12,34987.0,False
+2023,12,2023.0,Indonesia,12,23916447.0,False
+2023,12,2023.0,Japan,12,362513446.0,False
+2023,12,2023.0,Lao People's Dem. Rep.,12,213335.0,False
+2023,12,2023.0,Malaysia,12,74835961.0,False
+2023,12,2023.0,Myanmar,12,11524228.0,False
+2023,12,2023.0,New Zealand,12,5932946.0,False
+2023,12,2023.0,Philippines,12,12880845.0,False
+2023,12,2023.0,Rep. of Korea,12,377880431.0,False
+2023,12,2023.0,Singapore,12,35423036.0,False
+2023,12,2023.0,Thailand,12,86335189.0,False
+2023,12,2023.0,Viet Nam,12,207064176.0,False
+2023,13,2023.0,Australia,13,42779069.0,False
+2023,13,2023.0,Brunei Darussalam,13,20777.0,False
+2023,13,2023.0,Cambodia,13,930773.0,False
+2023,13,2023.0,Indonesia,13,39326808.0,False
+2023,13,2023.0,Japan,13,235934648.0,False
+2023,13,2023.0,Lao People's Dem. Rep.,13,9168120.0,False
+2023,13,2023.0,Malaysia,13,87454883.0,False
+2023,13,2023.0,Myanmar,13,9903732.0,False
+2023,13,2023.0,New Zealand,13,11925313.0,False
+2023,13,2023.0,Philippines,13,34350411.0,False
+2023,13,2023.0,Rep. of Korea,13,82666999.0,False
+2023,13,2023.0,Singapore,13,5255140.0,False
+2023,13,2023.0,Thailand,13,84316130.0,False
+2023,13,2023.0,Viet Nam,13,66542984.0,False
+2023,14,2023.0,Australia,14,6362184.0,False
+2023,14,2023.0,Brunei Darussalam,14,94509.0,False
+2023,14,2023.0,Cambodia,14,23022.0,False
+2023,14,2023.0,Indonesia,14,3710991.0,False
+2023,14,2023.0,Japan,14,22422842.0,False
+2023,14,2023.0,Lao People's Dem. Rep.,14,3915.0,False
+2023,14,2023.0,Malaysia,14,10019845.0,False
+2023,14,2023.0,Myanmar,14,1375.0,False
+2023,14,2023.0,New Zealand,14,1101411.0,False
+2023,14,2023.0,Philippines,14,3177387.0,False
+2023,14,2023.0,Rep. of Korea,14,29180269.0,False
+2023,14,2023.0,Singapore,14,4838825.0,False
+2023,14,2023.0,Thailand,14,15394437.0,False
+2023,14,2023.0,Viet Nam,14,2661085.0,False
+2023,15,2023.0,Australia,15,42610207.0,False
+2023,15,2023.0,Brunei Darussalam,15,16091.0,False
+2023,15,2023.0,Cambodia,15,516202.0,False
+2023,15,2023.0,Indonesia,15,139925946.0,False
+2023,15,2023.0,Japan,15,42737046.0,False
+2023,15,2023.0,Lao People's Dem. Rep.,15,19098.0,False
+2023,15,2023.0,Malaysia,15,91026906.0,False
+2023,15,2023.0,Myanmar,15,2114990.0,False
+2023,15,2023.0,New Zealand,15,12703095.0,False
+2023,15,2023.0,Philippines,15,9104154.0,False
+2023,15,2023.0,Rep. of Korea,15,93225190.0,False
+2023,15,2023.0,Singapore,15,442021890.0,False
+2023,15,2023.0,Thailand,15,20505347.0,False
+2023,15,2023.0,Viet Nam,15,16709431.0,False
+2023,16,2023.0,Australia,16,106961909.0,False
+2023,16,2023.0,Brunei Darussalam,16,2852978.0,False
+2023,16,2023.0,Cambodia,16,35884452.0,False
+2023,16,2023.0,Indonesia,16,34147686.0,False
+2023,16,2023.0,Japan,16,2425210224.0,False
+2023,16,2023.0,Lao People's Dem. Rep.,16,484102.0,False
+2023,16,2023.0,Malaysia,16,1327931301.0,False
+2023,16,2023.0,Myanmar,16,20940804.0,False
+2023,16,2023.0,New Zealand,16,22997198.0,False
+2023,16,2023.0,Philippines,16,185762178.0,False
+2023,16,2023.0,Rep. of Korea,16,590271610.0,False
+2023,16,2023.0,Singapore,16,220626183.0,False
+2023,16,2023.0,Thailand,16,1000636088.0,False
+2023,16,2023.0,Viet Nam,16,147027572.0,False
+2023,17,2023.0,Australia,17,105145866.0,False
+2023,17,2023.0,Brunei Darussalam,17,294069.0,False
+2023,17,2023.0,Cambodia,17,5325544.0,False
+2023,17,2023.0,Indonesia,17,320518453.0,False
+2023,17,2023.0,Japan,17,33491602.0,False
+2023,17,2023.0,Lao People's Dem. Rep.,17,280660.0,False
+2023,17,2023.0,Malaysia,17,129575835.0,False
+2023,17,2023.0,Myanmar,17,8241991.0,False
+2023,17,2023.0,New Zealand,17,24412480.0,False
+2023,17,2023.0,Philippines,17,285978217.0,False
+2023,17,2023.0,Rep. of Korea,17,127733011.0,False
+2023,17,2023.0,Singapore,17,34624095.0,False
+2023,17,2023.0,Thailand,17,170024902.0,False
+2023,17,2023.0,Viet Nam,17,210601214.0,False
+2023,18,2023.0,Australia,18,11404707.0,False
+2023,18,2023.0,Brunei Darussalam,18,5.0,False
+2023,18,2023.0,Cambodia,18,178836.0,False
+2023,18,2023.0,Indonesia,18,15849432.0,False
+2023,18,2023.0,Japan,18,15244269.0,False
+2023,18,2023.0,Lao People's Dem. Rep.,18,33991.0,False
+2023,18,2023.0,Malaysia,18,20213859.0,False
+2023,18,2023.0,Myanmar,18,1386570.0,False
+2023,18,2023.0,New Zealand,18,7662451.0,False
+2023,18,2023.0,Philippines,18,31094052.0,False
+2023,18,2023.0,Rep. of Korea,18,28492023.0,False
+2023,18,2023.0,Singapore,18,11819168.0,False
+2023,18,2023.0,Thailand,18,23758644.0,False
+2023,18,2023.0,Viet Nam,18,8907007.0,False
+2023,19,2023.0,Australia,19,92467271.0,False
+2023,19,2023.0,Brunei Darussalam,19,526450.0,False
+2023,19,2023.0,Cambodia,19,8169844.0,False
+2023,19,2023.0,Indonesia,19,41989885.0,False
+2023,19,2023.0,Japan,19,197635545.0,False
+2023,19,2023.0,Lao People's Dem. Rep.,19,2538169.0,False
+2023,19,2023.0,Malaysia,19,80099548.0,False
+2023,19,2023.0,Myanmar,19,27277663.0,False
+2023,19,2023.0,New Zealand,19,22345088.0,False
+2023,19,2023.0,Philippines,19,82483170.0,False
+2023,19,2023.0,Rep. of Korea,19,210538604.0,False
+2023,19,2023.0,Singapore,19,46936444.0,False
+2023,19,2023.0,Thailand,19,99699559.0,False
+2023,19,2023.0,Viet Nam,19,100629440.0,False
+2023,20,2023.0,Australia,20,197773097.0,False
+2023,20,2023.0,Brunei Darussalam,20,3402117.0,False
+2023,20,2023.0,Cambodia,20,13112746.0,False
+2023,20,2023.0,Indonesia,20,204601738.0,False
+2023,20,2023.0,Japan,20,1758159939.0,False
+2023,20,2023.0,Lao People's Dem. Rep.,20,5443091.0,False
+2023,20,2023.0,Malaysia,20,507960967.0,False
+2023,20,2023.0,Myanmar,20,4164962.0,False
+2023,20,2023.0,New Zealand,20,32816987.0,False
+2023,20,2023.0,Philippines,20,265085761.0,False
+2023,20,2023.0,Rep. of Korea,20,706247040.0,False
+2023,20,2023.0,Singapore,20,95387936.0,False
+2023,20,2023.0,Thailand,20,538459631.0,False
+2023,20,2023.0,Viet Nam,20,306918414.0,False
+2023,21,2023.0,Australia,21,140000491.0,False
+2023,21,2023.0,Brunei Darussalam,21,843361.0,False
+2023,21,2023.0,Cambodia,21,25839616.0,False
+2023,21,2023.0,Indonesia,21,248383842.0,False
+2023,21,2023.0,Japan,21,237795082.0,False
+2023,21,2023.0,Lao People's Dem. Rep.,21,1143496.0,False
+2023,21,2023.0,Malaysia,21,550390143.0,False
+2023,21,2023.0,Myanmar,21,98480341.0,False
+2023,21,2023.0,New Zealand,21,44988453.0,False
+2023,21,2023.0,Philippines,21,255714421.0,False
+2023,21,2023.0,Rep. of Korea,21,290053850.0,False
+2023,21,2023.0,Singapore,21,103679966.0,False
+2023,21,2023.0,Thailand,21,488274107.0,False
+2023,21,2023.0,Viet Nam,21,277113352.0,False
+2023,22,2023.0,Australia,22,83106446.0,False
+2023,22,2023.0,Brunei Darussalam,22,83952.0,False
+2023,22,2023.0,Cambodia,22,18078937.0,False
+2023,22,2023.0,Indonesia,22,22156415.0,False
+2023,22,2023.0,Japan,22,68431175.0,False
+2023,22,2023.0,Lao People's Dem. Rep.,22,38167714.0,False
+2023,22,2023.0,Malaysia,22,61332689.0,False
+2023,22,2023.0,Myanmar,22,247444159.0,False
+2023,22,2023.0,New Zealand,22,13347166.0,False
+2023,22,2023.0,Philippines,22,64431869.0,False
+2023,22,2023.0,Rep. of Korea,22,128152159.0,False
+2023,22,2023.0,Singapore,22,56691384.0,False
+2023,22,2023.0,Thailand,22,29631984.0,False
+2023,22,2023.0,Viet Nam,22,46096986.0,False
+2023,23,2023.0,Australia,23,38458346.0,False
+2023,23,2023.0,Brunei Darussalam,23,1138044.0,False
+2023,23,2023.0,Cambodia,23,16613340.0,False
+2023,23,2023.0,Indonesia,23,205180097.0,False
+2023,23,2023.0,Japan,23,675663171.0,False
+2023,23,2023.0,Lao People's Dem. Rep.,23,73030.0,False
+2023,23,2023.0,Malaysia,23,137938831.0,False
+2023,23,2023.0,Myanmar,23,12036310.0,False
+2023,23,2023.0,New Zealand,23,5331338.0,False
+2023,23,2023.0,Philippines,23,92486831.0,False
+2023,23,2023.0,Rep. of Korea,23,495094251.0,False
+2023,23,2023.0,Singapore,23,10170695.0,False
+2023,23,2023.0,Thailand,23,123207822.0,False
+2023,23,2023.0,Viet Nam,23,340024024.0,False
+2023,24,2023.0,Australia,24,290958179.0,False
+2023,24,,Brunei Darussalam,24,0.0,True
+2023,24,2023.0,Cambodia,24,1631543.0,False
+2023,24,2023.0,Indonesia,24,189534478.0,False
+2023,24,2023.0,Japan,24,59021845.0,False
+2023,24,2023.0,Lao People's Dem. Rep.,24,3237020.0,False
+2023,24,2023.0,Malaysia,24,332160003.0,False
+2023,24,2023.0,Myanmar,24,11900044.0,False
+2023,24,2023.0,New Zealand,24,90973687.0,False
+2023,24,2023.0,Philippines,24,197181951.0,False
+2023,24,2023.0,Rep. of Korea,24,622200688.0,False
+2023,24,2023.0,Singapore,24,10348855.0,False
+2023,24,2023.0,Thailand,24,54474673.0,False
+2023,24,2023.0,Viet Nam,24,49168154.0,False

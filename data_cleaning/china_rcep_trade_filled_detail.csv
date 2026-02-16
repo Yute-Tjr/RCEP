@@ -1,0 +1,2353 @@
+year,partner,product_type,reporter,trade_value_original,trade_value_filled,is_imputed
+2018,Australia,1,China,,2003.0,True
+2018,Australia,2,China,72260.0,72260.0,False
+2018,Australia,3,China,131046739.0,131046739.0,False
+2018,Australia,4,China,21333126.0,21333126.0,False
+2018,Australia,5,China,927772.0,927772.0,False
+2018,Australia,6,China,9977372.0,9977372.0,False
+2018,Australia,7,China,55163406.0,55163406.0,False
+2018,Australia,8,China,26241175.0,26241175.0,False
+2018,Australia,9,China,26731229.0,26731229.0,False
+2018,Australia,10,China,1361508.0,1361508.0,False
+2018,Australia,11,China,18563553.0,18563553.0,False
+2018,Australia,12,China,21341283.0,21341283.0,False
+2018,Australia,13,China,28418811.0,28418811.0,False
+2018,Australia,14,China,1681439.0,1681439.0,False
+2018,Australia,15,China,16382479.0,16382479.0,False
+2018,Australia,16,China,134537397.0,134537397.0,False
+2018,Australia,17,China,60794712.0,60794712.0,False
+2018,Australia,18,China,25958867.0,25958867.0,False
+2018,Australia,19,China,72191522.0,72191522.0,False
+2018,Australia,20,China,142020559.0,142020559.0,False
+2018,Australia,21,China,105268771.0,105268771.0,False
+2018,Australia,22,China,47189140.0,47189140.0,False
+2018,Australia,23,China,20136284.0,20136284.0,False
+2018,Australia,24,China,19911844.0,19911844.0,False
+2018,Brunei Darussalam,1,China,,400.0,True
+2018,Brunei Darussalam,2,China,1363674.0,1363674.0,False
+2018,Brunei Darussalam,3,China,1656529.0,1656529.0,False
+2018,Brunei Darussalam,4,China,824924.0,824924.0,False
+2018,Brunei Darussalam,5,China,,334.0,True
+2018,Brunei Darussalam,6,China,109632.0,109632.0,False
+2018,Brunei Darussalam,7,China,7157926.0,7157926.0,False
+2018,Brunei Darussalam,8,China,1459731.0,1459731.0,False
+2018,Brunei Darussalam,9,China,1018420.0,1018420.0,False
+2018,Brunei Darussalam,10,China,,14000.0,True
+2018,Brunei Darussalam,11,China,,279.0,True
+2018,Brunei Darussalam,12,China,31850.0,31850.0,False
+2018,Brunei Darussalam,13,China,11806.0,11806.0,False
+2018,Brunei Darussalam,14,China,,4883.0,True
+2018,Brunei Darussalam,15,China,228097.0,228097.0,False
+2018,Brunei Darussalam,16,China,1546398.0,1546398.0,False
+2018,Brunei Darussalam,17,China,242667.0,242667.0,False
+2018,Brunei Darussalam,18,China,,2160.0,True
+2018,Brunei Darussalam,19,China,351843.0,351843.0,False
+2018,Brunei Darussalam,20,China,1653641.0,1653641.0,False
+2018,Brunei Darussalam,21,China,600649.0,600649.0,False
+2018,Brunei Darussalam,22,China,35875.0,35875.0,False
+2018,Brunei Darussalam,23,China,621863.0,621863.0,False
+2018,Brunei Darussalam,24,China,,823373.0869565217,True
+2018,Cambodia,1,China,2400.0,2400.0,False
+2018,Cambodia,2,China,1339423.0,1339423.0,False
+2018,Cambodia,3,China,2278872.0,2278872.0,False
+2018,Cambodia,4,China,75545.0,75545.0,False
+2018,Cambodia,5,China,2530140.0,2530140.0,False
+2018,Cambodia,6,China,930929.0,930929.0,False
+2018,Cambodia,7,China,3746270.0,3746270.0,False
+2018,Cambodia,8,China,302171.0,302171.0,False
+2018,Cambodia,9,China,1069808.0,1069808.0,False
+2018,Cambodia,10,China,,43314.0,True
+2018,Cambodia,11,China,6178722.0,6178722.0,False
+2018,Cambodia,12,China,6177.0,6177.0,False
+2018,Cambodia,13,China,55900.0,55900.0,False
+2018,Cambodia,14,China,235600.0,235600.0,False
+2018,Cambodia,15,China,48461.0,48461.0,False
+2018,Cambodia,16,China,4720300.0,4720300.0,False
+2018,Cambodia,17,China,660656.0,660656.0,False
+2018,Cambodia,18,China,,9963.0,True
+2018,Cambodia,19,China,1765132.0,1765132.0,False
+2018,Cambodia,20,China,5110928.0,5110928.0,False
+2018,Cambodia,21,China,3808187.0,3808187.0,False
+2018,Cambodia,22,China,5374495.0,5374495.0,False
+2018,Cambodia,23,China,7058744.0,7058744.0,False
+2018,Cambodia,24,China,9472767.0,9472767.0,False
+2018,Indonesia,1,China,147593.0,147593.0,False
+2018,Indonesia,2,China,,43646.0,True
+2018,Indonesia,3,China,135966541.0,135966541.0,False
+2018,Indonesia,4,China,745265.0,745265.0,False
+2018,Indonesia,5,China,47460616.0,47460616.0,False
+2018,Indonesia,6,China,814849.0,814849.0,False
+2018,Indonesia,7,China,330847757.0,330847757.0,False
+2018,Indonesia,8,China,490526738.0,490526738.0,False
+2018,Indonesia,9,China,15216203.0,15216203.0,False
+2018,Indonesia,10,China,1285564.0,1285564.0,False
+2018,Indonesia,11,China,111631883.0,111631883.0,False
+2018,Indonesia,12,China,22456444.0,22456444.0,False
+2018,Indonesia,13,China,50123354.0,50123354.0,False
+2018,Indonesia,14,China,244766.0,244766.0,False
+2018,Indonesia,15,China,12687233.0,12687233.0,False
+2018,Indonesia,16,China,51169178.0,51169178.0,False
+2018,Indonesia,17,China,199450980.0,199450980.0,False
+2018,Indonesia,18,China,7262122.0,7262122.0,False
+2018,Indonesia,19,China,19218541.0,19218541.0,False
+2018,Indonesia,20,China,157875810.0,157875810.0,False
+2018,Indonesia,21,China,208483065.0,208483065.0,False
+2018,Indonesia,22,China,2127511.0,2127511.0,False
+2018,Indonesia,23,China,126112166.0,126112166.0,False
+2018,Indonesia,24,China,165646679.0,165646679.0,False
+2018,Japan,1,China,4345628.0,4345628.0,False
+2018,Japan,2,China,1275543.0,1275543.0,False
+2018,Japan,3,China,2118396486.0,2118396486.0,False
+2018,Japan,4,China,100265402.0,100265402.0,False
+2018,Japan,5,China,189440114.0,189440114.0,False
+2018,Japan,6,China,104961829.0,104961829.0,False
+2018,Japan,7,China,1347700835.0,1347700835.0,False
+2018,Japan,8,China,149866547.0,149866547.0,False
+2018,Japan,9,China,170162934.0,170162934.0,False
+2018,Japan,10,China,76802232.0,76802232.0,False
+2018,Japan,11,China,28485752.0,28485752.0,False
+2018,Japan,12,China,337336004.0,337336004.0,False
+2018,Japan,13,China,195717990.0,195717990.0,False
+2018,Japan,14,China,22634183.0,22634183.0,False
+2018,Japan,15,China,34444222.0,34444222.0,False
+2018,Japan,16,China,2920945537.0,2920945537.0,False
+2018,Japan,17,China,15415006.0,15415006.0,False
+2018,Japan,18,China,23521316.0,23521316.0,False
+2018,Japan,19,China,225313178.0,225313178.0,False
+2018,Japan,20,China,1721790137.0,1721790137.0,False
+2018,Japan,21,China,213111023.0,213111023.0,False
+2018,Japan,22,China,46077455.0,46077455.0,False
+2018,Japan,23,China,542959000.0,542959000.0,False
+2018,Japan,24,China,10547760.0,10547760.0,False
+2018,Lao People's Dem. Rep.,1,China,300.0,300.0,False
+2018,Lao People's Dem. Rep.,2,China,,72293.0,True
+2018,Lao People's Dem. Rep.,3,China,8640.0,8640.0,False
+2018,Lao People's Dem. Rep.,4,China,,12021.0,True
+2018,Lao People's Dem. Rep.,5,China,3397511.0,3397511.0,False
+2018,Lao People's Dem. Rep.,6,China,324699.0,324699.0,False
+2018,Lao People's Dem. Rep.,7,China,6272071.0,6272071.0,False
+2018,Lao People's Dem. Rep.,8,China,240523.0,240523.0,False
+2018,Lao People's Dem. Rep.,9,China,2062366.0,2062366.0,False
+2018,Lao People's Dem. Rep.,10,China,465731.0,465731.0,False
+2018,Lao People's Dem. Rep.,11,China,8667436.0,8667436.0,False
+2018,Lao People's Dem. Rep.,12,China,2054395.0,2054395.0,False
+2018,Lao People's Dem. Rep.,13,China,,118.0,True
+2018,Lao People's Dem. Rep.,14,China,,18016.0,True
+2018,Lao People's Dem. Rep.,15,China,,2605.0,True
+2018,Lao People's Dem. Rep.,16,China,13846872.0,13846872.0,False
+2018,Lao People's Dem. Rep.,17,China,132613.0,132613.0,False
+2018,Lao People's Dem. Rep.,18,China,,26681.0,True
+2018,Lao People's Dem. Rep.,19,China,38529.0,38529.0,False
+2018,Lao People's Dem. Rep.,20,China,1304948.0,1304948.0,False
+2018,Lao People's Dem. Rep.,21,China,91389.0,91389.0,False
+2018,Lao People's Dem. Rep.,22,China,4095232.0,4095232.0,False
+2018,Lao People's Dem. Rep.,23,China,48070.0,48070.0,False
+2018,Lao People's Dem. Rep.,24,China,13035492.0,13035492.0,False
+2018,Malaysia,1,China,67490.0,67490.0,False
+2018,Malaysia,2,China,46237920.0,46237920.0,False
+2018,Malaysia,3,China,249293164.0,249293164.0,False
+2018,Malaysia,4,China,4723566.0,4723566.0,False
+2018,Malaysia,5,China,13967912.0,13967912.0,False
+2018,Malaysia,6,China,6554253.0,6554253.0,False
+2018,Malaysia,7,China,589914798.0,589914798.0,False
+2018,Malaysia,8,China,260325777.0,260325777.0,False
+2018,Malaysia,9,China,159344242.0,159344242.0,False
+2018,Malaysia,10,China,182679.0,182679.0,False
+2018,Malaysia,11,China,20523001.0,20523001.0,False
+2018,Malaysia,12,China,67455789.0,67455789.0,False
+2018,Malaysia,13,China,11444126.0,11444126.0,False
+2018,Malaysia,14,China,2267389.0,2267389.0,False
+2018,Malaysia,15,China,89745748.0,89745748.0,False
+2018,Malaysia,16,China,212084003.0,212084003.0,False
+2018,Malaysia,17,China,83539132.0,83539132.0,False
+2018,Malaysia,18,China,11140740.0,11140740.0,False
+2018,Malaysia,19,China,51558786.0,51558786.0,False
+2018,Malaysia,20,China,243575636.0,243575636.0,False
+2018,Malaysia,21,China,170700535.0,170700535.0,False
+2018,Malaysia,22,China,33109559.0,33109559.0,False
+2018,Malaysia,23,China,53336368.0,53336368.0,False
+2018,Malaysia,24,China,29252825.0,29252825.0,False
+2018,Myanmar,1,China,400.0,400.0,False
+2018,Myanmar,2,China,132038.0,132038.0,False
+2018,Myanmar,3,China,1204495.0,1204495.0,False
+2018,Myanmar,4,China,1428899.0,1428899.0,False
+2018,Myanmar,5,China,65048584.0,65048584.0,False
+2018,Myanmar,6,China,6020651.0,6020651.0,False
+2018,Myanmar,7,China,992891.0,992891.0,False
+2018,Myanmar,8,China,168277604.0,168277604.0,False
+2018,Myanmar,9,China,33930724.0,33930724.0,False
+2018,Myanmar,10,China,126222.0,126222.0,False
+2018,Myanmar,11,China,12830667.0,12830667.0,False
+2018,Myanmar,12,China,15358425.0,15358425.0,False
+2018,Myanmar,13,China,1092578.0,1092578.0,False
+2018,Myanmar,14,China,,2512.0,True
+2018,Myanmar,15,China,902051.0,902051.0,False
+2018,Myanmar,16,China,5759216.0,5759216.0,False
+2018,Myanmar,17,China,8392816.0,8392816.0,False
+2018,Myanmar,18,China,161807.0,161807.0,False
+2018,Myanmar,19,China,12526708.0,12526708.0,False
+2018,Myanmar,20,China,1458851.0,1458851.0,False
+2018,Myanmar,21,China,134019866.0,134019866.0,False
+2018,Myanmar,22,China,42912032.0,42912032.0,False
+2018,Myanmar,23,China,6320923.0,6320923.0,False
+2018,Myanmar,24,China,20417150.0,20417150.0,False
+2018,New Zealand,1,China,960.0,960.0,False
+2018,New Zealand,2,China,70000.0,70000.0,False
+2018,New Zealand,3,China,21403022.0,21403022.0,False
+2018,New Zealand,4,China,2328561.0,2328561.0,False
+2018,New Zealand,5,China,158384.0,158384.0,False
+2018,New Zealand,6,China,279282.0,279282.0,False
+2018,New Zealand,7,China,13624534.0,13624534.0,False
+2018,New Zealand,8,China,5826441.0,5826441.0,False
+2018,New Zealand,9,China,1479681.0,1479681.0,False
+2018,New Zealand,10,China,239321.0,239321.0,False
+2018,New Zealand,11,China,1489995.0,1489995.0,False
+2018,New Zealand,12,China,10400231.0,10400231.0,False
+2018,New Zealand,13,China,4422862.0,4422862.0,False
+2018,New Zealand,14,China,981281.0,981281.0,False
+2018,New Zealand,15,China,5013107.0,5013107.0,False
+2018,New Zealand,16,China,37957495.0,37957495.0,False
+2018,New Zealand,17,China,12686938.0,12686938.0,False
+2018,New Zealand,18,China,10760752.0,10760752.0,False
+2018,New Zealand,19,China,15555845.0,15555845.0,False
+2018,New Zealand,20,China,26735253.0,26735253.0,False
+2018,New Zealand,21,China,29222612.0,29222612.0,False
+2018,New Zealand,22,China,6564460.0,6564460.0,False
+2018,New Zealand,23,China,3809212.0,3809212.0,False
+2018,New Zealand,24,China,1248990.0,1248990.0,False
+2018,Philippines,1,China,10800.0,10800.0,False
+2018,Philippines,2,China,,138435.0,True
+2018,Philippines,3,China,622413910.0,622413910.0,False
+2018,Philippines,4,China,5840551.0,5840551.0,False
+2018,Philippines,5,China,10061993.0,10061993.0,False
+2018,Philippines,6,China,4463175.0,4463175.0,False
+2018,Philippines,7,China,93046642.0,93046642.0,False
+2018,Philippines,8,China,281414845.0,281414845.0,False
+2018,Philippines,9,China,5842329.0,5842329.0,False
+2018,Philippines,10,China,43260322.0,43260322.0,False
+2018,Philippines,11,China,60340038.0,60340038.0,False
+2018,Philippines,12,China,22566271.0,22566271.0,False
+2018,Philippines,13,China,28257928.0,28257928.0,False
+2018,Philippines,14,China,21210.0,21210.0,False
+2018,Philippines,15,China,4389208.0,4389208.0,False
+2018,Philippines,16,China,135493289.0,135493289.0,False
+2018,Philippines,17,China,272354669.0,272354669.0,False
+2018,Philippines,18,China,27089019.0,27089019.0,False
+2018,Philippines,19,China,39260691.0,39260691.0,False
+2018,Philippines,20,China,153951997.0,153951997.0,False
+2018,Philippines,21,China,150730811.0,150730811.0,False
+2018,Philippines,22,China,22536816.0,22536816.0,False
+2018,Philippines,23,China,35387396.0,35387396.0,False
+2018,Philippines,24,China,38632200.0,38632200.0,False
+2018,Rep. of Korea,1,China,4187505.0,4187505.0,False
+2018,Rep. of Korea,2,China,,119308.0,True
+2018,Rep. of Korea,3,China,1535950042.0,1535950042.0,False
+2018,Rep. of Korea,4,China,22297902.0,22297902.0,False
+2018,Rep. of Korea,5,China,42266749.0,42266749.0,False
+2018,Rep. of Korea,6,China,62541751.0,62541751.0,False
+2018,Rep. of Korea,7,China,612046831.0,612046831.0,False
+2018,Rep. of Korea,8,China,31279939.0,31279939.0,False
+2018,Rep. of Korea,9,China,64756868.0,64756868.0,False
+2018,Rep. of Korea,10,China,130317964.0,130317964.0,False
+2018,Rep. of Korea,11,China,54058494.0,54058494.0,False
+2018,Rep. of Korea,12,China,302056798.0,302056798.0,False
+2018,Rep. of Korea,13,China,103703819.0,103703819.0,False
+2018,Rep. of Korea,14,China,5086216.0,5086216.0,False
+2018,Rep. of Korea,15,China,32939837.0,32939837.0,False
+2018,Rep. of Korea,16,China,396488672.0,396488672.0,False
+2018,Rep. of Korea,17,China,83041342.0,83041342.0,False
+2018,Rep. of Korea,18,China,40122920.0,40122920.0,False
+2018,Rep. of Korea,19,China,154273533.0,154273533.0,False
+2018,Rep. of Korea,20,China,870033330.0,870033330.0,False
+2018,Rep. of Korea,21,China,179243607.0,179243607.0,False
+2018,Rep. of Korea,22,China,118762124.0,118762124.0,False
+2018,Rep. of Korea,23,China,304083796.0,304083796.0,False
+2018,Rep. of Korea,24,China,23596341.0,23596341.0,False
+2018,Singapore,1,China,297821.0,297821.0,False
+2018,Singapore,2,China,8439917.0,8439917.0,False
+2018,Singapore,3,China,92633995.0,92633995.0,False
+2018,Singapore,4,China,13497328.0,13497328.0,False
+2018,Singapore,5,China,233596.0,233596.0,False
+2018,Singapore,6,China,9962628.0,9962628.0,False
+2018,Singapore,7,China,106715218.0,106715218.0,False
+2018,Singapore,8,China,56387459.0,56387459.0,False
+2018,Singapore,9,China,30543024.0,30543024.0,False
+2018,Singapore,10,China,278367.0,278367.0,False
+2018,Singapore,11,China,17225727.0,17225727.0,False
+2018,Singapore,12,China,25000356.0,25000356.0,False
+2018,Singapore,13,China,7591669.0,7591669.0,False
+2018,Singapore,14,China,2180158.0,2180158.0,False
+2018,Singapore,15,China,16259999.0,16259999.0,False
+2018,Singapore,16,China,195462996.0,195462996.0,False
+2018,Singapore,17,China,22992606.0,22992606.0,False
+2018,Singapore,18,China,8226451.0,8226451.0,False
+2018,Singapore,19,China,22107662.0,22107662.0,False
+2018,Singapore,20,China,37679007.0,37679007.0,False
+2018,Singapore,21,China,62495081.0,62495081.0,False
+2018,Singapore,22,China,41133739.0,41133739.0,False
+2018,Singapore,23,China,7514001.0,7514001.0,False
+2018,Singapore,24,China,59527129.0,59527129.0,False
+2018,Thailand,1,China,172938.0,172938.0,False
+2018,Thailand,2,China,,334543.0,True
+2018,Thailand,3,China,608977311.0,608977311.0,False
+2018,Thailand,4,China,16549756.0,16549756.0,False
+2018,Thailand,5,China,196853695.0,196853695.0,False
+2018,Thailand,6,China,12226907.0,12226907.0,False
+2018,Thailand,7,China,665215510.0,665215510.0,False
+2018,Thailand,8,China,675601078.0,675601078.0,False
+2018,Thailand,9,China,80241897.0,80241897.0,False
+2018,Thailand,10,China,1001017.0,1001017.0,False
+2018,Thailand,11,China,69167176.0,69167176.0,False
+2018,Thailand,12,China,87778972.0,87778972.0,False
+2018,Thailand,13,China,31574421.0,31574421.0,False
+2018,Thailand,14,China,1761842.0,1761842.0,False
+2018,Thailand,15,China,15724313.0,15724313.0,False
+2018,Thailand,16,China,248782754.0,248782754.0,False
+2018,Thailand,17,China,81591262.0,81591262.0,False
+2018,Thailand,18,China,13920818.0,13920818.0,False
+2018,Thailand,19,China,44482461.0,44482461.0,False
+2018,Thailand,20,China,227576195.0,227576195.0,False
+2018,Thailand,21,China,137837716.0,137837716.0,False
+2018,Thailand,22,China,15354215.0,15354215.0,False
+2018,Thailand,23,China,47710739.0,47710739.0,False
+2018,Thailand,24,China,4890124.0,4890124.0,False
+2018,Viet Nam,1,China,5418205.0,5418205.0,False
+2018,Viet Nam,2,China,53110.0,53110.0,False
+2018,Viet Nam,3,China,171882592.0,171882592.0,False
+2018,Viet Nam,4,China,13277.0,13277.0,False
+2018,Viet Nam,5,China,381033872.0,381033872.0,False
+2018,Viet Nam,6,China,6504190.0,6504190.0,False
+2018,Viet Nam,7,China,2316061367.0,2316061367.0,False
+2018,Viet Nam,8,China,999219698.0,999219698.0,False
+2018,Viet Nam,9,China,235972199.0,235972199.0,False
+2018,Viet Nam,10,China,19510823.0,19510823.0,False
+2018,Viet Nam,11,China,51178035.0,51178035.0,False
+2018,Viet Nam,12,China,221958739.0,221958739.0,False
+2018,Viet Nam,13,China,18040880.0,18040880.0,False
+2018,Viet Nam,14,China,320050.0,320050.0,False
+2018,Viet Nam,15,China,14568839.0,14568839.0,False
+2018,Viet Nam,16,China,30295318.0,30295318.0,False
+2018,Viet Nam,17,China,87816804.0,87816804.0,False
+2018,Viet Nam,18,China,3476976.0,3476976.0,False
+2018,Viet Nam,19,China,13970090.0,13970090.0,False
+2018,Viet Nam,20,China,180892553.0,180892553.0,False
+2018,Viet Nam,21,China,133710279.0,133710279.0,False
+2018,Viet Nam,22,China,33891246.0,33891246.0,False
+2018,Viet Nam,23,China,231163847.0,231163847.0,False
+2018,Viet Nam,24,China,46096899.0,46096899.0,False
+2019,Australia,1,China,,2003.0,True
+2019,Australia,2,China,136000.0,136000.0,False
+2019,Australia,3,China,142054892.0,142054892.0,False
+2019,Australia,4,China,17074307.0,17074307.0,False
+2019,Australia,5,China,961126.0,961126.0,False
+2019,Australia,6,China,12566733.0,12566733.0,False
+2019,Australia,7,China,60518271.0,60518271.0,False
+2019,Australia,8,China,37656962.0,37656962.0,False
+2019,Australia,9,China,11658190.0,11658190.0,False
+2019,Australia,10,China,2016532.0,2016532.0,False
+2019,Australia,11,China,11864893.0,11864893.0,False
+2019,Australia,12,China,21428129.0,21428129.0,False
+2019,Australia,13,China,24355225.0,24355225.0,False
+2019,Australia,14,China,2202131.0,2202131.0,False
+2019,Australia,15,China,18902566.0,18902566.0,False
+2019,Australia,16,China,121672149.0,121672149.0,False
+2019,Australia,17,China,67398602.0,67398602.0,False
+2019,Australia,18,China,28252904.0,28252904.0,False
+2019,Australia,19,China,74457733.0,74457733.0,False
+2019,Australia,20,China,147963613.0,147963613.0,False
+2019,Australia,21,China,118214814.0,118214814.0,False
+2019,Australia,22,China,42402345.0,42402345.0,False
+2019,Australia,23,China,23635231.0,23635231.0,False
+2019,Australia,24,China,11071412.0,11071412.0,False
+2019,Brunei Darussalam,1,China,,400.0,True
+2019,Brunei Darussalam,2,China,,1363674.0,True
+2019,Brunei Darussalam,3,China,1621042.0,1621042.0,False
+2019,Brunei Darussalam,4,China,737071.0,737071.0,False
+2019,Brunei Darussalam,5,China,,334.0,True
+2019,Brunei Darussalam,6,China,109037.0,109037.0,False
+2019,Brunei Darussalam,7,China,4931205.0,4931205.0,False
+2019,Brunei Darussalam,8,China,666615.0,666615.0,False
+2019,Brunei Darussalam,9,China,1188790.0,1188790.0,False
+2019,Brunei Darussalam,10,China,14000.0,14000.0,False
+2019,Brunei Darussalam,11,China,279.0,279.0,False
+2019,Brunei Darussalam,12,China,65778.0,65778.0,False
+2019,Brunei Darussalam,13,China,,7462.5,True
+2019,Brunei Darussalam,14,China,4883.0,4883.0,False
+2019,Brunei Darussalam,15,China,86433.0,86433.0,False
+2019,Brunei Darussalam,16,China,1522560.0,1522560.0,False
+2019,Brunei Darussalam,17,China,573763.0,573763.0,False
+2019,Brunei Darussalam,18,China,,2160.0,True
+2019,Brunei Darussalam,19,China,380957.0,380957.0,False
+2019,Brunei Darussalam,20,China,1439813.0,1439813.0,False
+2019,Brunei Darussalam,21,China,722103.0,722103.0,False
+2019,Brunei Darussalam,22,China,47587.0,47587.0,False
+2019,Brunei Darussalam,23,China,1175888.0,1175888.0,False
+2019,Brunei Darussalam,24,China,,724427.5869565217,True
+2019,Cambodia,1,China,5200.0,5200.0,False
+2019,Cambodia,2,China,1820496.0,1820496.0,False
+2019,Cambodia,3,China,11571581.0,11571581.0,False
+2019,Cambodia,4,China,101681.0,101681.0,False
+2019,Cambodia,5,China,3850562.0,3850562.0,False
+2019,Cambodia,6,China,1859744.0,1859744.0,False
+2019,Cambodia,7,China,3077141.0,3077141.0,False
+2019,Cambodia,8,China,377882.0,377882.0,False
+2019,Cambodia,9,China,4579082.0,4579082.0,False
+2019,Cambodia,10,China,43314.0,43314.0,False
+2019,Cambodia,11,China,16168363.0,16168363.0,False
+2019,Cambodia,12,China,11200.0,11200.0,False
+2019,Cambodia,13,China,80040.0,80040.0,False
+2019,Cambodia,14,China,234241.0,234241.0,False
+2019,Cambodia,15,China,130740.0,130740.0,False
+2019,Cambodia,16,China,9633840.0,9633840.0,False
+2019,Cambodia,17,China,1437249.0,1437249.0,False
+2019,Cambodia,18,China,9963.0,9963.0,False
+2019,Cambodia,19,China,3370505.0,3370505.0,False
+2019,Cambodia,20,China,7256075.0,7256075.0,False
+2019,Cambodia,21,China,5837825.0,5837825.0,False
+2019,Cambodia,22,China,7625550.0,7625550.0,False
+2019,Cambodia,23,China,3049604.0,3049604.0,False
+2019,Cambodia,24,China,8054808.0,8054808.0,False
+2019,Indonesia,1,China,220465.0,220465.0,False
+2019,Indonesia,2,China,,43646.0,True
+2019,Indonesia,3,China,105348517.0,105348517.0,False
+2019,Indonesia,4,China,639084.0,639084.0,False
+2019,Indonesia,5,China,54551810.0,54551810.0,False
+2019,Indonesia,6,China,1190689.0,1190689.0,False
+2019,Indonesia,7,China,547211186.0,547211186.0,False
+2019,Indonesia,8,China,648678869.0,648678869.0,False
+2019,Indonesia,9,China,15683839.0,15683839.0,False
+2019,Indonesia,10,China,1861021.0,1861021.0,False
+2019,Indonesia,11,China,115112417.0,115112417.0,False
+2019,Indonesia,12,China,24040373.0,24040373.0,False
+2019,Indonesia,13,China,43520082.0,43520082.0,False
+2019,Indonesia,14,China,225865.0,225865.0,False
+2019,Indonesia,15,China,14034625.0,14034625.0,False
+2019,Indonesia,16,China,54343647.0,54343647.0,False
+2019,Indonesia,17,China,186514750.0,186514750.0,False
+2019,Indonesia,18,China,7724076.0,7724076.0,False
+2019,Indonesia,19,China,24205949.0,24205949.0,False
+2019,Indonesia,20,China,147532401.0,147532401.0,False
+2019,Indonesia,21,China,143732272.0,143732272.0,False
+2019,Indonesia,22,China,2293873.0,2293873.0,False
+2019,Indonesia,23,China,110879066.0,110879066.0,False
+2019,Indonesia,24,China,227496665.0,227496665.0,False
+2019,Japan,1,China,4002285.0,4002285.0,False
+2019,Japan,2,China,2490393.0,2490393.0,False
+2019,Japan,3,China,2040911820.0,2040911820.0,False
+2019,Japan,4,China,89385755.0,89385755.0,False
+2019,Japan,5,China,201860425.0,201860425.0,False
+2019,Japan,6,China,110491128.0,110491128.0,False
+2019,Japan,7,China,1275775187.0,1275775187.0,False
+2019,Japan,8,China,142626427.0,142626427.0,False
+2019,Japan,9,China,173373551.0,173373551.0,False
+2019,Japan,10,China,35054345.0,35054345.0,False
+2019,Japan,11,China,30913413.0,30913413.0,False
+2019,Japan,12,China,340582733.0,340582733.0,False
+2019,Japan,13,China,198605353.0,198605353.0,False
+2019,Japan,14,China,22377035.0,22377035.0,False
+2019,Japan,15,China,39877789.0,39877789.0,False
+2019,Japan,16,China,2848386122.0,2848386122.0,False
+2019,Japan,17,China,15664982.0,15664982.0,False
+2019,Japan,18,China,23233317.0,23233317.0,False
+2019,Japan,19,China,228283086.0,228283086.0,False
+2019,Japan,20,China,1678503127.0,1678503127.0,False
+2019,Japan,21,China,218211008.0,218211008.0,False
+2019,Japan,22,China,43945142.0,43945142.0,False
+2019,Japan,23,China,435087097.0,435087097.0,False
+2019,Japan,24,China,16887292.0,16887292.0,False
+2019,Lao People's Dem. Rep.,1,China,900.0,900.0,False
+2019,Lao People's Dem. Rep.,2,China,,72293.0,True
+2019,Lao People's Dem. Rep.,3,China,77263.0,77263.0,False
+2019,Lao People's Dem. Rep.,4,China,12021.0,12021.0,False
+2019,Lao People's Dem. Rep.,5,China,3638756.0,3638756.0,False
+2019,Lao People's Dem. Rep.,6,China,53609.0,53609.0,False
+2019,Lao People's Dem. Rep.,7,China,6723352.0,6723352.0,False
+2019,Lao People's Dem. Rep.,8,China,716415.0,716415.0,False
+2019,Lao People's Dem. Rep.,9,China,3182.0,3182.0,False
+2019,Lao People's Dem. Rep.,10,China,53515.0,53515.0,False
+2019,Lao People's Dem. Rep.,11,China,9479352.0,9479352.0,False
+2019,Lao People's Dem. Rep.,12,China,29081.0,29081.0,False
+2019,Lao People's Dem. Rep.,13,China,,118.0,True
+2019,Lao People's Dem. Rep.,14,China,18016.0,18016.0,False
+2019,Lao People's Dem. Rep.,15,China,,2605.0,True
+2019,Lao People's Dem. Rep.,16,China,6657629.0,6657629.0,False
+2019,Lao People's Dem. Rep.,17,China,,94410.5,True
+2019,Lao People's Dem. Rep.,18,China,,26681.0,True
+2019,Lao People's Dem. Rep.,19,China,150135.0,150135.0,False
+2019,Lao People's Dem. Rep.,20,China,1933869.0,1933869.0,False
+2019,Lao People's Dem. Rep.,21,China,197187.0,197187.0,False
+2019,Lao People's Dem. Rep.,22,China,5185037.0,5185037.0,False
+2019,Lao People's Dem. Rep.,23,China,,62210.333333333336,True
+2019,Lao People's Dem. Rep.,24,China,9782627.0,9782627.0,False
+2019,Malaysia,1,China,109393.0,109393.0,False
+2019,Malaysia,2,China,32821092.0,32821092.0,False
+2019,Malaysia,3,China,256668938.0,256668938.0,False
+2019,Malaysia,4,China,3193402.0,3193402.0,False
+2019,Malaysia,5,China,21204380.0,21204380.0,False
+2019,Malaysia,6,China,6611498.0,6611498.0,False
+2019,Malaysia,7,China,774191441.0,774191441.0,False
+2019,Malaysia,8,China,318758850.0,318758850.0,False
+2019,Malaysia,9,China,284416601.0,284416601.0,False
+2019,Malaysia,10,China,346984.0,346984.0,False
+2019,Malaysia,11,China,64787526.0,64787526.0,False
+2019,Malaysia,12,China,63017783.0,63017783.0,False
+2019,Malaysia,13,China,40393441.0,40393441.0,False
+2019,Malaysia,14,China,1800711.0,1800711.0,False
+2019,Malaysia,15,China,92602254.0,92602254.0,False
+2019,Malaysia,16,China,254542882.0,254542882.0,False
+2019,Malaysia,17,China,70316142.0,70316142.0,False
+2019,Malaysia,18,China,12005775.0,12005775.0,False
+2019,Malaysia,19,China,53823999.0,53823999.0,False
+2019,Malaysia,20,China,294518921.0,294518921.0,False
+2019,Malaysia,21,China,244312320.0,244312320.0,False
+2019,Malaysia,22,China,28378446.0,28378446.0,False
+2019,Malaysia,23,China,44208118.0,44208118.0,False
+2019,Malaysia,24,China,28666061.0,28666061.0,False
+2019,Myanmar,1,China,1200.0,1200.0,False
+2019,Myanmar,2,China,,72284.5,True
+2019,Myanmar,3,China,252.0,252.0,False
+2019,Myanmar,4,China,1539273.0,1539273.0,False
+2019,Myanmar,5,China,68153973.0,68153973.0,False
+2019,Myanmar,6,China,5713818.0,5713818.0,False
+2019,Myanmar,7,China,44569431.0,44569431.0,False
+2019,Myanmar,8,China,214537842.0,214537842.0,False
+2019,Myanmar,9,China,46029791.0,46029791.0,False
+2019,Myanmar,10,China,1919.0,1919.0,False
+2019,Myanmar,11,China,17326182.0,17326182.0,False
+2019,Myanmar,12,China,14327371.0,14327371.0,False
+2019,Myanmar,13,China,2045139.0,2045139.0,False
+2019,Myanmar,14,China,2512.0,2512.0,False
+2019,Myanmar,15,China,1535980.0,1535980.0,False
+2019,Myanmar,16,China,5502475.0,5502475.0,False
+2019,Myanmar,17,China,9220138.0,9220138.0,False
+2019,Myanmar,18,China,263881.0,263881.0,False
+2019,Myanmar,19,China,12619405.0,12619405.0,False
+2019,Myanmar,20,China,13862975.0,13862975.0,False
+2019,Myanmar,21,China,105296147.0,105296147.0,False
+2019,Myanmar,22,China,66674782.0,66674782.0,False
+2019,Myanmar,23,China,6809996.0,6809996.0,False
+2019,Myanmar,24,China,26848054.0,26848054.0,False
+2019,New Zealand,1,China,420.0,420.0,False
+2019,New Zealand,2,China,,66500.0,True
+2019,New Zealand,3,China,21060255.0,21060255.0,False
+2019,New Zealand,4,China,2059636.0,2059636.0,False
+2019,New Zealand,5,China,207502.0,207502.0,False
+2019,New Zealand,6,China,786900.0,786900.0,False
+2019,New Zealand,7,China,14761662.0,14761662.0,False
+2019,New Zealand,8,China,7182813.0,7182813.0,False
+2019,New Zealand,9,China,1079565.0,1079565.0,False
+2019,New Zealand,10,China,376029.0,376029.0,False
+2019,New Zealand,11,China,1513746.0,1513746.0,False
+2019,New Zealand,12,China,14393755.0,14393755.0,False
+2019,New Zealand,13,China,3962371.0,3962371.0,False
+2019,New Zealand,14,China,839163.0,839163.0,False
+2019,New Zealand,15,China,4477138.0,4477138.0,False
+2019,New Zealand,16,China,34751088.0,34751088.0,False
+2019,New Zealand,17,China,13530475.0,13530475.0,False
+2019,New Zealand,18,China,9606417.0,9606417.0,False
+2019,New Zealand,19,China,16719875.0,16719875.0,False
+2019,New Zealand,20,China,23438432.0,23438432.0,False
+2019,New Zealand,21,China,33355465.0,33355465.0,False
+2019,New Zealand,22,China,2305440.0,2305440.0,False
+2019,New Zealand,23,China,4137751.0,4137751.0,False
+2019,New Zealand,24,China,1477086.0,1477086.0,False
+2019,Philippines,1,China,44950.0,44950.0,False
+2019,Philippines,2,China,,138435.0,True
+2019,Philippines,3,China,537687866.0,537687866.0,False
+2019,Philippines,4,China,5075938.0,5075938.0,False
+2019,Philippines,5,China,4052642.0,4052642.0,False
+2019,Philippines,6,China,5605755.0,5605755.0,False
+2019,Philippines,7,China,115971668.0,115971668.0,False
+2019,Philippines,8,China,338715629.0,338715629.0,False
+2019,Philippines,9,China,19284473.0,19284473.0,False
+2019,Philippines,10,China,10448842.0,10448842.0,False
+2019,Philippines,11,China,62502380.0,62502380.0,False
+2019,Philippines,12,China,26899333.0,26899333.0,False
+2019,Philippines,13,China,25577263.0,25577263.0,False
+2019,Philippines,14,China,48413.0,48413.0,False
+2019,Philippines,15,China,4222683.0,4222683.0,False
+2019,Philippines,16,China,97803485.0,97803485.0,False
+2019,Philippines,17,China,285185165.0,285185165.0,False
+2019,Philippines,18,China,26455833.0,26455833.0,False
+2019,Philippines,19,China,62401326.0,62401326.0,False
+2019,Philippines,20,China,157874367.0,157874367.0,False
+2019,Philippines,21,China,160932509.0,160932509.0,False
+2019,Philippines,22,China,14236202.0,14236202.0,False
+2019,Philippines,23,China,35465117.0,35465117.0,False
+2019,Philippines,24,China,56879379.0,56879379.0,False
+2019,Rep. of Korea,1,China,4942848.0,4942848.0,False
+2019,Rep. of Korea,2,China,,119308.0,True
+2019,Rep. of Korea,3,China,1386574771.0,1386574771.0,False
+2019,Rep. of Korea,4,China,19223744.0,19223744.0,False
+2019,Rep. of Korea,5,China,30378141.0,30378141.0,False
+2019,Rep. of Korea,6,China,72133158.0,72133158.0,False
+2019,Rep. of Korea,7,China,533968291.0,533968291.0,False
+2019,Rep. of Korea,8,China,30562691.0,30562691.0,False
+2019,Rep. of Korea,9,China,55706842.0,55706842.0,False
+2019,Rep. of Korea,10,China,118905109.0,118905109.0,False
+2019,Rep. of Korea,11,China,53263809.0,53263809.0,False
+2019,Rep. of Korea,12,China,355224001.0,355224001.0,False
+2019,Rep. of Korea,13,China,104678473.0,104678473.0,False
+2019,Rep. of Korea,14,China,5355614.0,5355614.0,False
+2019,Rep. of Korea,15,China,36656048.0,36656048.0,False
+2019,Rep. of Korea,16,China,382906617.0,382906617.0,False
+2019,Rep. of Korea,17,China,88728377.0,88728377.0,False
+2019,Rep. of Korea,18,China,39058910.0,39058910.0,False
+2019,Rep. of Korea,19,China,165873382.0,165873382.0,False
+2019,Rep. of Korea,20,China,764451788.0,764451788.0,False
+2019,Rep. of Korea,21,China,177616330.0,177616330.0,False
+2019,Rep. of Korea,22,China,128971856.0,128971856.0,False
+2019,Rep. of Korea,23,China,306596300.0,306596300.0,False
+2019,Rep. of Korea,24,China,20037101.0,20037101.0,False
+2019,Singapore,1,China,181790.0,181790.0,False
+2019,Singapore,2,China,,6349893.5,True
+2019,Singapore,3,China,80047346.0,80047346.0,False
+2019,Singapore,4,China,14701447.0,14701447.0,False
+2019,Singapore,5,China,342271.0,342271.0,False
+2019,Singapore,6,China,11599266.0,11599266.0,False
+2019,Singapore,7,China,115688754.0,115688754.0,False
+2019,Singapore,8,China,54988675.0,54988675.0,False
+2019,Singapore,9,China,23773824.0,23773824.0,False
+2019,Singapore,10,China,384814.0,384814.0,False
+2019,Singapore,11,China,13502560.0,13502560.0,False
+2019,Singapore,12,China,29838965.0,29838965.0,False
+2019,Singapore,13,China,7036721.0,7036721.0,False
+2019,Singapore,14,China,1229824.0,1229824.0,False
+2019,Singapore,15,China,17941282.0,17941282.0,False
+2019,Singapore,16,China,198664275.0,198664275.0,False
+2019,Singapore,17,China,22191279.0,22191279.0,False
+2019,Singapore,18,China,8982852.0,8982852.0,False
+2019,Singapore,19,China,24486026.0,24486026.0,False
+2019,Singapore,20,China,39431565.0,39431565.0,False
+2019,Singapore,21,China,88840554.0,88840554.0,False
+2019,Singapore,22,China,40063611.0,40063611.0,False
+2019,Singapore,23,China,13835032.0,13835032.0,False
+2019,Singapore,24,China,68970732.0,68970732.0,False
+2019,Thailand,1,China,118406.0,118406.0,False
+2019,Thailand,2,China,334543.0,334543.0,False
+2019,Thailand,3,China,666933085.0,666933085.0,False
+2019,Thailand,4,China,20248037.0,20248037.0,False
+2019,Thailand,5,China,131132162.0,131132162.0,False
+2019,Thailand,6,China,14428658.0,14428658.0,False
+2019,Thailand,7,China,715063844.0,715063844.0,False
+2019,Thailand,8,China,703967733.0,703967733.0,False
+2019,Thailand,9,China,99791570.0,99791570.0,False
+2019,Thailand,10,China,1357381.0,1357381.0,False
+2019,Thailand,11,China,86121174.0,86121174.0,False
+2019,Thailand,12,China,79555665.0,79555665.0,False
+2019,Thailand,13,China,27701423.0,27701423.0,False
+2019,Thailand,14,China,1424602.0,1424602.0,False
+2019,Thailand,15,China,14922381.0,14922381.0,False
+2019,Thailand,16,China,322704628.0,322704628.0,False
+2019,Thailand,17,China,99222176.0,99222176.0,False
+2019,Thailand,18,China,13587964.0,13587964.0,False
+2019,Thailand,19,China,54018768.0,54018768.0,False
+2019,Thailand,20,China,256481529.0,256481529.0,False
+2019,Thailand,21,China,285727047.0,285727047.0,False
+2019,Thailand,22,China,18204790.0,18204790.0,False
+2019,Thailand,23,China,41774929.0,41774929.0,False
+2019,Thailand,24,China,2549765.0,2549765.0,False
+2019,Viet Nam,1,China,7484928.0,7484928.0,False
+2019,Viet Nam,2,China,255372.0,255372.0,False
+2019,Viet Nam,3,China,252399692.0,252399692.0,False
+2019,Viet Nam,4,China,52902.0,52902.0,False
+2019,Viet Nam,5,China,375355233.0,375355233.0,False
+2019,Viet Nam,6,China,20647244.0,20647244.0,False
+2019,Viet Nam,7,China,1862871669.0,1862871669.0,False
+2019,Viet Nam,8,China,1423374852.0,1423374852.0,False
+2019,Viet Nam,9,China,265409378.0,265409378.0,False
+2019,Viet Nam,10,China,16278488.0,16278488.0,False
+2019,Viet Nam,11,China,46037681.0,46037681.0,False
+2019,Viet Nam,12,China,265503207.0,265503207.0,False
+2019,Viet Nam,13,China,19764194.0,19764194.0,False
+2019,Viet Nam,14,China,518051.0,518051.0,False
+2019,Viet Nam,15,China,9288656.0,9288656.0,False
+2019,Viet Nam,16,China,38345719.0,38345719.0,False
+2019,Viet Nam,17,China,104831022.0,104831022.0,False
+2019,Viet Nam,18,China,4291392.0,4291392.0,False
+2019,Viet Nam,19,China,26527584.0,26527584.0,False
+2019,Viet Nam,20,China,274705441.0,274705441.0,False
+2019,Viet Nam,21,China,75083696.0,75083696.0,False
+2019,Viet Nam,22,China,23668477.0,23668477.0,False
+2019,Viet Nam,23,China,210750155.0,210750155.0,False
+2019,Viet Nam,24,China,31722743.0,31722743.0,False
+2020,Australia,1,China,,2003.0,True
+2020,Australia,2,China,332461.0,332461.0,False
+2020,Australia,3,China,111417751.0,111417751.0,False
+2020,Australia,4,China,14692126.0,14692126.0,False
+2020,Australia,5,China,1309980.0,1309980.0,False
+2020,Australia,6,China,19086309.0,19086309.0,False
+2020,Australia,7,China,65815166.0,65815166.0,False
+2020,Australia,8,China,46864876.0,46864876.0,False
+2020,Australia,9,China,10309693.0,10309693.0,False
+2020,Australia,10,China,2364244.0,2364244.0,False
+2020,Australia,11,China,21006047.0,21006047.0,False
+2020,Australia,12,China,22642082.0,22642082.0,False
+2020,Australia,13,China,24332813.0,24332813.0,False
+2020,Australia,14,China,3102028.0,3102028.0,False
+2020,Australia,15,China,22472255.0,22472255.0,False
+2020,Australia,16,China,108905702.0,108905702.0,False
+2020,Australia,17,China,65403768.0,65403768.0,False
+2020,Australia,18,China,22365601.0,22365601.0,False
+2020,Australia,19,China,74665024.0,74665024.0,False
+2020,Australia,20,China,154069662.0,154069662.0,False
+2020,Australia,21,China,118734794.0,118734794.0,False
+2020,Australia,22,China,46496641.0,46496641.0,False
+2020,Australia,23,China,27037171.0,27037171.0,False
+2020,Australia,24,China,2773483.0,2773483.0,False
+2020,Brunei Darussalam,1,China,,400.0,True
+2020,Brunei Darussalam,2,China,,1363674.0,True
+2020,Brunei Darussalam,3,China,1755208.0,1755208.0,False
+2020,Brunei Darussalam,4,China,716585.0,716585.0,False
+2020,Brunei Darussalam,5,China,,334.0,True
+2020,Brunei Darussalam,6,China,5748.0,5748.0,False
+2020,Brunei Darussalam,7,China,5803285.0,5803285.0,False
+2020,Brunei Darussalam,8,China,729024.0,729024.0,False
+2020,Brunei Darussalam,9,China,1596693.0,1596693.0,False
+2020,Brunei Darussalam,10,China,,7361.0,True
+2020,Brunei Darussalam,11,China,,279.0,True
+2020,Brunei Darussalam,12,China,56735.0,56735.0,False
+2020,Brunei Darussalam,13,China,3119.0,3119.0,False
+2020,Brunei Darussalam,14,China,796.0,796.0,False
+2020,Brunei Darussalam,15,China,114709.0,114709.0,False
+2020,Brunei Darussalam,16,China,2285124.0,2285124.0,False
+2020,Brunei Darussalam,17,China,228123.0,228123.0,False
+2020,Brunei Darussalam,18,China,,2160.0,True
+2020,Brunei Darussalam,19,China,381786.0,381786.0,False
+2020,Brunei Darussalam,20,China,2026857.0,2026857.0,False
+2020,Brunei Darussalam,21,China,753926.0,753926.0,False
+2020,Brunei Darussalam,22,China,130784.0,130784.0,False
+2020,Brunei Darussalam,23,China,968498.0,968498.0,False
+2020,Brunei Darussalam,24,China,,823096.0,True
+2020,Cambodia,1,China,4500.0,4500.0,False
+2020,Cambodia,2,China,5435407.0,5435407.0,False
+2020,Cambodia,3,China,2192462.0,2192462.0,False
+2020,Cambodia,4,China,734075.0,734075.0,False
+2020,Cambodia,5,China,11249193.0,11249193.0,False
+2020,Cambodia,6,China,914906.0,914906.0,False
+2020,Cambodia,7,China,4400796.0,4400796.0,False
+2020,Cambodia,8,China,867729.0,867729.0,False
+2020,Cambodia,9,China,4286070.0,4286070.0,False
+2020,Cambodia,10,China,,43314.0,True
+2020,Cambodia,11,China,2662439.0,2662439.0,False
+2020,Cambodia,12,China,1643825.0,1643825.0,False
+2020,Cambodia,13,China,827644.0,827644.0,False
+2020,Cambodia,14,China,207402.0,207402.0,False
+2020,Cambodia,15,China,219473.0,219473.0,False
+2020,Cambodia,16,China,23208754.0,23208754.0,False
+2020,Cambodia,17,China,1178311.0,1178311.0,False
+2020,Cambodia,18,China,17846.0,17846.0,False
+2020,Cambodia,19,China,4150154.0,4150154.0,False
+2020,Cambodia,20,China,12691465.0,12691465.0,False
+2020,Cambodia,21,China,10866064.0,10866064.0,False
+2020,Cambodia,22,China,6189857.0,6189857.0,False
+2020,Cambodia,23,China,8292338.0,8292338.0,False
+2020,Cambodia,24,China,9036965.0,9036965.0,False
+2020,Indonesia,1,China,138018.0,138018.0,False
+2020,Indonesia,2,China,43646.0,43646.0,False
+2020,Indonesia,3,China,70362078.0,70362078.0,False
+2020,Indonesia,4,China,773400.0,773400.0,False
+2020,Indonesia,5,China,37400968.0,37400968.0,False
+2020,Indonesia,6,China,820891.0,820891.0,False
+2020,Indonesia,7,China,505997137.0,505997137.0,False
+2020,Indonesia,8,China,673108432.0,673108432.0,False
+2020,Indonesia,9,China,19091804.0,19091804.0,False
+2020,Indonesia,10,China,815831.0,815831.0,False
+2020,Indonesia,11,China,89528379.0,89528379.0,False
+2020,Indonesia,12,China,22228452.0,22228452.0,False
+2020,Indonesia,13,China,37408907.0,37408907.0,False
+2020,Indonesia,14,China,283016.0,283016.0,False
+2020,Indonesia,15,China,11895209.0,11895209.0,False
+2020,Indonesia,16,China,39945300.0,39945300.0,False
+2020,Indonesia,17,China,173844720.0,173844720.0,False
+2020,Indonesia,18,China,9332415.0,9332415.0,False
+2020,Indonesia,19,China,22885749.0,22885749.0,False
+2020,Indonesia,20,China,126800835.0,126800835.0,False
+2020,Indonesia,21,China,138446114.0,138446114.0,False
+2020,Indonesia,22,China,2523093.0,2523093.0,False
+2020,Indonesia,23,China,102764972.0,102764972.0,False
+2020,Indonesia,24,China,161766856.0,161766856.0,False
+2020,Japan,1,China,1232047.0,1232047.0,False
+2020,Japan,2,China,1803685.0,1803685.0,False
+2020,Japan,3,China,1722676304.0,1722676304.0,False
+2020,Japan,4,China,98218476.0,98218476.0,False
+2020,Japan,5,China,195819279.0,195819279.0,False
+2020,Japan,6,China,116897473.0,116897473.0,False
+2020,Japan,7,China,1186422724.0,1186422724.0,False
+2020,Japan,8,China,117256582.0,117256582.0,False
+2020,Japan,9,China,178393201.0,178393201.0,False
+2020,Japan,10,China,62301798.0,62301798.0,False
+2020,Japan,11,China,32306662.0,32306662.0,False
+2020,Japan,12,China,319476476.0,319476476.0,False
+2020,Japan,13,China,184771829.0,184771829.0,False
+2020,Japan,14,China,19022254.0,19022254.0,False
+2020,Japan,15,China,34344872.0,34344872.0,False
+2020,Japan,16,China,2517018252.0,2517018252.0,False
+2020,Japan,17,China,15995130.0,15995130.0,False
+2020,Japan,18,China,19311552.0,19311552.0,False
+2020,Japan,19,China,221391034.0,221391034.0,False
+2020,Japan,20,China,1613571761.0,1613571761.0,False
+2020,Japan,21,China,224724586.0,224724586.0,False
+2020,Japan,22,China,49944848.0,49944848.0,False
+2020,Japan,23,China,575889196.0,575889196.0,False
+2020,Japan,24,China,11318448.0,11318448.0,False
+2020,Lao People's Dem. Rep.,1,China,,725.0,True
+2020,Lao People's Dem. Rep.,2,China,,72293.0,True
+2020,Lao People's Dem. Rep.,3,China,,39231.5,True
+2020,Lao People's Dem. Rep.,4,China,2812.0,2812.0,False
+2020,Lao People's Dem. Rep.,5,China,,2440545.666666667,True
+2020,Lao People's Dem. Rep.,6,China,41093.0,41093.0,False
+2020,Lao People's Dem. Rep.,7,China,6679381.0,6679381.0,False
+2020,Lao People's Dem. Rep.,8,China,3228825.0,3228825.0,False
+2020,Lao People's Dem. Rep.,9,China,17977.0,17977.0,False
+2020,Lao People's Dem. Rep.,10,China,,382356.0,True
+2020,Lao People's Dem. Rep.,11,China,11667124.0,11667124.0,False
+2020,Lao People's Dem. Rep.,12,China,12827.0,12827.0,False
+2020,Lao People's Dem. Rep.,13,China,,118.0,True
+2020,Lao People's Dem. Rep.,14,China,,12090.666666666668,True
+2020,Lao People's Dem. Rep.,15,China,2605.0,2605.0,False
+2020,Lao People's Dem. Rep.,16,China,304590.0,304590.0,False
+2020,Lao People's Dem. Rep.,17,China,56208.0,56208.0,False
+2020,Lao People's Dem. Rep.,18,China,,26681.0,True
+2020,Lao People's Dem. Rep.,19,China,388416.0,388416.0,False
+2020,Lao People's Dem. Rep.,20,China,2557735.0,2557735.0,False
+2020,Lao People's Dem. Rep.,21,China,298618.0,298618.0,False
+2020,Lao People's Dem. Rep.,22,China,4550787.0,4550787.0,False
+2020,Lao People's Dem. Rep.,23,China,,76350.66666666667,True
+2020,Lao People's Dem. Rep.,24,China,3977933.0,3977933.0,False
+2020,Malaysia,1,China,55251.0,55251.0,False
+2020,Malaysia,2,China,31755013.0,31755013.0,False
+2020,Malaysia,3,China,233651662.0,233651662.0,False
+2020,Malaysia,4,China,4310043.0,4310043.0,False
+2020,Malaysia,5,China,9361275.0,9361275.0,False
+2020,Malaysia,6,China,6118510.0,6118510.0,False
+2020,Malaysia,7,China,634810088.0,634810088.0,False
+2020,Malaysia,8,China,309799670.0,309799670.0,False
+2020,Malaysia,9,China,417432770.0,417432770.0,False
+2020,Malaysia,10,China,682027.0,682027.0,False
+2020,Malaysia,11,China,59048510.0,59048510.0,False
+2020,Malaysia,12,China,82239620.0,82239620.0,False
+2020,Malaysia,13,China,35052116.0,35052116.0,False
+2020,Malaysia,14,China,3333776.0,3333776.0,False
+2020,Malaysia,15,China,131249550.0,131249550.0,False
+2020,Malaysia,16,China,528889896.0,528889896.0,False
+2020,Malaysia,17,China,64823186.0,64823186.0,False
+2020,Malaysia,18,China,9539772.0,9539772.0,False
+2020,Malaysia,19,China,69417239.0,69417239.0,False
+2020,Malaysia,20,China,400481506.0,400481506.0,False
+2020,Malaysia,21,China,326402328.0,326402328.0,False
+2020,Malaysia,22,China,29536229.0,29536229.0,False
+2020,Malaysia,23,China,63337577.0,63337577.0,False
+2020,Malaysia,24,China,14965370.0,14965370.0,False
+2020,Myanmar,1,China,133898.0,133898.0,False
+2020,Myanmar,2,China,12531.0,12531.0,False
+2020,Myanmar,3,China,,24102.0,True
+2020,Myanmar,4,China,970054.0,970054.0,False
+2020,Myanmar,5,China,27736163.0,27736163.0,False
+2020,Myanmar,6,China,11023724.0,11023724.0,False
+2020,Myanmar,7,China,35432793.0,35432793.0,False
+2020,Myanmar,8,China,246289135.0,246289135.0,False
+2020,Myanmar,9,China,115207911.0,115207911.0,False
+2020,Myanmar,10,China,,13466.5,True
+2020,Myanmar,11,China,17208524.0,17208524.0,False
+2020,Myanmar,12,China,13272170.0,13272170.0,False
+2020,Myanmar,13,China,1344980.0,1344980.0,False
+2020,Myanmar,14,China,1419.0,1419.0,False
+2020,Myanmar,15,China,1661153.0,1661153.0,False
+2020,Myanmar,16,China,8044161.0,8044161.0,False
+2020,Myanmar,17,China,8498787.0,8498787.0,False
+2020,Myanmar,18,China,180977.0,180977.0,False
+2020,Myanmar,19,China,15310457.0,15310457.0,False
+2020,Myanmar,20,China,27905956.0,27905956.0,False
+2020,Myanmar,21,China,120598229.0,120598229.0,False
+2020,Myanmar,22,China,73401286.0,73401286.0,False
+2020,Myanmar,23,China,11557847.0,11557847.0,False
+2020,Myanmar,24,China,7611920.0,7611920.0,False
+2020,New Zealand,1,China,,320.0,True
+2020,New Zealand,2,China,63000.0,63000.0,False
+2020,New Zealand,3,China,21941580.0,21941580.0,False
+2020,New Zealand,4,China,1931575.0,1931575.0,False
+2020,New Zealand,5,China,103289.0,103289.0,False
+2020,New Zealand,6,China,1137968.0,1137968.0,False
+2020,New Zealand,7,China,15160736.0,15160736.0,False
+2020,New Zealand,8,China,7593821.0,7593821.0,False
+2020,New Zealand,9,China,1942686.0,1942686.0,False
+2020,New Zealand,10,China,519212.0,519212.0,False
+2020,New Zealand,11,China,3443791.0,3443791.0,False
+2020,New Zealand,12,China,11653094.0,11653094.0,False
+2020,New Zealand,13,China,4446376.0,4446376.0,False
+2020,New Zealand,14,China,1155591.0,1155591.0,False
+2020,New Zealand,15,China,5922446.0,5922446.0,False
+2020,New Zealand,16,China,34803941.0,34803941.0,False
+2020,New Zealand,17,China,14186826.0,14186826.0,False
+2020,New Zealand,18,China,8055535.0,8055535.0,False
+2020,New Zealand,19,China,16378016.0,16378016.0,False
+2020,New Zealand,20,China,22280804.0,22280804.0,False
+2020,New Zealand,21,China,40280383.0,40280383.0,False
+2020,New Zealand,22,China,3086392.0,3086392.0,False
+2020,New Zealand,23,China,4782622.0,4782622.0,False
+2020,New Zealand,24,China,,789743.0,True
+2020,Philippines,1,China,150130.0,150130.0,False
+2020,Philippines,2,China,,138435.0,True
+2020,Philippines,3,China,490575687.0,490575687.0,False
+2020,Philippines,4,China,1223655.0,1223655.0,False
+2020,Philippines,5,China,3013805.0,3013805.0,False
+2020,Philippines,6,China,3149392.0,3149392.0,False
+2020,Philippines,7,China,133389926.0,133389926.0,False
+2020,Philippines,8,China,606066262.0,606066262.0,False
+2020,Philippines,9,China,23061773.0,23061773.0,False
+2020,Philippines,10,China,38540645.0,38540645.0,False
+2020,Philippines,11,China,58762876.0,58762876.0,False
+2020,Philippines,12,China,15815523.0,15815523.0,False
+2020,Philippines,13,China,22690511.0,22690511.0,False
+2020,Philippines,14,China,102019.0,102019.0,False
+2020,Philippines,15,China,4252810.0,4252810.0,False
+2020,Philippines,16,China,149442412.0,149442412.0,False
+2020,Philippines,17,China,219973146.0,219973146.0,False
+2020,Philippines,18,China,21659339.0,21659339.0,False
+2020,Philippines,19,China,63128859.0,63128859.0,False
+2020,Philippines,20,China,121054484.0,121054484.0,False
+2020,Philippines,21,China,186906034.0,186906034.0,False
+2020,Philippines,22,China,17864539.0,17864539.0,False
+2020,Philippines,23,China,34778644.0,34778644.0,False
+2020,Philippines,24,China,57837535.0,57837535.0,False
+2020,Rep. of Korea,1,China,5061528.0,5061528.0,False
+2020,Rep. of Korea,2,China,119308.0,119308.0,False
+2020,Rep. of Korea,3,China,1291927488.0,1291927488.0,False
+2020,Rep. of Korea,4,China,21338364.0,21338364.0,False
+2020,Rep. of Korea,5,China,35725178.0,35725178.0,False
+2020,Rep. of Korea,6,China,69196061.0,69196061.0,False
+2020,Rep. of Korea,7,China,524923481.0,524923481.0,False
+2020,Rep. of Korea,8,China,29015898.0,29015898.0,False
+2020,Rep. of Korea,9,China,54716161.0,54716161.0,False
+2020,Rep. of Korea,10,China,165506339.0,165506339.0,False
+2020,Rep. of Korea,11,China,38146951.0,38146951.0,False
+2020,Rep. of Korea,12,China,361141652.0,361141652.0,False
+2020,Rep. of Korea,13,China,71585862.0,71585862.0,False
+2020,Rep. of Korea,14,China,10409271.0,10409271.0,False
+2020,Rep. of Korea,15,China,55265194.0,55265194.0,False
+2020,Rep. of Korea,16,China,402841214.0,402841214.0,False
+2020,Rep. of Korea,17,China,91267045.0,91267045.0,False
+2020,Rep. of Korea,18,China,30241343.0,30241343.0,False
+2020,Rep. of Korea,19,China,153295926.0,153295926.0,False
+2020,Rep. of Korea,20,China,637223507.0,637223507.0,False
+2020,Rep. of Korea,21,China,202742581.0,202742581.0,False
+2020,Rep. of Korea,22,China,161453418.0,161453418.0,False
+2020,Rep. of Korea,23,China,351318591.0,351318591.0,False
+2020,Rep. of Korea,24,China,5402552.0,5402552.0,False
+2020,Singapore,1,China,235536.0,235536.0,False
+2020,Singapore,2,China,,4259870.0,True
+2020,Singapore,3,China,55222530.0,55222530.0,False
+2020,Singapore,4,China,14005469.0,14005469.0,False
+2020,Singapore,5,China,242899.0,242899.0,False
+2020,Singapore,6,China,8710119.0,8710119.0,False
+2020,Singapore,7,China,201430385.0,201430385.0,False
+2020,Singapore,8,China,72985485.0,72985485.0,False
+2020,Singapore,9,China,27512527.0,27512527.0,False
+2020,Singapore,10,China,9904092.0,9904092.0,False
+2020,Singapore,11,China,17297386.0,17297386.0,False
+2020,Singapore,12,China,41414533.0,41414533.0,False
+2020,Singapore,13,China,7162485.0,7162485.0,False
+2020,Singapore,14,China,1999402.0,1999402.0,False
+2020,Singapore,15,China,93497290.0,93497290.0,False
+2020,Singapore,16,China,168438349.0,168438349.0,False
+2020,Singapore,17,China,24738250.0,24738250.0,False
+2020,Singapore,18,China,7215613.0,7215613.0,False
+2020,Singapore,19,China,38661471.0,38661471.0,False
+2020,Singapore,20,China,62072650.0,62072650.0,False
+2020,Singapore,21,China,99832139.0,99832139.0,False
+2020,Singapore,22,China,41955982.0,41955982.0,False
+2020,Singapore,23,China,18680387.0,18680387.0,False
+2020,Singapore,24,China,30488849.0,30488849.0,False
+2020,Thailand,1,China,141518.0,141518.0,False
+2020,Thailand,2,China,261710.0,261710.0,False
+2020,Thailand,3,China,897604376.0,897604376.0,False
+2020,Thailand,4,China,18837370.0,18837370.0,False
+2020,Thailand,5,China,94201835.0,94201835.0,False
+2020,Thailand,6,China,15495020.0,15495020.0,False
+2020,Thailand,7,China,586648207.0,586648207.0,False
+2020,Thailand,8,China,904592351.0,904592351.0,False
+2020,Thailand,9,China,95205428.0,95205428.0,False
+2020,Thailand,10,China,2198281.0,2198281.0,False
+2020,Thailand,11,China,64550834.0,64550834.0,False
+2020,Thailand,12,China,78549123.0,78549123.0,False
+2020,Thailand,13,China,34407664.0,34407664.0,False
+2020,Thailand,14,China,1785849.0,1785849.0,False
+2020,Thailand,15,China,16618798.0,16618798.0,False
+2020,Thailand,16,China,467125783.0,467125783.0,False
+2020,Thailand,17,China,110082575.0,110082575.0,False
+2020,Thailand,18,China,15473331.0,15473331.0,False
+2020,Thailand,19,China,60072092.0,60072092.0,False
+2020,Thailand,20,China,293116573.0,293116573.0,False
+2020,Thailand,21,China,397932448.0,397932448.0,False
+2020,Thailand,22,China,19733318.0,19733318.0,False
+2020,Thailand,23,China,46036312.0,46036312.0,False
+2020,Thailand,24,China,1379929.0,1379929.0,False
+2020,Viet Nam,1,China,7101449.0,7101449.0,False
+2020,Viet Nam,2,China,316124.0,316124.0,False
+2020,Viet Nam,3,China,277867874.0,277867874.0,False
+2020,Viet Nam,4,China,103998.0,103998.0,False
+2020,Viet Nam,5,China,211924833.0,211924833.0,False
+2020,Viet Nam,6,China,47952943.0,47952943.0,False
+2020,Viet Nam,7,China,1512254084.0,1512254084.0,False
+2020,Viet Nam,8,China,1965089066.0,1965089066.0,False
+2020,Viet Nam,9,China,341246864.0,341246864.0,False
+2020,Viet Nam,10,China,16957235.0,16957235.0,False
+2020,Viet Nam,11,China,43321445.0,43321445.0,False
+2020,Viet Nam,12,China,155282978.0,155282978.0,False
+2020,Viet Nam,13,China,21528283.0,21528283.0,False
+2020,Viet Nam,14,China,1898240.0,1898240.0,False
+2020,Viet Nam,15,China,10304226.0,10304226.0,False
+2020,Viet Nam,16,China,43471557.0,43471557.0,False
+2020,Viet Nam,17,China,97572336.0,97572336.0,False
+2020,Viet Nam,18,China,3856380.0,3856380.0,False
+2020,Viet Nam,19,China,43878632.0,43878632.0,False
+2020,Viet Nam,20,China,242192472.0,242192472.0,False
+2020,Viet Nam,21,China,89022276.0,89022276.0,False
+2020,Viet Nam,22,China,30242434.0,30242434.0,False
+2020,Viet Nam,23,China,249530879.0,249530879.0,False
+2020,Viet Nam,24,China,30105570.0,30105570.0,False
+2021,Australia,1,China,,2003.0,True
+2021,Australia,2,China,114026.0,114026.0,False
+2021,Australia,3,China,103736448.0,103736448.0,False
+2021,Australia,4,China,14726006.0,14726006.0,False
+2021,Australia,5,China,1951640.0,1951640.0,False
+2021,Australia,6,China,21887340.0,21887340.0,False
+2021,Australia,7,China,74085929.0,74085929.0,False
+2021,Australia,8,China,48299152.0,48299152.0,False
+2021,Australia,9,China,9429257.0,9429257.0,False
+2021,Australia,10,China,1773983.0,1773983.0,False
+2021,Australia,11,China,32295668.0,32295668.0,False
+2021,Australia,12,China,24993892.0,24993892.0,False
+2021,Australia,13,China,31362415.0,31362415.0,False
+2021,Australia,14,China,4281347.0,4281347.0,False
+2021,Australia,15,China,28489670.0,28489670.0,False
+2021,Australia,16,China,110976994.0,110976994.0,False
+2021,Australia,17,China,86110112.0,86110112.0,False
+2021,Australia,18,China,20980587.0,20980587.0,False
+2021,Australia,19,China,81326600.0,81326600.0,False
+2021,Australia,20,China,152155954.0,152155954.0,False
+2021,Australia,21,China,122697409.0,122697409.0,False
+2021,Australia,22,China,45301464.0,45301464.0,False
+2021,Australia,23,China,35966438.0,35966438.0,False
+2021,Australia,24,China,1156663.0,1156663.0,False
+2021,Brunei Darussalam,1,China,,400.0,True
+2021,Brunei Darussalam,2,China,,1363674.0,True
+2021,Brunei Darussalam,3,China,2662244.0,2662244.0,False
+2021,Brunei Darussalam,4,China,791081.0,791081.0,False
+2021,Brunei Darussalam,5,China,,334.0,True
+2021,Brunei Darussalam,6,China,44320.0,44320.0,False
+2021,Brunei Darussalam,7,China,8487702.0,8487702.0,False
+2021,Brunei Darussalam,8,China,1282798.0,1282798.0,False
+2021,Brunei Darussalam,9,China,1136019.0,1136019.0,False
+2021,Brunei Darussalam,10,China,722.0,722.0,False
+2021,Brunei Darussalam,11,China,,279.0,True
+2021,Brunei Darussalam,12,China,83163.0,83163.0,False
+2021,Brunei Darussalam,13,China,,13069.5,True
+2021,Brunei Darussalam,14,China,36878.0,36878.0,False
+2021,Brunei Darussalam,15,China,208390.0,208390.0,False
+2021,Brunei Darussalam,16,China,2750763.0,2750763.0,False
+2021,Brunei Darussalam,17,China,180542.0,180542.0,False
+2021,Brunei Darussalam,18,China,2160.0,2160.0,False
+2021,Brunei Darussalam,19,China,441652.0,441652.0,False
+2021,Brunei Darussalam,20,China,2024018.0,2024018.0,False
+2021,Brunei Darussalam,21,China,741515.0,741515.0,False
+2021,Brunei Darussalam,22,China,46597.0,46597.0,False
+2021,Brunei Darussalam,23,China,996581.0,996581.0,False
+2021,Brunei Darussalam,24,China,,1012821.804347826,True
+2021,Cambodia,1,China,,5300.0,True
+2021,Cambodia,2,China,13076517.0,13076517.0,False
+2021,Cambodia,3,China,14811612.0,14811612.0,False
+2021,Cambodia,4,China,768708.0,768708.0,False
+2021,Cambodia,5,China,21421813.0,21421813.0,False
+2021,Cambodia,6,China,64158.0,64158.0,False
+2021,Cambodia,7,China,4874487.0,4874487.0,False
+2021,Cambodia,8,China,6038461.0,6038461.0,False
+2021,Cambodia,9,China,418776.0,418776.0,False
+2021,Cambodia,10,China,,43314.0,True
+2021,Cambodia,11,China,4293527.0,4293527.0,False
+2021,Cambodia,12,China,8619.0,8619.0,False
+2021,Cambodia,13,China,2527161.0,2527161.0,False
+2021,Cambodia,14,China,81346.0,81346.0,False
+2021,Cambodia,15,China,824132.0,824132.0,False
+2021,Cambodia,16,China,30467270.0,30467270.0,False
+2021,Cambodia,17,China,3165255.0,3165255.0,False
+2021,Cambodia,18,China,5040766.0,5040766.0,False
+2021,Cambodia,19,China,5969216.0,5969216.0,False
+2021,Cambodia,20,China,18472612.0,18472612.0,False
+2021,Cambodia,21,China,17527742.0,17527742.0,False
+2021,Cambodia,22,China,11813222.0,11813222.0,False
+2021,Cambodia,23,China,11013762.0,11013762.0,False
+2021,Cambodia,24,China,10358961.0,10358961.0,False
+2021,Indonesia,1,China,162429.0,162429.0,False
+2021,Indonesia,2,China,44396.0,44396.0,False
+2021,Indonesia,3,China,115295924.0,115295924.0,False
+2021,Indonesia,4,China,800665.0,800665.0,False
+2021,Indonesia,5,China,49469857.0,49469857.0,False
+2021,Indonesia,6,China,2179911.0,2179911.0,False
+2021,Indonesia,7,China,554202979.0,554202979.0,False
+2021,Indonesia,8,China,624215916.0,624215916.0,False
+2021,Indonesia,9,China,18132654.0,18132654.0,False
+2021,Indonesia,10,China,1685652.0,1685652.0,False
+2021,Indonesia,11,China,15606702.0,15606702.0,False
+2021,Indonesia,12,China,15584821.0,15584821.0,False
+2021,Indonesia,13,China,42937001.0,42937001.0,False
+2021,Indonesia,14,China,517605.0,517605.0,False
+2021,Indonesia,15,China,14197220.0,14197220.0,False
+2021,Indonesia,16,China,49205862.0,49205862.0,False
+2021,Indonesia,17,China,163631529.0,163631529.0,False
+2021,Indonesia,18,China,9551599.0,9551599.0,False
+2021,Indonesia,19,China,33714846.0,33714846.0,False
+2021,Indonesia,20,China,137887722.0,137887722.0,False
+2021,Indonesia,21,China,162721019.0,162721019.0,False
+2021,Indonesia,22,China,4139775.0,4139775.0,False
+2021,Indonesia,23,China,163654483.0,163654483.0,False
+2021,Indonesia,24,China,202723238.0,202723238.0,False
+2021,Japan,1,China,1115203.0,1115203.0,False
+2021,Japan,2,China,2237184.0,2237184.0,False
+2021,Japan,3,China,1742896612.0,1742896612.0,False
+2021,Japan,4,China,91987645.0,91987645.0,False
+2021,Japan,5,China,181239240.0,181239240.0,False
+2021,Japan,6,China,128329752.0,128329752.0,False
+2021,Japan,7,China,1288034171.0,1288034171.0,False
+2021,Japan,8,China,127230895.0,127230895.0,False
+2021,Japan,9,China,193308292.0,193308292.0,False
+2021,Japan,10,China,62306252.0,62306252.0,False
+2021,Japan,11,China,48322026.0,48322026.0,False
+2021,Japan,12,China,309947172.0,309947172.0,False
+2021,Japan,13,China,202649350.0,202649350.0,False
+2021,Japan,14,China,20380485.0,20380485.0,False
+2021,Japan,15,China,47943867.0,47943867.0,False
+2021,Japan,16,China,2767720276.0,2767720276.0,False
+2021,Japan,17,China,23082888.0,23082888.0,False
+2021,Japan,18,China,16933513.0,16933513.0,False
+2021,Japan,19,China,220282912.0,220282912.0,False
+2021,Japan,20,China,1668537268.0,1668537268.0,False
+2021,Japan,21,China,238496350.0,238496350.0,False
+2021,Japan,22,China,47615455.0,47615455.0,False
+2021,Japan,23,China,693833038.0,693833038.0,False
+2021,Japan,24,China,10437953.0,10437953.0,False
+2021,Lao People's Dem. Rep.,1,China,,550.0,True
+2021,Lao People's Dem. Rep.,2,China,72293.0,72293.0,False
+2021,Lao People's Dem. Rep.,3,China,1200.0,1200.0,False
+2021,Lao People's Dem. Rep.,4,China,,17030.333333333336,True
+2021,Lao People's Dem. Rep.,5,China,,1242335.3333333335,True
+2021,Lao People's Dem. Rep.,6,China,62868.0,62868.0,False
+2021,Lao People's Dem. Rep.,7,China,10087635.0,10087635.0,False
+2021,Lao People's Dem. Rep.,8,China,1914495.0,1914495.0,False
+2021,Lao People's Dem. Rep.,9,China,,2859249.5,True
+2021,Lao People's Dem. Rep.,10,China,711197.0,711197.0,False
+2021,Lao People's Dem. Rep.,11,China,7696143.0,7696143.0,False
+2021,Lao People's Dem. Rep.,12,China,42199.0,42199.0,False
+2021,Lao People's Dem. Rep.,13,China,118.0,118.0,False
+2021,Lao People's Dem. Rep.,14,China,,6165.333333333334,True
+2021,Lao People's Dem. Rep.,15,China,4141.0,4141.0,False
+2021,Lao People's Dem. Rep.,16,China,219591.0,219591.0,False
+2021,Lao People's Dem. Rep.,17,China,13719.0,13719.0,False
+2021,Lao People's Dem. Rep.,18,China,,26681.0,True
+2021,Lao People's Dem. Rep.,19,China,517956.0,517956.0,False
+2021,Lao People's Dem. Rep.,20,China,17046270.0,17046270.0,False
+2021,Lao People's Dem. Rep.,21,China,504320.0,504320.0,False
+2021,Lao People's Dem. Rep.,22,China,5245477.0,5245477.0,False
+2021,Lao People's Dem. Rep.,23,China,90491.0,90491.0,False
+2021,Lao People's Dem. Rep.,24,China,8183436.0,8183436.0,False
+2021,Malaysia,1,China,95776.0,95776.0,False
+2021,Malaysia,2,China,41073123.0,41073123.0,False
+2021,Malaysia,3,China,285882732.0,285882732.0,False
+2021,Malaysia,4,China,6364707.0,6364707.0,False
+2021,Malaysia,5,China,7198904.0,7198904.0,False
+2021,Malaysia,6,China,8346739.0,8346739.0,False
+2021,Malaysia,7,China,682896563.0,682896563.0,False
+2021,Malaysia,8,China,253253688.0,253253688.0,False
+2021,Malaysia,9,China,442168556.0,442168556.0,False
+2021,Malaysia,10,China,419245.0,419245.0,False
+2021,Malaysia,11,China,15080937.0,15080937.0,False
+2021,Malaysia,12,China,75600326.0,75600326.0,False
+2021,Malaysia,13,China,45429909.0,45429909.0,False
+2021,Malaysia,14,China,5728866.0,5728866.0,False
+2021,Malaysia,15,China,110403258.0,110403258.0,False
+2021,Malaysia,16,China,1036127849.0,1036127849.0,False
+2021,Malaysia,17,China,80856323.0,80856323.0,False
+2021,Malaysia,18,China,12158640.0,12158640.0,False
+2021,Malaysia,19,China,87005904.0,87005904.0,False
+2021,Malaysia,20,China,405769101.0,405769101.0,False
+2021,Malaysia,21,China,422413749.0,422413749.0,False
+2021,Malaysia,22,China,41885289.0,41885289.0,False
+2021,Malaysia,23,China,126514106.0,126514106.0,False
+2021,Malaysia,24,China,3307883.0,3307883.0,False
+2021,Myanmar,1,China,1622806.0,1622806.0,False
+2021,Myanmar,2,China,,257442.0,True
+2021,Myanmar,3,China,47952.0,47952.0,False
+2021,Myanmar,4,China,862594.0,862594.0,False
+2021,Myanmar,5,China,22449214.0,22449214.0,False
+2021,Myanmar,6,China,1288109.0,1288109.0,False
+2021,Myanmar,7,China,8673633.0,8673633.0,False
+2021,Myanmar,8,China,114051537.0,114051537.0,False
+2021,Myanmar,9,China,16138750.0,16138750.0,False
+2021,Myanmar,10,China,25014.0,25014.0,False
+2021,Myanmar,11,China,16311606.0,16311606.0,False
+2021,Myanmar,12,China,9307393.0,9307393.0,False
+2021,Myanmar,13,China,2670216.0,2670216.0,False
+2021,Myanmar,14,China,29023.0,29023.0,False
+2021,Myanmar,15,China,1596989.0,1596989.0,False
+2021,Myanmar,16,China,7730472.0,7730472.0,False
+2021,Myanmar,17,China,8657031.0,8657031.0,False
+2021,Myanmar,18,China,108468.0,108468.0,False
+2021,Myanmar,19,China,13619918.0,13619918.0,False
+2021,Myanmar,20,China,33646383.0,33646383.0,False
+2021,Myanmar,21,China,139933341.0,139933341.0,False
+2021,Myanmar,22,China,71162705.0,71162705.0,False
+2021,Myanmar,23,China,22410984.0,22410984.0,False
+2021,Myanmar,24,China,1296880.0,1296880.0,False
+2021,New Zealand,1,China,,220.0,True
+2021,New Zealand,2,China,95529.0,95529.0,False
+2021,New Zealand,3,China,25027774.0,25027774.0,False
+2021,New Zealand,4,China,1963457.0,1963457.0,False
+2021,New Zealand,5,China,249765.0,249765.0,False
+2021,New Zealand,6,China,1211928.0,1211928.0,False
+2021,New Zealand,7,China,16925890.0,16925890.0,False
+2021,New Zealand,8,China,7919097.0,7919097.0,False
+2021,New Zealand,9,China,2003432.0,2003432.0,False
+2021,New Zealand,10,China,417232.0,417232.0,False
+2021,New Zealand,11,China,3219814.0,3219814.0,False
+2021,New Zealand,12,China,11363213.0,11363213.0,False
+2021,New Zealand,13,China,7845296.0,7845296.0,False
+2021,New Zealand,14,China,1148086.0,1148086.0,False
+2021,New Zealand,15,China,6713898.0,6713898.0,False
+2021,New Zealand,16,China,31151629.0,31151629.0,False
+2021,New Zealand,17,China,19699620.0,19699620.0,False
+2021,New Zealand,18,China,9283361.0,9283361.0,False
+2021,New Zealand,19,China,19014425.0,19014425.0,False
+2021,New Zealand,20,China,23849951.0,23849951.0,False
+2021,New Zealand,21,China,36641893.0,36641893.0,False
+2021,New Zealand,22,China,1826544.0,1826544.0,False
+2021,New Zealand,23,China,6455692.0,6455692.0,False
+2021,New Zealand,24,China,102400.0,102400.0,False
+2021,Philippines,1,China,114650.0,114650.0,False
+2021,Philippines,2,China,138435.0,138435.0,False
+2021,Philippines,3,China,756081997.0,756081997.0,False
+2021,Philippines,4,China,3099839.0,3099839.0,False
+2021,Philippines,5,China,48966.0,48966.0,False
+2021,Philippines,6,China,11726583.0,11726583.0,False
+2021,Philippines,7,China,151032178.0,151032178.0,False
+2021,Philippines,8,China,507879568.0,507879568.0,False
+2021,Philippines,9,China,14255960.0,14255960.0,False
+2021,Philippines,10,China,48142481.0,48142481.0,False
+2021,Philippines,11,China,53518389.0,53518389.0,False
+2021,Philippines,12,China,18693476.0,18693476.0,False
+2021,Philippines,13,China,28167215.0,28167215.0,False
+2021,Philippines,14,China,620215.0,620215.0,False
+2021,Philippines,15,China,7032653.0,7032653.0,False
+2021,Philippines,16,China,287517072.0,287517072.0,False
+2021,Philippines,17,China,241596553.0,241596553.0,False
+2021,Philippines,18,China,52723046.0,52723046.0,False
+2021,Philippines,19,China,60648405.0,60648405.0,False
+2021,Philippines,20,China,150559014.0,150559014.0,False
+2021,Philippines,21,China,219200428.0,219200428.0,False
+2021,Philippines,22,China,18224512.0,18224512.0,False
+2021,Philippines,23,China,60180603.0,60180603.0,False
+2021,Philippines,24,China,19862760.0,19862760.0,False
+2021,Rep. of Korea,1,China,6416920.0,6416920.0,False
+2021,Rep. of Korea,2,China,222893.0,222893.0,False
+2021,Rep. of Korea,3,China,1310953481.0,1310953481.0,False
+2021,Rep. of Korea,4,China,29440811.0,29440811.0,False
+2021,Rep. of Korea,5,China,41317941.0,41317941.0,False
+2021,Rep. of Korea,6,China,81945171.0,81945171.0,False
+2021,Rep. of Korea,7,China,604019516.0,604019516.0,False
+2021,Rep. of Korea,8,China,39817729.0,39817729.0,False
+2021,Rep. of Korea,9,China,46152296.0,46152296.0,False
+2021,Rep. of Korea,10,China,197917947.0,197917947.0,False
+2021,Rep. of Korea,11,China,47444880.0,47444880.0,False
+2021,Rep. of Korea,12,China,402868906.0,402868906.0,False
+2021,Rep. of Korea,13,China,98924527.0,98924527.0,False
+2021,Rep. of Korea,14,China,15677282.0,15677282.0,False
+2021,Rep. of Korea,15,China,101065067.0,101065067.0,False
+2021,Rep. of Korea,16,China,444955096.0,444955096.0,False
+2021,Rep. of Korea,17,China,100147422.0,100147422.0,False
+2021,Rep. of Korea,18,China,31531421.0,31531421.0,False
+2021,Rep. of Korea,19,China,192565395.0,192565395.0,False
+2021,Rep. of Korea,20,China,687510726.0,687510726.0,False
+2021,Rep. of Korea,21,China,250169777.0,250169777.0,False
+2021,Rep. of Korea,22,China,108218287.0,108218287.0,False
+2021,Rep. of Korea,23,China,375370378.0,375370378.0,False
+2021,Rep. of Korea,24,China,5884330.0,5884330.0,False
+2021,Singapore,1,China,681066.0,681066.0,False
+2021,Singapore,2,China,,2169846.5,True
+2021,Singapore,3,China,66826117.0,66826117.0,False
+2021,Singapore,4,China,15391878.0,15391878.0,False
+2021,Singapore,5,China,195877.0,195877.0,False
+2021,Singapore,6,China,14480496.0,14480496.0,False
+2021,Singapore,7,China,102035892.0,102035892.0,False
+2021,Singapore,8,China,97825345.0,97825345.0,False
+2021,Singapore,9,China,18796016.0,18796016.0,False
+2021,Singapore,10,China,540372.0,540372.0,False
+2021,Singapore,11,China,10604717.0,10604717.0,False
+2021,Singapore,12,China,37160949.0,37160949.0,False
+2021,Singapore,13,China,6836210.0,6836210.0,False
+2021,Singapore,14,China,3380058.0,3380058.0,False
+2021,Singapore,15,China,249967762.0,249967762.0,False
+2021,Singapore,16,China,192489019.0,192489019.0,False
+2021,Singapore,17,China,29457522.0,29457522.0,False
+2021,Singapore,18,China,4484873.0,4484873.0,False
+2021,Singapore,19,China,36385799.0,36385799.0,False
+2021,Singapore,20,China,51684639.0,51684639.0,False
+2021,Singapore,21,China,118400719.0,118400719.0,False
+2021,Singapore,22,China,80941871.0,80941871.0,False
+2021,Singapore,23,China,26935197.0,26935197.0,False
+2021,Singapore,24,China,9244286.0,9244286.0,False
+2021,Thailand,1,China,243318.0,243318.0,False
+2021,Thailand,2,China,319631.0,319631.0,False
+2021,Thailand,3,China,578074804.0,578074804.0,False
+2021,Thailand,4,China,18174020.0,18174020.0,False
+2021,Thailand,5,China,54873070.0,54873070.0,False
+2021,Thailand,6,China,21914983.0,21914983.0,False
+2021,Thailand,7,China,498950551.0,498950551.0,False
+2021,Thailand,8,China,740125315.0,740125315.0,False
+2021,Thailand,9,China,116684222.0,116684222.0,False
+2021,Thailand,10,China,1601865.0,1601865.0,False
+2021,Thailand,11,China,49603259.0,49603259.0,False
+2021,Thailand,12,China,80343088.0,80343088.0,False
+2021,Thailand,13,China,46309930.0,46309930.0,False
+2021,Thailand,14,China,3608577.0,3608577.0,False
+2021,Thailand,15,China,20907427.0,20907427.0,False
+2021,Thailand,16,China,932394520.0,932394520.0,False
+2021,Thailand,17,China,107185377.0,107185377.0,False
+2021,Thailand,18,China,15845180.0,15845180.0,False
+2021,Thailand,19,China,91729204.0,91729204.0,False
+2021,Thailand,20,China,440386023.0,440386023.0,False
+2021,Thailand,21,China,636558390.0,636558390.0,False
+2021,Thailand,22,China,17310713.0,17310713.0,False
+2021,Thailand,23,China,94736167.0,94736167.0,False
+2021,Thailand,24,China,2832780.0,2832780.0,False
+2021,Viet Nam,1,China,5010074.0,5010074.0,False
+2021,Viet Nam,2,China,338166.0,338166.0,False
+2021,Viet Nam,3,China,337143795.0,337143795.0,False
+2021,Viet Nam,4,China,38457.0,38457.0,False
+2021,Viet Nam,5,China,222827983.0,222827983.0,False
+2021,Viet Nam,6,China,24120359.0,24120359.0,False
+2021,Viet Nam,7,China,1416820163.0,1416820163.0,False
+2021,Viet Nam,8,China,1543428533.0,1543428533.0,False
+2021,Viet Nam,9,China,371422841.0,371422841.0,False
+2021,Viet Nam,10,China,18294519.0,18294519.0,False
+2021,Viet Nam,11,China,33870454.0,33870454.0,False
+2021,Viet Nam,12,China,166561135.0,166561135.0,False
+2021,Viet Nam,13,China,27389365.0,27389365.0,False
+2021,Viet Nam,14,China,10244757.0,10244757.0,False
+2021,Viet Nam,15,China,14882821.0,14882821.0,False
+2021,Viet Nam,16,China,89697321.0,89697321.0,False
+2021,Viet Nam,17,China,89993732.0,89993732.0,False
+2021,Viet Nam,18,China,4981895.0,4981895.0,False
+2021,Viet Nam,19,China,68177965.0,68177965.0,False
+2021,Viet Nam,20,China,412560872.0,412560872.0,False
+2021,Viet Nam,21,China,143657292.0,143657292.0,False
+2021,Viet Nam,22,China,29521333.0,29521333.0,False
+2021,Viet Nam,23,China,272350289.0,272350289.0,False
+2021,Viet Nam,24,China,66342652.0,66342652.0,False
+2022,Australia,1,China,,2003.0,True
+2022,Australia,2,China,,59433.5,True
+2022,Australia,3,China,112235106.0,112235106.0,False
+2022,Australia,4,China,16255723.0,16255723.0,False
+2022,Australia,5,China,2133973.0,2133973.0,False
+2022,Australia,6,China,18833381.0,18833381.0,False
+2022,Australia,7,China,83132979.0,83132979.0,False
+2022,Australia,8,China,50761524.0,50761524.0,False
+2022,Australia,9,China,15903182.0,15903182.0,False
+2022,Australia,10,China,1446461.0,1446461.0,False
+2022,Australia,11,China,56327159.0,56327159.0,False
+2022,Australia,12,China,27211737.0,27211737.0,False
+2022,Australia,13,China,47150941.0,47150941.0,False
+2022,Australia,14,China,5925341.0,5925341.0,False
+2022,Australia,15,China,42319761.0,42319761.0,False
+2022,Australia,16,China,130667404.0,130667404.0,False
+2022,Australia,17,China,89383795.0,89383795.0,False
+2022,Australia,18,China,17657950.0,17657950.0,False
+2022,Australia,19,China,88986147.0,88986147.0,False
+2022,Australia,20,China,167275759.0,167275759.0,False
+2022,Australia,21,China,155444150.0,155444150.0,False
+2022,Australia,22,China,63131185.0,63131185.0,False
+2022,Australia,23,China,40423528.0,40423528.0,False
+2022,Australia,24,China,192296207.0,192296207.0,False
+2022,Brunei Darussalam,1,China,400.0,400.0,False
+2022,Brunei Darussalam,2,China,,1363674.0,True
+2022,Brunei Darussalam,3,China,2953549.0,2953549.0,False
+2022,Brunei Darussalam,4,China,949955.0,949955.0,False
+2022,Brunei Darussalam,5,China,334.0,334.0,False
+2022,Brunei Darussalam,6,China,30213.0,30213.0,False
+2022,Brunei Darussalam,7,China,8624062.0,8624062.0,False
+2022,Brunei Darussalam,8,China,975098.0,975098.0,False
+2022,Brunei Darussalam,9,China,907214.0,907214.0,False
+2022,Brunei Darussalam,10,China,6503.0,6503.0,False
+2022,Brunei Darussalam,11,China,,279.0,True
+2022,Brunei Darussalam,12,China,65783.0,65783.0,False
+2022,Brunei Darussalam,13,China,23020.0,23020.0,False
+2022,Brunei Darussalam,14,China,59730.0,59730.0,False
+2022,Brunei Darussalam,15,China,229904.0,229904.0,False
+2022,Brunei Darussalam,16,China,3003845.0,3003845.0,False
+2022,Brunei Darussalam,17,China,339344.0,339344.0,False
+2022,Brunei Darussalam,18,China,4116.0,4116.0,False
+2022,Brunei Darussalam,19,China,500644.0,500644.0,False
+2022,Brunei Darussalam,20,China,2885383.0,2885383.0,False
+2022,Brunei Darussalam,21,China,784837.0,784837.0,False
+2022,Brunei Darussalam,22,China,58463.0,58463.0,False
+2022,Brunei Darussalam,23,China,1201583.0,1201583.0,False
+2022,Brunei Darussalam,24,China,,1085562.3043478262,True
+2022,Cambodia,1,China,6100.0,6100.0,False
+2022,Cambodia,2,China,24455968.0,24455968.0,False
+2022,Cambodia,3,China,3688169.0,3688169.0,False
+2022,Cambodia,4,China,1068359.0,1068359.0,False
+2022,Cambodia,5,China,30522900.0,30522900.0,False
+2022,Cambodia,6,China,471452.0,471452.0,False
+2022,Cambodia,7,China,4964574.0,4964574.0,False
+2022,Cambodia,8,China,10617577.0,10617577.0,False
+2022,Cambodia,9,China,1159638.0,1159638.0,False
+2022,Cambodia,10,China,,43314.0,True
+2022,Cambodia,11,China,14294983.0,14294983.0,False
+2022,Cambodia,12,China,173648.0,173648.0,False
+2022,Cambodia,13,China,2646968.0,2646968.0,False
+2022,Cambodia,14,China,6402.0,6402.0,False
+2022,Cambodia,15,China,686803.0,686803.0,False
+2022,Cambodia,16,China,52152312.0,52152312.0,False
+2022,Cambodia,17,China,3039999.0,3039999.0,False
+2022,Cambodia,18,China,1465917.0,1465917.0,False
+2022,Cambodia,19,China,7146176.0,7146176.0,False
+2022,Cambodia,20,China,11286732.0,11286732.0,False
+2022,Cambodia,21,China,9657139.0,9657139.0,False
+2022,Cambodia,22,China,16316538.0,16316538.0,False
+2022,Cambodia,23,China,12773023.0,12773023.0,False
+2022,Cambodia,24,China,1613896.0,1613896.0,False
+2022,Indonesia,1,China,177187.0,177187.0,False
+2022,Indonesia,2,China,,80998.0,True
+2022,Indonesia,3,China,205753097.0,205753097.0,False
+2022,Indonesia,4,China,1295515.0,1295515.0,False
+2022,Indonesia,5,China,55795584.0,55795584.0,False
+2022,Indonesia,6,China,2444644.0,2444644.0,False
+2022,Indonesia,7,China,472569398.0,472569398.0,False
+2022,Indonesia,8,China,556301885.0,556301885.0,False
+2022,Indonesia,9,China,28587541.0,28587541.0,False
+2022,Indonesia,10,China,1046174.0,1046174.0,False
+2022,Indonesia,11,China,53246446.0,53246446.0,False
+2022,Indonesia,12,China,21717616.0,21717616.0,False
+2022,Indonesia,13,China,49162492.0,49162492.0,False
+2022,Indonesia,14,China,2956951.0,2956951.0,False
+2022,Indonesia,15,China,64449903.0,64449903.0,False
+2022,Indonesia,16,China,52336979.0,52336979.0,False
+2022,Indonesia,17,China,242251903.0,242251903.0,False
+2022,Indonesia,18,China,15002652.0,15002652.0,False
+2022,Indonesia,19,China,46602699.0,46602699.0,False
+2022,Indonesia,20,China,194834657.0,194834657.0,False
+2022,Indonesia,21,China,214674879.0,214674879.0,False
+2022,Indonesia,22,China,8754728.0,8754728.0,False
+2022,Indonesia,23,China,186027815.0,186027815.0,False
+2022,Indonesia,24,China,208937808.0,208937808.0,False
+2022,Japan,1,China,2087747.0,2087747.0,False
+2022,Japan,2,China,4805794.0,4805794.0,False
+2022,Japan,3,China,1852025633.0,1852025633.0,False
+2022,Japan,4,China,91811110.0,91811110.0,False
+2022,Japan,5,China,193657173.0,193657173.0,False
+2022,Japan,6,China,118013678.0,118013678.0,False
+2022,Japan,7,China,1445034462.0,1445034462.0,False
+2022,Japan,8,China,127153467.0,127153467.0,False
+2022,Japan,9,China,178167659.0,178167659.0,False
+2022,Japan,10,China,79439157.0,79439157.0,False
+2022,Japan,11,China,51376749.0,51376749.0,False
+2022,Japan,12,China,339791220.0,339791220.0,False
+2022,Japan,13,China,228374033.0,228374033.0,False
+2022,Japan,14,China,23265451.0,23265451.0,False
+2022,Japan,15,China,56121042.0,56121042.0,False
+2022,Japan,16,China,2744069949.0,2744069949.0,False
+2022,Japan,17,China,34892698.0,34892698.0,False
+2022,Japan,18,China,21253058.0,21253058.0,False
+2022,Japan,19,China,203719410.0,203719410.0,False
+2022,Japan,20,China,1778637963.0,1778637963.0,False
+2022,Japan,21,China,250298610.0,250298610.0,False
+2022,Japan,22,China,42415483.0,42415483.0,False
+2022,Japan,23,China,532758304.0,532758304.0,False
+2022,Japan,24,China,53388024.0,53388024.0,False
+2022,Lao People's Dem. Rep.,1,China,,375.0,True
+2022,Lao People's Dem. Rep.,2,China,1053307.0,1053307.0,False
+2022,Lao People's Dem. Rep.,3,China,121100.0,121100.0,False
+2022,Lao People's Dem. Rep.,4,China,,31248.666666666668,True
+2022,Lao People's Dem. Rep.,5,China,44125.0,44125.0,False
+2022,Lao People's Dem. Rep.,6,China,135992.0,135992.0,False
+2022,Lao People's Dem. Rep.,7,China,5887923.0,5887923.0,False
+2022,Lao People's Dem. Rep.,8,China,1730229.0,1730229.0,False
+2022,Lao People's Dem. Rep.,9,China,5700522.0,5700522.0,False
+2022,Lao People's Dem. Rep.,10,China,100.0,100.0,False
+2022,Lao People's Dem. Rep.,11,China,13891142.0,13891142.0,False
+2022,Lao People's Dem. Rep.,12,China,22363.0,22363.0,False
+2022,Lao People's Dem. Rep.,13,China,257.0,257.0,False
+2022,Lao People's Dem. Rep.,14,China,240.0,240.0,False
+2022,Lao People's Dem. Rep.,15,China,6494.0,6494.0,False
+2022,Lao People's Dem. Rep.,16,China,140756.0,140756.0,False
+2022,Lao People's Dem. Rep.,17,China,687688.0,687688.0,False
+2022,Lao People's Dem. Rep.,18,China,26681.0,26681.0,False
+2022,Lao People's Dem. Rep.,19,China,816852.0,816852.0,False
+2022,Lao People's Dem. Rep.,20,China,12840845.0,12840845.0,False
+2022,Lao People's Dem. Rep.,21,China,569681.0,569681.0,False
+2022,Lao People's Dem. Rep.,22,China,10461407.0,10461407.0,False
+2022,Lao People's Dem. Rep.,23,China,36250.0,36250.0,False
+2022,Lao People's Dem. Rep.,24,China,1744862.0,1744862.0,False
+2022,Malaysia,1,China,180624.0,180624.0,False
+2022,Malaysia,2,China,57088557.0,57088557.0,False
+2022,Malaysia,3,China,284205662.0,284205662.0,False
+2022,Malaysia,4,China,6531661.0,6531661.0,False
+2022,Malaysia,5,China,9646671.0,9646671.0,False
+2022,Malaysia,6,China,7411165.0,7411165.0,False
+2022,Malaysia,7,China,708965235.0,708965235.0,False
+2022,Malaysia,8,China,214276947.0,214276947.0,False
+2022,Malaysia,9,China,441832911.0,441832911.0,False
+2022,Malaysia,10,China,277082.0,277082.0,False
+2022,Malaysia,11,China,23536890.0,23536890.0,False
+2022,Malaysia,12,China,79991312.0,79991312.0,False
+2022,Malaysia,13,China,148034564.0,148034564.0,False
+2022,Malaysia,14,China,9579933.0,9579933.0,False
+2022,Malaysia,15,China,226190699.0,226190699.0,False
+2022,Malaysia,16,China,1367484322.0,1367484322.0,False
+2022,Malaysia,17,China,130241320.0,130241320.0,False
+2022,Malaysia,18,China,19970994.0,19970994.0,False
+2022,Malaysia,19,China,91145634.0,91145634.0,False
+2022,Malaysia,20,China,522469589.0,522469589.0,False
+2022,Malaysia,21,China,430075206.0,430075206.0,False
+2022,Malaysia,22,China,47772313.0,47772313.0,False
+2022,Malaysia,23,China,239854514.0,239854514.0,False
+2022,Malaysia,24,China,285011432.0,285011432.0,False
+2022,Myanmar,1,China,300.0,300.0,False
+2022,Myanmar,2,China,502353.0,502353.0,False
+2022,Myanmar,3,China,115478.0,115478.0,False
+2022,Myanmar,4,China,1037249.0,1037249.0,False
+2022,Myanmar,5,China,40645205.0,40645205.0,False
+2022,Myanmar,6,China,4261242.0,4261242.0,False
+2022,Myanmar,7,China,58009341.0,58009341.0,False
+2022,Myanmar,8,China,23640423.0,23640423.0,False
+2022,Myanmar,9,China,4371108.0,4371108.0,False
+2022,Myanmar,10,China,201202.0,201202.0,False
+2022,Myanmar,11,China,34872554.0,34872554.0,False
+2022,Myanmar,12,China,12995598.0,12995598.0,False
+2022,Myanmar,13,China,2109943.0,2109943.0,False
+2022,Myanmar,14,China,29129.0,29129.0,False
+2022,Myanmar,15,China,2994753.0,2994753.0,False
+2022,Myanmar,16,China,13026706.0,13026706.0,False
+2022,Myanmar,17,China,8364335.0,8364335.0,False
+2022,Myanmar,18,China,519493.0,519493.0,False
+2022,Myanmar,19,China,15128477.0,15128477.0,False
+2022,Myanmar,20,China,61894655.0,61894655.0,False
+2022,Myanmar,21,China,110908262.0,110908262.0,False
+2022,Myanmar,22,China,65402788.0,65402788.0,False
+2022,Myanmar,23,China,12758293.0,12758293.0,False
+2022,Myanmar,24,China,1636053.0,1636053.0,False
+2022,New Zealand,1,China,120.0,120.0,False
+2022,New Zealand,2,China,92258.0,92258.0,False
+2022,New Zealand,3,China,27245467.0,27245467.0,False
+2022,New Zealand,4,China,1787798.0,1787798.0,False
+2022,New Zealand,5,China,223886.0,223886.0,False
+2022,New Zealand,6,China,1157064.0,1157064.0,False
+2022,New Zealand,7,China,20243521.0,20243521.0,False
+2022,New Zealand,8,China,10408101.0,10408101.0,False
+2022,New Zealand,9,China,2164451.0,2164451.0,False
+2022,New Zealand,10,China,476894.0,476894.0,False
+2022,New Zealand,11,China,4446014.0,4446014.0,False
+2022,New Zealand,12,China,10473514.0,10473514.0,False
+2022,New Zealand,13,China,9639601.0,9639601.0,False
+2022,New Zealand,14,China,2022605.0,2022605.0,False
+2022,New Zealand,15,China,10401222.0,10401222.0,False
+2022,New Zealand,16,China,25868418.0,25868418.0,False
+2022,New Zealand,17,China,21073559.0,21073559.0,False
+2022,New Zealand,18,China,9357305.0,9357305.0,False
+2022,New Zealand,19,China,21150843.0,21150843.0,False
+2022,New Zealand,20,China,26129088.0,26129088.0,False
+2022,New Zealand,21,China,43775275.0,43775275.0,False
+2022,New Zealand,22,China,2944341.0,2944341.0,False
+2022,New Zealand,23,China,6803465.0,6803465.0,False
+2022,New Zealand,24,China,69889116.0,69889116.0,False
+2022,Philippines,1,China,385610.0,385610.0,False
+2022,Philippines,2,China,1519846.0,1519846.0,False
+2022,Philippines,3,China,767645246.0,767645246.0,False
+2022,Philippines,4,China,6231143.0,6231143.0,False
+2022,Philippines,5,China,779642.0,779642.0,False
+2022,Philippines,6,China,10573458.0,10573458.0,False
+2022,Philippines,7,China,134408650.0,134408650.0,False
+2022,Philippines,8,China,310363507.0,310363507.0,False
+2022,Philippines,9,China,10898893.0,10898893.0,False
+2022,Philippines,10,China,27995002.0,27995002.0,False
+2022,Philippines,11,China,40626539.0,40626539.0,False
+2022,Philippines,12,China,20638992.0,20638992.0,False
+2022,Philippines,13,China,43983923.0,43983923.0,False
+2022,Philippines,14,China,1994363.0,1994363.0,False
+2022,Philippines,15,China,13049886.0,13049886.0,False
+2022,Philippines,16,China,260296223.0,260296223.0,False
+2022,Philippines,17,China,269308767.0,269308767.0,False
+2022,Philippines,18,China,40102156.0,40102156.0,False
+2022,Philippines,19,China,70189551.0,70189551.0,False
+2022,Philippines,20,China,217257036.0,217257036.0,False
+2022,Philippines,21,China,247065655.0,247065655.0,False
+2022,Philippines,22,China,33446186.0,33446186.0,False
+2022,Philippines,23,China,100531104.0,100531104.0,False
+2022,Philippines,24,China,84024255.0,84024255.0,False
+2022,Rep. of Korea,1,China,7934805.0,7934805.0,False
+2022,Rep. of Korea,2,China,142439.0,142439.0,False
+2022,Rep. of Korea,3,China,1353223190.0,1353223190.0,False
+2022,Rep. of Korea,4,China,20259267.0,20259267.0,False
+2022,Rep. of Korea,5,China,54456180.0,54456180.0,False
+2022,Rep. of Korea,6,China,75688519.0,75688519.0,False
+2022,Rep. of Korea,7,China,672243249.0,672243249.0,False
+2022,Rep. of Korea,8,China,44199641.0,44199641.0,False
+2022,Rep. of Korea,9,China,52251427.0,52251427.0,False
+2022,Rep. of Korea,10,China,190575508.0,190575508.0,False
+2022,Rep. of Korea,11,China,64943532.0,64943532.0,False
+2022,Rep. of Korea,12,China,441817808.0,441817808.0,False
+2022,Rep. of Korea,13,China,107983186.0,107983186.0,False
+2022,Rep. of Korea,14,China,25554152.0,25554152.0,False
+2022,Rep. of Korea,15,China,86717630.0,86717630.0,False
+2022,Rep. of Korea,16,China,527120952.0,527120952.0,False
+2022,Rep. of Korea,17,China,124836915.0,124836915.0,False
+2022,Rep. of Korea,18,China,41363453.0,41363453.0,False
+2022,Rep. of Korea,19,China,208600639.0,208600639.0,False
+2022,Rep. of Korea,20,China,728195066.0,728195066.0,False
+2022,Rep. of Korea,21,China,272885023.0,272885023.0,False
+2022,Rep. of Korea,22,China,138221160.0,138221160.0,False
+2022,Rep. of Korea,23,China,439784050.0,439784050.0,False
+2022,Rep. of Korea,24,China,438045692.0,438045692.0,False
+2022,Singapore,1,China,289383.0,289383.0,False
+2022,Singapore,2,China,79823.0,79823.0,False
+2022,Singapore,3,China,68311536.0,68311536.0,False
+2022,Singapore,4,China,17373991.0,17373991.0,False
+2022,Singapore,5,China,234633.0,234633.0,False
+2022,Singapore,6,China,15242054.0,15242054.0,False
+2022,Singapore,7,China,97805643.0,97805643.0,False
+2022,Singapore,8,China,87935565.0,87935565.0,False
+2022,Singapore,9,China,21907880.0,21907880.0,False
+2022,Singapore,10,China,487540.0,487540.0,False
+2022,Singapore,11,China,7807171.0,7807171.0,False
+2022,Singapore,12,China,43210006.0,43210006.0,False
+2022,Singapore,13,China,4957295.0,4957295.0,False
+2022,Singapore,14,China,4884022.0,4884022.0,False
+2022,Singapore,15,China,461528615.0,461528615.0,False
+2022,Singapore,16,China,240341124.0,240341124.0,False
+2022,Singapore,17,China,43342902.0,43342902.0,False
+2022,Singapore,18,China,10772917.0,10772917.0,False
+2022,Singapore,19,China,40437018.0,40437018.0,False
+2022,Singapore,20,China,74093495.0,74093495.0,False
+2022,Singapore,21,China,110698383.0,110698383.0,False
+2022,Singapore,22,China,53631189.0,53631189.0,False
+2022,Singapore,23,China,10657859.0,10657859.0,False
+2022,Singapore,24,China,8448641.0,8448641.0,False
+2022,Thailand,1,China,239316.0,239316.0,False
+2022,Thailand,2,China,334138.0,334138.0,False
+2022,Thailand,3,China,587486037.0,587486037.0,False
+2022,Thailand,4,China,8642859.0,8642859.0,False
+2022,Thailand,5,China,49284056.0,49284056.0,False
+2022,Thailand,6,China,19858059.0,19858059.0,False
+2022,Thailand,7,China,562661601.0,562661601.0,False
+2022,Thailand,8,China,694658161.0,694658161.0,False
+2022,Thailand,9,China,93350813.0,93350813.0,False
+2022,Thailand,10,China,457377.0,457377.0,False
+2022,Thailand,11,China,118040618.0,118040618.0,False
+2022,Thailand,12,China,79531231.0,79531231.0,False
+2022,Thailand,13,China,73182961.0,73182961.0,False
+2022,Thailand,14,China,12404120.0,12404120.0,False
+2022,Thailand,15,China,20774212.0,20774212.0,False
+2022,Thailand,16,China,1093953556.0,1093953556.0,False
+2022,Thailand,17,China,140137658.0,140137658.0,False
+2022,Thailand,18,China,23222972.0,23222972.0,False
+2022,Thailand,19,China,99844525.0,99844525.0,False
+2022,Thailand,20,China,555690654.0,555690654.0,False
+2022,Thailand,21,China,437822742.0,437822742.0,False
+2022,Thailand,22,China,30242697.0,30242697.0,False
+2022,Thailand,23,China,114129507.0,114129507.0,False
+2022,Thailand,24,China,5282551.0,5282551.0,False
+2022,Viet Nam,1,China,8610526.0,8610526.0,False
+2022,Viet Nam,2,China,1697161.0,1697161.0,False
+2022,Viet Nam,3,China,350543963.0,350543963.0,False
+2022,Viet Nam,4,China,578569.0,578569.0,False
+2022,Viet Nam,5,China,276454975.0,276454975.0,False
+2022,Viet Nam,6,China,64012251.0,64012251.0,False
+2022,Viet Nam,7,China,1368628025.0,1368628025.0,False
+2022,Viet Nam,8,China,1216490811.0,1216490811.0,False
+2022,Viet Nam,9,China,312821166.0,312821166.0,False
+2022,Viet Nam,10,China,16132905.0,16132905.0,False
+2022,Viet Nam,11,China,67015257.0,67015257.0,False
+2022,Viet Nam,12,China,228323856.0,228323856.0,False
+2022,Viet Nam,13,China,83796659.0,83796659.0,False
+2022,Viet Nam,14,China,3365214.0,3365214.0,False
+2022,Viet Nam,15,China,20053235.0,20053235.0,False
+2022,Viet Nam,16,China,152887172.0,152887172.0,False
+2022,Viet Nam,17,China,164330985.0,164330985.0,False
+2022,Viet Nam,18,China,8864415.0,8864415.0,False
+2022,Viet Nam,19,China,106909368.0,106909368.0,False
+2022,Viet Nam,20,China,423652297.0,423652297.0,False
+2022,Viet Nam,21,China,233442286.0,233442286.0,False
+2022,Viet Nam,22,China,41674657.0,41674657.0,False
+2022,Viet Nam,23,China,294484050.0,294484050.0,False
+2022,Viet Nam,24,China,37298531.0,37298531.0,False
+2023,Australia,1,China,2003.0,2003.0,False
+2023,Australia,2,China,4841.0,4841.0,False
+2023,Australia,3,China,93294054.0,93294054.0,False
+2023,Australia,4,China,15041631.0,15041631.0,False
+2023,Australia,5,China,1619949.0,1619949.0,False
+2023,Australia,6,China,14301584.0,14301584.0,False
+2023,Australia,7,China,84524192.0,84524192.0,False
+2023,Australia,8,China,54967641.0,54967641.0,False
+2023,Australia,9,China,11908675.0,11908675.0,False
+2023,Australia,10,China,396657.0,396657.0,False
+2023,Australia,11,China,29686164.0,29686164.0,False
+2023,Australia,12,China,27142022.0,27142022.0,False
+2023,Australia,13,China,42779069.0,42779069.0,False
+2023,Australia,14,China,6362184.0,6362184.0,False
+2023,Australia,15,China,42610207.0,42610207.0,False
+2023,Australia,16,China,106961909.0,106961909.0,False
+2023,Australia,17,China,105145866.0,105145866.0,False
+2023,Australia,18,China,11404707.0,11404707.0,False
+2023,Australia,19,China,92467271.0,92467271.0,False
+2023,Australia,20,China,197773097.0,197773097.0,False
+2023,Australia,21,China,140000491.0,140000491.0,False
+2023,Australia,22,China,83106446.0,83106446.0,False
+2023,Australia,23,China,38458346.0,38458346.0,False
+2023,Australia,24,China,290958179.0,290958179.0,False
+2023,Brunei Darussalam,1,China,500.0,500.0,False
+2023,Brunei Darussalam,2,China,,1363674.0,True
+2023,Brunei Darussalam,3,China,1559171.0,1559171.0,False
+2023,Brunei Darussalam,4,China,836419.0,836419.0,False
+2023,Brunei Darussalam,5,China,,334.0,True
+2023,Brunei Darussalam,6,China,192450.0,192450.0,False
+2023,Brunei Darussalam,7,China,8219981.0,8219981.0,False
+2023,Brunei Darussalam,8,China,665741.0,665741.0,False
+2023,Brunei Darussalam,9,China,1815007.0,1815007.0,False
+2023,Brunei Darussalam,10,China,99235.0,99235.0,False
+2023,Brunei Darussalam,11,China,,279.0,True
+2023,Brunei Darussalam,12,China,52539.0,52539.0,False
+2023,Brunei Darussalam,13,China,20777.0,20777.0,False
+2023,Brunei Darussalam,14,China,94509.0,94509.0,False
+2023,Brunei Darussalam,15,China,16091.0,16091.0,False
+2023,Brunei Darussalam,16,China,2852978.0,2852978.0,False
+2023,Brunei Darussalam,17,China,294069.0,294069.0,False
+2023,Brunei Darussalam,18,China,5.0,5.0,False
+2023,Brunei Darussalam,19,China,526450.0,526450.0,False
+2023,Brunei Darussalam,20,China,3402117.0,3402117.0,False
+2023,Brunei Darussalam,21,China,843361.0,843361.0,False
+2023,Brunei Darussalam,22,China,83952.0,83952.0,False
+2023,Brunei Darussalam,23,China,1138044.0,1138044.0,False
+2023,Brunei Darussalam,24,China,,1046855.7826086957,True
+2023,Cambodia,1,China,10950.0,10950.0,False
+2023,Cambodia,2,China,23791509.0,23791509.0,False
+2023,Cambodia,3,China,708969.0,708969.0,False
+2023,Cambodia,4,China,1079066.0,1079066.0,False
+2023,Cambodia,5,China,22359766.0,22359766.0,False
+2023,Cambodia,6,China,1241097.0,1241097.0,False
+2023,Cambodia,7,China,7115116.0,7115116.0,False
+2023,Cambodia,8,China,10620626.0,10620626.0,False
+2023,Cambodia,9,China,1098503.0,1098503.0,False
+2023,Cambodia,10,China,,43314.0,True
+2023,Cambodia,11,China,16584034.0,16584034.0,False
+2023,Cambodia,12,China,34987.0,34987.0,False
+2023,Cambodia,13,China,930773.0,930773.0,False
+2023,Cambodia,14,China,23022.0,23022.0,False
+2023,Cambodia,15,China,516202.0,516202.0,False
+2023,Cambodia,16,China,35884452.0,35884452.0,False
+2023,Cambodia,17,China,5325544.0,5325544.0,False
+2023,Cambodia,18,China,178836.0,178836.0,False
+2023,Cambodia,19,China,8169844.0,8169844.0,False
+2023,Cambodia,20,China,13112746.0,13112746.0,False
+2023,Cambodia,21,China,25839616.0,25839616.0,False
+2023,Cambodia,22,China,18078937.0,18078937.0,False
+2023,Cambodia,23,China,16613340.0,16613340.0,False
+2023,Cambodia,24,China,1631543.0,1631543.0,False
+2023,Indonesia,1,China,161960.0,161960.0,False
+2023,Indonesia,2,China,117600.0,117600.0,False
+2023,Indonesia,3,China,208872868.0,208872868.0,False
+2023,Indonesia,4,China,562581.0,562581.0,False
+2023,Indonesia,5,China,38058102.0,38058102.0,False
+2023,Indonesia,6,China,1866566.0,1866566.0,False
+2023,Indonesia,7,China,685738998.0,685738998.0,False
+2023,Indonesia,8,China,551790009.0,551790009.0,False
+2023,Indonesia,9,China,36510389.0,36510389.0,False
+2023,Indonesia,10,China,873986.0,873986.0,False
+2023,Indonesia,11,China,6239391.0,6239391.0,False
+2023,Indonesia,12,China,23916447.0,23916447.0,False
+2023,Indonesia,13,China,39326808.0,39326808.0,False
+2023,Indonesia,14,China,3710991.0,3710991.0,False
+2023,Indonesia,15,China,139925946.0,139925946.0,False
+2023,Indonesia,16,China,34147686.0,34147686.0,False
+2023,Indonesia,17,China,320518453.0,320518453.0,False
+2023,Indonesia,18,China,15849432.0,15849432.0,False
+2023,Indonesia,19,China,41989885.0,41989885.0,False
+2023,Indonesia,20,China,204601738.0,204601738.0,False
+2023,Indonesia,21,China,248383842.0,248383842.0,False
+2023,Indonesia,22,China,22156415.0,22156415.0,False
+2023,Indonesia,23,China,205180097.0,205180097.0,False
+2023,Indonesia,24,China,189534478.0,189534478.0,False
+2023,Japan,1,China,3480097.0,3480097.0,False
+2023,Japan,2,China,5639955.0,5639955.0,False
+2023,Japan,3,China,1644459943.0,1644459943.0,False
+2023,Japan,4,China,86732347.0,86732347.0,False
+2023,Japan,5,China,181212213.0,181212213.0,False
+2023,Japan,6,China,111261907.0,111261907.0,False
+2023,Japan,7,China,1378348405.0,1378348405.0,False
+2023,Japan,8,China,118602100.0,118602100.0,False
+2023,Japan,9,China,192716133.0,192716133.0,False
+2023,Japan,10,China,98666686.0,98666686.0,False
+2023,Japan,11,China,58097292.0,58097292.0,False
+2023,Japan,12,China,362513446.0,362513446.0,False
+2023,Japan,13,China,235934648.0,235934648.0,False
+2023,Japan,14,China,22422842.0,22422842.0,False
+2023,Japan,15,China,42737046.0,42737046.0,False
+2023,Japan,16,China,2425210224.0,2425210224.0,False
+2023,Japan,17,China,33491602.0,33491602.0,False
+2023,Japan,18,China,15244269.0,15244269.0,False
+2023,Japan,19,China,197635545.0,197635545.0,False
+2023,Japan,20,China,1758159939.0,1758159939.0,False
+2023,Japan,21,China,237795082.0,237795082.0,False
+2023,Japan,22,China,68431175.0,68431175.0,False
+2023,Japan,23,China,675663171.0,675663171.0,False
+2023,Japan,24,China,59021845.0,59021845.0,False
+2023,Lao People's Dem. Rep.,1,China,200.0,200.0,False
+2023,Lao People's Dem. Rep.,2,China,1957469.0,1957469.0,False
+2023,Lao People's Dem. Rep.,3,China,2930409.0,2930409.0,False
+2023,Lao People's Dem. Rep.,4,China,45467.0,45467.0,False
+2023,Lao People's Dem. Rep.,5,China,52625.0,52625.0,False
+2023,Lao People's Dem. Rep.,6,China,293684.0,293684.0,False
+2023,Lao People's Dem. Rep.,7,China,3851272.0,3851272.0,False
+2023,Lao People's Dem. Rep.,8,China,692874.0,692874.0,False
+2023,Lao People's Dem. Rep.,9,China,860556.0,860556.0,False
+2023,Lao People's Dem. Rep.,10,China,,9050.0,True
+2023,Lao People's Dem. Rep.,11,China,8947228.0,8947228.0,False
+2023,Lao People's Dem. Rep.,12,China,213335.0,213335.0,False
+2023,Lao People's Dem. Rep.,13,China,9168120.0,9168120.0,False
+2023,Lao People's Dem. Rep.,14,China,3915.0,3915.0,False
+2023,Lao People's Dem. Rep.,15,China,19098.0,19098.0,False
+2023,Lao People's Dem. Rep.,16,China,484102.0,484102.0,False
+2023,Lao People's Dem. Rep.,17,China,280660.0,280660.0,False
+2023,Lao People's Dem. Rep.,18,China,33991.0,33991.0,False
+2023,Lao People's Dem. Rep.,19,China,2538169.0,2538169.0,False
+2023,Lao People's Dem. Rep.,20,China,5443091.0,5443091.0,False
+2023,Lao People's Dem. Rep.,21,China,1143496.0,1143496.0,False
+2023,Lao People's Dem. Rep.,22,China,38167714.0,38167714.0,False
+2023,Lao People's Dem. Rep.,23,China,73030.0,73030.0,False
+2023,Lao People's Dem. Rep.,24,China,3237020.0,3237020.0,False
+2023,Malaysia,1,China,193519.0,193519.0,False
+2023,Malaysia,2,China,28362440.0,28362440.0,False
+2023,Malaysia,3,China,219494452.0,219494452.0,False
+2023,Malaysia,4,China,6403936.0,6403936.0,False
+2023,Malaysia,5,China,5940766.0,5940766.0,False
+2023,Malaysia,6,China,8147795.0,8147795.0,False
+2023,Malaysia,7,China,789238247.0,789238247.0,False
+2023,Malaysia,8,China,215083660.0,215083660.0,False
+2023,Malaysia,9,China,356514705.0,356514705.0,False
+2023,Malaysia,10,China,261613.0,261613.0,False
+2023,Malaysia,11,China,26097367.0,26097367.0,False
+2023,Malaysia,12,China,74835961.0,74835961.0,False
+2023,Malaysia,13,China,87454883.0,87454883.0,False
+2023,Malaysia,14,China,10019845.0,10019845.0,False
+2023,Malaysia,15,China,91026906.0,91026906.0,False
+2023,Malaysia,16,China,1327931301.0,1327931301.0,False
+2023,Malaysia,17,China,129575835.0,129575835.0,False
+2023,Malaysia,18,China,20213859.0,20213859.0,False
+2023,Malaysia,19,China,80099548.0,80099548.0,False
+2023,Malaysia,20,China,507960967.0,507960967.0,False
+2023,Malaysia,21,China,550390143.0,550390143.0,False
+2023,Malaysia,22,China,61332689.0,61332689.0,False
+2023,Malaysia,23,China,137938831.0,137938831.0,False
+2023,Malaysia,24,China,332160003.0,332160003.0,False
+2023,Myanmar,1,China,,400.0,True
+2023,Myanmar,2,China,897830.0,897830.0,False
+2023,Myanmar,3,China,205736.0,205736.0,False
+2023,Myanmar,4,China,868002.0,868002.0,False
+2023,Myanmar,5,China,30590008.0,30590008.0,False
+2023,Myanmar,6,China,2494699.0,2494699.0,False
+2023,Myanmar,7,China,10346779.0,10346779.0,False
+2023,Myanmar,8,China,45527764.0,45527764.0,False
+2023,Myanmar,9,China,2792226.0,2792226.0,False
+2023,Myanmar,10,China,99634.0,99634.0,False
+2023,Myanmar,11,China,40481067.0,40481067.0,False
+2023,Myanmar,12,China,11524228.0,11524228.0,False
+2023,Myanmar,13,China,9903732.0,9903732.0,False
+2023,Myanmar,14,China,1375.0,1375.0,False
+2023,Myanmar,15,China,2114990.0,2114990.0,False
+2023,Myanmar,16,China,20940804.0,20940804.0,False
+2023,Myanmar,17,China,8241991.0,8241991.0,False
+2023,Myanmar,18,China,1386570.0,1386570.0,False
+2023,Myanmar,19,China,27277663.0,27277663.0,False
+2023,Myanmar,20,China,4164962.0,4164962.0,False
+2023,Myanmar,21,China,98480341.0,98480341.0,False
+2023,Myanmar,22,China,247444159.0,247444159.0,False
+2023,Myanmar,23,China,12036310.0,12036310.0,False
+2023,Myanmar,24,China,11900044.0,11900044.0,False
+2023,New Zealand,1,China,9740.0,9740.0,False
+2023,New Zealand,2,China,111167.0,111167.0,False
+2023,New Zealand,3,China,21492270.0,21492270.0,False
+2023,New Zealand,4,China,2190766.0,2190766.0,False
+2023,New Zealand,5,China,80455.0,80455.0,False
+2023,New Zealand,6,China,1299877.0,1299877.0,False
+2023,New Zealand,7,China,27375865.0,27375865.0,False
+2023,New Zealand,8,China,9703445.0,9703445.0,False
+2023,New Zealand,9,China,937893.0,937893.0,False
+2023,New Zealand,10,China,100414.0,100414.0,False
+2023,New Zealand,11,China,6137095.0,6137095.0,False
+2023,New Zealand,12,China,5932946.0,5932946.0,False
+2023,New Zealand,13,China,11925313.0,11925313.0,False
+2023,New Zealand,14,China,1101411.0,1101411.0,False
+2023,New Zealand,15,China,12703095.0,12703095.0,False
+2023,New Zealand,16,China,22997198.0,22997198.0,False
+2023,New Zealand,17,China,24412480.0,24412480.0,False
+2023,New Zealand,18,China,7662451.0,7662451.0,False
+2023,New Zealand,19,China,22345088.0,22345088.0,False
+2023,New Zealand,20,China,32816987.0,32816987.0,False
+2023,New Zealand,21,China,44988453.0,44988453.0,False
+2023,New Zealand,22,China,13347166.0,13347166.0,False
+2023,New Zealand,23,China,5331338.0,5331338.0,False
+2023,New Zealand,24,China,90973687.0,90973687.0,False
+2023,Philippines,1,China,297238.0,297238.0,False
+2023,Philippines,2,China,851620.0,851620.0,False
+2023,Philippines,3,China,578603242.0,578603242.0,False
+2023,Philippines,4,China,5125380.0,5125380.0,False
+2023,Philippines,5,China,677619.0,677619.0,False
+2023,Philippines,6,China,10840986.0,10840986.0,False
+2023,Philippines,7,China,158252662.0,158252662.0,False
+2023,Philippines,8,China,326353472.0,326353472.0,False
+2023,Philippines,9,China,7985389.0,7985389.0,False
+2023,Philippines,10,China,39147838.0,39147838.0,False
+2023,Philippines,11,China,16662119.0,16662119.0,False
+2023,Philippines,12,China,12880845.0,12880845.0,False
+2023,Philippines,13,China,34350411.0,34350411.0,False
+2023,Philippines,14,China,3177387.0,3177387.0,False
+2023,Philippines,15,China,9104154.0,9104154.0,False
+2023,Philippines,16,China,185762178.0,185762178.0,False
+2023,Philippines,17,China,285978217.0,285978217.0,False
+2023,Philippines,18,China,31094052.0,31094052.0,False
+2023,Philippines,19,China,82483170.0,82483170.0,False
+2023,Philippines,20,China,265085761.0,265085761.0,False
+2023,Philippines,21,China,255714421.0,255714421.0,False
+2023,Philippines,22,China,64431869.0,64431869.0,False
+2023,Philippines,23,China,92486831.0,92486831.0,False
+2023,Philippines,24,China,197181951.0,197181951.0,False
+2023,Rep. of Korea,1,China,5584326.0,5584326.0,False
+2023,Rep. of Korea,2,China,36891.0,36891.0,False
+2023,Rep. of Korea,3,China,1215446791.0,1215446791.0,False
+2023,Rep. of Korea,4,China,12826361.0,12826361.0,False
+2023,Rep. of Korea,5,China,35955643.0,35955643.0,False
+2023,Rep. of Korea,6,China,73174723.0,73174723.0,False
+2023,Rep. of Korea,7,China,653227658.0,653227658.0,False
+2023,Rep. of Korea,8,China,44103156.0,44103156.0,False
+2023,Rep. of Korea,9,China,85273884.0,85273884.0,False
+2023,Rep. of Korea,10,China,125126754.0,125126754.0,False
+2023,Rep. of Korea,11,China,60544161.0,60544161.0,False
+2023,Rep. of Korea,12,China,377880431.0,377880431.0,False
+2023,Rep. of Korea,13,China,82666999.0,82666999.0,False
+2023,Rep. of Korea,14,China,29180269.0,29180269.0,False
+2023,Rep. of Korea,15,China,93225190.0,93225190.0,False
+2023,Rep. of Korea,16,China,590271610.0,590271610.0,False
+2023,Rep. of Korea,17,China,127733011.0,127733011.0,False
+2023,Rep. of Korea,18,China,28492023.0,28492023.0,False
+2023,Rep. of Korea,19,China,210538604.0,210538604.0,False
+2023,Rep. of Korea,20,China,706247040.0,706247040.0,False
+2023,Rep. of Korea,21,China,290053850.0,290053850.0,False
+2023,Rep. of Korea,22,China,128152159.0,128152159.0,False
+2023,Rep. of Korea,23,China,495094251.0,495094251.0,False
+2023,Rep. of Korea,24,China,622200688.0,622200688.0,False
+2023,Singapore,1,China,472437.0,472437.0,False
+2023,Singapore,2,China,,911736.5,True
+2023,Singapore,3,China,67844152.0,67844152.0,False
+2023,Singapore,4,China,17707899.0,17707899.0,False
+2023,Singapore,5,China,144597.0,144597.0,False
+2023,Singapore,6,China,13202248.0,13202248.0,False
+2023,Singapore,7,China,106576765.0,106576765.0,False
+2023,Singapore,8,China,91989922.0,91989922.0,False
+2023,Singapore,9,China,24230794.0,24230794.0,False
+2023,Singapore,10,China,139201.0,139201.0,False
+2023,Singapore,11,China,6380487.0,6380487.0,False
+2023,Singapore,12,China,35423036.0,35423036.0,False
+2023,Singapore,13,China,5255140.0,5255140.0,False
+2023,Singapore,14,China,4838825.0,4838825.0,False
+2023,Singapore,15,China,442021890.0,442021890.0,False
+2023,Singapore,16,China,220626183.0,220626183.0,False
+2023,Singapore,17,China,34624095.0,34624095.0,False
+2023,Singapore,18,China,11819168.0,11819168.0,False
+2023,Singapore,19,China,46936444.0,46936444.0,False
+2023,Singapore,20,China,95387936.0,95387936.0,False
+2023,Singapore,21,China,103679966.0,103679966.0,False
+2023,Singapore,22,China,56691384.0,56691384.0,False
+2023,Singapore,23,China,10170695.0,10170695.0,False
+2023,Singapore,24,China,10348855.0,10348855.0,False
+2023,Thailand,1,China,145150.0,145150.0,False
+2023,Thailand,2,China,205304.0,205304.0,False
+2023,Thailand,3,China,321915391.0,321915391.0,False
+2023,Thailand,4,China,4902437.0,4902437.0,False
+2023,Thailand,5,China,58262489.0,58262489.0,False
+2023,Thailand,6,China,24525036.0,24525036.0,False
+2023,Thailand,7,China,581678825.0,581678825.0,False
+2023,Thailand,8,China,626457897.0,626457897.0,False
+2023,Thailand,9,China,89195375.0,89195375.0,False
+2023,Thailand,10,China,663844.0,663844.0,False
+2023,Thailand,11,China,141527907.0,141527907.0,False
+2023,Thailand,12,China,86335189.0,86335189.0,False
+2023,Thailand,13,China,84316130.0,84316130.0,False
+2023,Thailand,14,China,15394437.0,15394437.0,False
+2023,Thailand,15,China,20505347.0,20505347.0,False
+2023,Thailand,16,China,1000636088.0,1000636088.0,False
+2023,Thailand,17,China,170024902.0,170024902.0,False
+2023,Thailand,18,China,23758644.0,23758644.0,False
+2023,Thailand,19,China,99699559.0,99699559.0,False
+2023,Thailand,20,China,538459631.0,538459631.0,False
+2023,Thailand,21,China,488274107.0,488274107.0,False
+2023,Thailand,22,China,29631984.0,29631984.0,False
+2023,Thailand,23,China,123207822.0,123207822.0,False
+2023,Thailand,24,China,54474673.0,54474673.0,False
+2023,Viet Nam,1,China,6490728.0,6490728.0,False
+2023,Viet Nam,2,China,1746192.0,1746192.0,False
+2023,Viet Nam,3,China,309749218.0,309749218.0,False
+2023,Viet Nam,4,China,191880.0,191880.0,False
+2023,Viet Nam,5,China,222204554.0,222204554.0,False
+2023,Viet Nam,6,China,33040267.0,33040267.0,False
+2023,Viet Nam,7,China,1399633028.0,1399633028.0,False
+2023,Viet Nam,8,China,1272225562.0,1272225562.0,False
+2023,Viet Nam,9,China,192512017.0,192512017.0,False
+2023,Viet Nam,10,China,22277902.0,22277902.0,False
+2023,Viet Nam,11,China,40531501.0,40531501.0,False
+2023,Viet Nam,12,China,207064176.0,207064176.0,False
+2023,Viet Nam,13,China,66542984.0,66542984.0,False
+2023,Viet Nam,14,China,2661085.0,2661085.0,False
+2023,Viet Nam,15,China,16709431.0,16709431.0,False
+2023,Viet Nam,16,China,147027572.0,147027572.0,False
+2023,Viet Nam,17,China,210601214.0,210601214.0,False
+2023,Viet Nam,18,China,8907007.0,8907007.0,False
+2023,Viet Nam,19,China,100629440.0,100629440.0,False
+2023,Viet Nam,20,China,306918414.0,306918414.0,False
+2023,Viet Nam,21,China,277113352.0,277113352.0,False
+2023,Viet Nam,22,China,46096986.0,46096986.0,False
+2023,Viet Nam,23,China,340024024.0,340024024.0,False
+2023,Viet Nam,24,China,49168154.0,49168154.0,False
+2024,Australia,1,China,,2003.0,True
+2024,Australia,2,China,7336.0,7336.0,False
+2024,Australia,3,China,104390196.0,104390196.0,False
+2024,Australia,4,China,14161566.0,14161566.0,False
+2024,Australia,5,China,1577770.0,1577770.0,False
+2024,Australia,6,China,13858593.0,13858593.0,False
+2024,Australia,7,China,98499588.0,98499588.0,False
+2024,Australia,8,China,61417479.0,61417479.0,False
+2024,Australia,9,China,15188353.0,15188353.0,False
+2024,Australia,10,China,354864.0,354864.0,False
+2024,Australia,11,China,29903257.0,29903257.0,False
+2024,Australia,12,China,27956415.0,27956415.0,False
+2024,Australia,13,China,44147487.0,44147487.0,False
+2024,Australia,14,China,9178622.0,9178622.0,False
+2024,Australia,15,China,113970231.0,113970231.0,False
+2024,Australia,16,China,105677504.0,105677504.0,False
+2024,Australia,17,China,125967255.0,125967255.0,False
+2024,Australia,18,China,15571747.0,15571747.0,False
+2024,Australia,19,China,112592139.0,112592139.0,False
+2024,Australia,20,China,231981324.0,231981324.0,False
+2024,Australia,21,China,149679996.0,149679996.0,False
+2024,Australia,22,China,89097772.0,89097772.0,False
+2024,Australia,23,China,47418703.0,47418703.0,False
+2024,Australia,24,China,17578703.0,17578703.0,False
+2024,Brunei Darussalam,1,China,400.0,400.0,False
+2024,Brunei Darussalam,2,China,,1363674.0,True
+2024,Brunei Darussalam,3,China,992456.0,992456.0,False
+2024,Brunei Darussalam,4,China,775300.0,775300.0,False
+2024,Brunei Darussalam,5,China,,334.0,True
+2024,Brunei Darussalam,6,China,262785.0,262785.0,False
+2024,Brunei Darussalam,7,China,8114096.0,8114096.0,False
+2024,Brunei Darussalam,8,China,1298944.0,1298944.0,False
+2024,Brunei Darussalam,9,China,1356001.0,1356001.0,False
+2024,Brunei Darussalam,10,China,97560.0,97560.0,False
+2024,Brunei Darussalam,11,China,,279.0,True
+2024,Brunei Darussalam,12,China,53770.0,53770.0,False
+2024,Brunei Darussalam,13,China,4741.0,4741.0,False
+2024,Brunei Darussalam,14,China,139244.0,139244.0,False
+2024,Brunei Darussalam,15,China,89935.0,89935.0,False
+2024,Brunei Darussalam,16,China,2170404.0,2170404.0,False
+2024,Brunei Darussalam,17,China,180701.0,180701.0,False
+2024,Brunei Darussalam,18,China,,5.0,True
+2024,Brunei Darussalam,19,China,748665.0,748665.0,False
+2024,Brunei Darussalam,20,China,2916130.0,2916130.0,False
+2024,Brunei Darussalam,21,China,752583.0,752583.0,False
+2024,Brunei Darussalam,22,China,389705.0,389705.0,False
+2024,Brunei Darussalam,23,China,1602588.0,1602588.0,False
+2024,Brunei Darussalam,24,China,,1013491.304347826,True
+2024,Cambodia,1,China,19120.0,19120.0,False
+2024,Cambodia,2,China,27971006.0,27971006.0,False
+2024,Cambodia,3,China,2481345.0,2481345.0,False
+2024,Cambodia,4,China,1655286.0,1655286.0,False
+2024,Cambodia,5,China,29501753.0,29501753.0,False
+2024,Cambodia,6,China,412830.0,412830.0,False
+2024,Cambodia,7,China,8810049.0,8810049.0,False
+2024,Cambodia,8,China,15027495.0,15027495.0,False
+2024,Cambodia,9,China,1973228.0,1973228.0,False
+2024,Cambodia,10,China,,43314.0,True
+2024,Cambodia,11,China,23847737.0,23847737.0,False
+2024,Cambodia,12,China,143558.0,143558.0,False
+2024,Cambodia,13,China,743654.0,743654.0,False
+2024,Cambodia,14,China,36329.0,36329.0,False
+2024,Cambodia,15,China,474859.0,474859.0,False
+2024,Cambodia,16,China,29495965.0,29495965.0,False
+2024,Cambodia,17,China,8796934.0,8796934.0,False
+2024,Cambodia,18,China,261143.0,261143.0,False
+2024,Cambodia,19,China,12589860.0,12589860.0,False
+2024,Cambodia,20,China,12608289.0,12608289.0,False
+2024,Cambodia,21,China,36423255.0,36423255.0,False
+2024,Cambodia,22,China,36162506.0,36162506.0,False
+2024,Cambodia,23,China,19359954.0,19359954.0,False
+2024,Cambodia,24,China,3567501.0,3567501.0,False
+2024,Indonesia,1,China,210186.0,210186.0,False
+2024,Indonesia,2,China,641403.0,641403.0,False
+2024,Indonesia,3,China,98610535.0,98610535.0,False
+2024,Indonesia,4,China,822675.0,822675.0,False
+2024,Indonesia,5,China,40551429.0,40551429.0,False
+2024,Indonesia,6,China,2047467.0,2047467.0,False
+2024,Indonesia,7,China,811765429.0,811765429.0,False
+2024,Indonesia,8,China,586971803.0,586971803.0,False
+2024,Indonesia,9,China,39831018.0,39831018.0,False
+2024,Indonesia,10,China,1090892.0,1090892.0,False
+2024,Indonesia,11,China,8468550.0,8468550.0,False
+2024,Indonesia,12,China,19868550.0,19868550.0,False
+2024,Indonesia,13,China,36694034.0,36694034.0,False
+2024,Indonesia,14,China,5149597.0,5149597.0,False
+2024,Indonesia,15,China,90319208.0,90319208.0,False
+2024,Indonesia,16,China,30405941.0,30405941.0,False
+2024,Indonesia,17,China,365658475.0,365658475.0,False
+2024,Indonesia,18,China,25368829.0,25368829.0,False
+2024,Indonesia,19,China,56646310.0,56646310.0,False
+2024,Indonesia,20,China,231672853.0,231672853.0,False
+2024,Indonesia,21,China,257277103.0,257277103.0,False
+2024,Indonesia,22,China,19546766.0,19546766.0,False
+2024,Indonesia,23,China,203934736.0,203934736.0,False
+2024,Indonesia,24,China,272782709.0,272782709.0,False
+2024,Japan,1,China,4669628.0,4669628.0,False
+2024,Japan,2,China,6287485.0,6287485.0,False
+2024,Japan,3,China,1717820029.0,1717820029.0,False
+2024,Japan,4,China,85480893.0,85480893.0,False
+2024,Japan,5,China,147528293.0,147528293.0,False
+2024,Japan,6,China,107781299.0,107781299.0,False
+2024,Japan,7,China,1438162289.0,1438162289.0,False
+2024,Japan,8,China,112439949.0,112439949.0,False
+2024,Japan,9,China,191477553.0,191477553.0,False
+2024,Japan,10,China,28246187.0,28246187.0,False
+2024,Japan,11,China,39377837.0,39377837.0,False
+2024,Japan,12,China,418195135.0,418195135.0,False
+2024,Japan,13,China,238766654.0,238766654.0,False
+2024,Japan,14,China,20990241.0,20990241.0,False
+2024,Japan,15,China,33308935.0,33308935.0,False
+2024,Japan,16,China,2452110293.0,2452110293.0,False
+2024,Japan,17,China,49598162.0,49598162.0,False
+2024,Japan,18,China,17323973.0,17323973.0,False
+2024,Japan,19,China,202108393.0,202108393.0,False
+2024,Japan,20,China,1723734416.0,1723734416.0,False
+2024,Japan,21,China,250825017.0,250825017.0,False
+2024,Japan,22,China,70673158.0,70673158.0,False
+2024,Japan,23,China,825285280.0,825285280.0,False
+2024,Japan,24,China,54778295.0,54778295.0,False
+2024,Lao People's Dem. Rep.,1,China,9140.0,9140.0,False
+2024,Lao People's Dem. Rep.,2,China,3320002.0,3320002.0,False
+2024,Lao People's Dem. Rep.,3,China,636812.0,636812.0,False
+2024,Lao People's Dem. Rep.,4,China,139007.0,139007.0,False
+2024,Lao People's Dem. Rep.,5,China,69459.0,69459.0,False
+2024,Lao People's Dem. Rep.,6,China,550069.0,550069.0,False
+2024,Lao People's Dem. Rep.,7,China,7686628.0,7686628.0,False
+2024,Lao People's Dem. Rep.,8,China,324058.0,324058.0,False
+2024,Lao People's Dem. Rep.,9,China,1124323.0,1124323.0,False
+2024,Lao People's Dem. Rep.,10,China,18000.0,18000.0,False
+2024,Lao People's Dem. Rep.,11,China,9409719.0,9409719.0,False
+2024,Lao People's Dem. Rep.,12,China,665349.0,665349.0,False
+2024,Lao People's Dem. Rep.,13,China,192500.0,192500.0,False
+2024,Lao People's Dem. Rep.,14,China,393090.0,393090.0,False
+2024,Lao People's Dem. Rep.,15,China,106092.0,106092.0,False
+2024,Lao People's Dem. Rep.,16,China,830698.0,830698.0,False
+2024,Lao People's Dem. Rep.,17,China,579829.0,579829.0,False
+2024,Lao People's Dem. Rep.,18,China,29745.0,29745.0,False
+2024,Lao People's Dem. Rep.,19,China,4306593.0,4306593.0,False
+2024,Lao People's Dem. Rep.,20,China,7202732.0,7202732.0,False
+2024,Lao People's Dem. Rep.,21,China,2768851.0,2768851.0,False
+2024,Lao People's Dem. Rep.,22,China,63673564.0,63673564.0,False
+2024,Lao People's Dem. Rep.,23,China,2617502.0,2617502.0,False
+2024,Lao People's Dem. Rep.,24,China,10505216.0,10505216.0,False
+2024,Malaysia,1,China,218318.0,218318.0,False
+2024,Malaysia,2,China,46713970.0,46713970.0,False
+2024,Malaysia,3,China,214010236.0,214010236.0,False
+2024,Malaysia,4,China,7030993.0,7030993.0,False
+2024,Malaysia,5,China,6618526.0,6618526.0,False
+2024,Malaysia,6,China,10218555.0,10218555.0,False
+2024,Malaysia,7,China,892937981.0,892937981.0,False
+2024,Malaysia,8,China,303236065.0,303236065.0,False
+2024,Malaysia,9,China,235580660.0,235580660.0,False
+2024,Malaysia,10,China,390228.0,390228.0,False
+2024,Malaysia,11,China,20086614.0,20086614.0,False
+2024,Malaysia,12,China,71541235.0,71541235.0,False
+2024,Malaysia,13,China,37734948.0,37734948.0,False
+2024,Malaysia,14,China,12488360.0,12488360.0,False
+2024,Malaysia,15,China,196266074.0,196266074.0,False
+2024,Malaysia,16,China,1278118968.0,1278118968.0,False
+2024,Malaysia,17,China,138898214.0,138898214.0,False
+2024,Malaysia,18,China,27492537.0,27492537.0,False
+2024,Malaysia,19,China,96276775.0,96276775.0,False
+2024,Malaysia,20,China,284984227.0,284984227.0,False
+2024,Malaysia,21,China,338096628.0,338096628.0,False
+2024,Malaysia,22,China,60209476.0,60209476.0,False
+2024,Malaysia,23,China,86899257.0,86899257.0,False
+2024,Malaysia,24,China,332035339.0,332035339.0,False
+2024,Myanmar,1,China,500.0,500.0,False
+2024,Myanmar,2,China,883820.0,883820.0,False
+2024,Myanmar,3,China,60234.0,60234.0,False
+2024,Myanmar,4,China,1122352.0,1122352.0,False
+2024,Myanmar,5,China,44862528.0,44862528.0,False
+2024,Myanmar,6,China,253536.0,253536.0,False
+2024,Myanmar,7,China,20573952.0,20573952.0,False
+2024,Myanmar,8,China,8733113.0,8733113.0,False
+2024,Myanmar,9,China,3633724.0,3633724.0,False
+2024,Myanmar,10,China,,99634.0,True
+2024,Myanmar,11,China,28921429.0,28921429.0,False
+2024,Myanmar,12,China,12261320.0,12261320.0,False
+2024,Myanmar,13,China,962432.0,962432.0,False
+2024,Myanmar,14,China,3247.0,3247.0,False
+2024,Myanmar,15,China,5431653.0,5431653.0,False
+2024,Myanmar,16,China,23006839.0,23006839.0,False
+2024,Myanmar,17,China,8468927.0,8468927.0,False
+2024,Myanmar,18,China,2610400.0,2610400.0,False
+2024,Myanmar,19,China,28039097.0,28039097.0,False
+2024,Myanmar,20,China,4683485.0,4683485.0,False
+2024,Myanmar,21,China,77054758.0,77054758.0,False
+2024,Myanmar,22,China,134647577.0,134647577.0,False
+2024,Myanmar,23,China,10010426.0,10010426.0,False
+2024,Myanmar,24,China,13911286.0,13911286.0,False
+2024,New Zealand,1,China,,9740.0,True
+2024,New Zealand,2,China,29850.0,29850.0,False
+2024,New Zealand,3,China,20029942.0,20029942.0,False
+2024,New Zealand,4,China,1644578.0,1644578.0,False
+2024,New Zealand,5,China,103876.0,103876.0,False
+2024,New Zealand,6,China,1222536.0,1222536.0,False
+2024,New Zealand,7,China,23830574.0,23830574.0,False
+2024,New Zealand,8,China,11371073.0,11371073.0,False
+2024,New Zealand,9,China,1557768.0,1557768.0,False
+2024,New Zealand,10,China,160883.0,160883.0,False
+2024,New Zealand,11,China,3734931.0,3734931.0,False
+2024,New Zealand,12,China,7021842.0,7021842.0,False
+2024,New Zealand,13,China,9521883.0,9521883.0,False
+2024,New Zealand,14,China,1295108.0,1295108.0,False
+2024,New Zealand,15,China,31916873.0,31916873.0,False
+2024,New Zealand,16,China,23011786.0,23011786.0,False
+2024,New Zealand,17,China,24706605.0,24706605.0,False
+2024,New Zealand,18,China,9251204.0,9251204.0,False
+2024,New Zealand,19,China,24627682.0,24627682.0,False
+2024,New Zealand,20,China,34825889.0,34825889.0,False
+2024,New Zealand,21,China,51031144.0,51031144.0,False
+2024,New Zealand,22,China,15824286.0,15824286.0,False
+2024,New Zealand,23,China,6415012.0,6415012.0,False
+2024,New Zealand,24,China,97861289.0,97861289.0,False
+2024,Philippines,1,China,151676.0,151676.0,False
+2024,Philippines,2,China,714935.0,714935.0,False
+2024,Philippines,3,China,421773532.0,421773532.0,False
+2024,Philippines,4,China,8759955.0,8759955.0,False
+2024,Philippines,5,China,1402682.0,1402682.0,False
+2024,Philippines,6,China,10151664.0,10151664.0,False
+2024,Philippines,7,China,198774711.0,198774711.0,False
+2024,Philippines,8,China,332891946.0,332891946.0,False
+2024,Philippines,9,China,17372075.0,17372075.0,False
+2024,Philippines,10,China,62500708.0,62500708.0,False
+2024,Philippines,11,China,22627523.0,22627523.0,False
+2024,Philippines,12,China,18047872.0,18047872.0,False
+2024,Philippines,13,China,30339431.0,30339431.0,False
+2024,Philippines,14,China,3389411.0,3389411.0,False
+2024,Philippines,15,China,8800467.0,8800467.0,False
+2024,Philippines,16,China,149701814.0,149701814.0,False
+2024,Philippines,17,China,304062059.0,304062059.0,False
+2024,Philippines,18,China,37287058.0,37287058.0,False
+2024,Philippines,19,China,92347227.0,92347227.0,False
+2024,Philippines,20,China,282032995.0,282032995.0,False
+2024,Philippines,21,China,256018718.0,256018718.0,False
+2024,Philippines,22,China,55763645.0,55763645.0,False
+2024,Philippines,23,China,130430465.0,130430465.0,False
+2024,Philippines,24,China,154703488.0,154703488.0,False
+2024,Rep. of Korea,1,China,5292204.0,5292204.0,False
+2024,Rep. of Korea,2,China,,36891.0,True
+2024,Rep. of Korea,3,China,1171168353.0,1171168353.0,False
+2024,Rep. of Korea,4,China,17143782.0,17143782.0,False
+2024,Rep. of Korea,5,China,31594646.0,31594646.0,False
+2024,Rep. of Korea,6,China,73482237.0,73482237.0,False
+2024,Rep. of Korea,7,China,633649499.0,633649499.0,False
+2024,Rep. of Korea,8,China,49944728.0,49944728.0,False
+2024,Rep. of Korea,9,China,81088360.0,81088360.0,False
+2024,Rep. of Korea,10,China,128603755.0,128603755.0,False
+2024,Rep. of Korea,11,China,56219281.0,56219281.0,False
+2024,Rep. of Korea,12,China,337545559.0,337545559.0,False
+2024,Rep. of Korea,13,China,74509298.0,74509298.0,False
+2024,Rep. of Korea,14,China,29795177.0,29795177.0,False
+2024,Rep. of Korea,15,China,103192992.0,103192992.0,False
+2024,Rep. of Korea,16,China,630705635.0,630705635.0,False
+2024,Rep. of Korea,17,China,185240256.0,185240256.0,False
+2024,Rep. of Korea,18,China,34946276.0,34946276.0,False
+2024,Rep. of Korea,19,China,256931524.0,256931524.0,False
+2024,Rep. of Korea,20,China,705270629.0,705270629.0,False
+2024,Rep. of Korea,21,China,321845674.0,321845674.0,False
+2024,Rep. of Korea,22,China,110056757.0,110056757.0,False
+2024,Rep. of Korea,23,China,370231467.0,370231467.0,False
+2024,Rep. of Korea,24,China,624038729.0,624038729.0,False
+2024,Singapore,1,China,830824.0,830824.0,False
+2024,Singapore,2,China,1743650.0,1743650.0,False
+2024,Singapore,3,China,61935606.0,61935606.0,False
+2024,Singapore,4,China,24346758.0,24346758.0,False
+2024,Singapore,5,China,247109.0,247109.0,False
+2024,Singapore,6,China,19616943.0,19616943.0,False
+2024,Singapore,7,China,120498078.0,120498078.0,False
+2024,Singapore,8,China,111234306.0,111234306.0,False
+2024,Singapore,9,China,20657694.0,20657694.0,False
+2024,Singapore,10,China,128636.0,128636.0,False
+2024,Singapore,11,China,5804491.0,5804491.0,False
+2024,Singapore,12,China,28529294.0,28529294.0,False
+2024,Singapore,13,China,8381377.0,8381377.0,False
+2024,Singapore,14,China,3714461.0,3714461.0,False
+2024,Singapore,15,China,625462627.0,625462627.0,False
+2024,Singapore,16,China,201799181.0,201799181.0,False
+2024,Singapore,17,China,37642019.0,37642019.0,False
+2024,Singapore,18,China,13812836.0,13812836.0,False
+2024,Singapore,19,China,48293034.0,48293034.0,False
+2024,Singapore,20,China,78837638.0,78837638.0,False
+2024,Singapore,21,China,114463539.0,114463539.0,False
+2024,Singapore,22,China,77994271.0,77994271.0,False
+2024,Singapore,23,China,14645886.0,14645886.0,False
+2024,Singapore,24,China,13832803.0,13832803.0,False
+2024,Thailand,1,China,363123.0,363123.0,False
+2024,Thailand,2,China,124614.0,124614.0,False
+2024,Thailand,3,China,321527795.0,321527795.0,False
+2024,Thailand,4,China,7142839.0,7142839.0,False
+2024,Thailand,5,China,65627993.0,65627993.0,False
+2024,Thailand,6,China,25380734.0,25380734.0,False
+2024,Thailand,7,China,588511823.0,588511823.0,False
+2024,Thailand,8,China,631675100.0,631675100.0,False
+2024,Thailand,9,China,81054992.0,81054992.0,False
+2024,Thailand,10,China,599225.0,599225.0,False
+2024,Thailand,11,China,123453185.0,123453185.0,False
+2024,Thailand,12,China,86025918.0,86025918.0,False
+2024,Thailand,13,China,63674998.0,63674998.0,False
+2024,Thailand,14,China,19923799.0,19923799.0,False
+2024,Thailand,15,China,26728198.0,26728198.0,False
+2024,Thailand,16,China,720088064.0,720088064.0,False
+2024,Thailand,17,China,199313314.0,199313314.0,False
+2024,Thailand,18,China,29115506.0,29115506.0,False
+2024,Thailand,19,China,108975926.0,108975926.0,False
+2024,Thailand,20,China,253847424.0,253847424.0,False
+2024,Thailand,21,China,250503222.0,250503222.0,False
+2024,Thailand,22,China,34923802.0,34923802.0,False
+2024,Thailand,23,China,101023638.0,101023638.0,False
+2024,Thailand,24,China,19738025.0,19738025.0,False
+2024,Viet Nam,1,China,5149101.0,5149101.0,False
+2024,Viet Nam,2,China,1754135.0,1754135.0,False
+2024,Viet Nam,3,China,354892214.0,354892214.0,False
+2024,Viet Nam,4,China,1364228.0,1364228.0,False
+2024,Viet Nam,5,China,268311413.0,268311413.0,False
+2024,Viet Nam,6,China,65135253.0,65135253.0,False
+2024,Viet Nam,7,China,1439845413.0,1439845413.0,False
+2024,Viet Nam,8,China,1475201029.0,1475201029.0,False
+2024,Viet Nam,9,China,153958181.0,153958181.0,False
+2024,Viet Nam,10,China,22672922.0,22672922.0,False
+2024,Viet Nam,11,China,45336159.0,45336159.0,False
+2024,Viet Nam,12,China,237377103.0,237377103.0,False
+2024,Viet Nam,13,China,33008555.0,33008555.0,False
+2024,Viet Nam,14,China,2921901.0,2921901.0,False
+2024,Viet Nam,15,China,23193003.0,23193003.0,False
+2024,Viet Nam,16,China,126493992.0,126493992.0,False
+2024,Viet Nam,17,China,229623080.0,229623080.0,False
+2024,Viet Nam,18,China,12997559.0,12997559.0,False
+2024,Viet Nam,19,China,134521762.0,134521762.0,False
+2024,Viet Nam,20,China,193316207.0,193316207.0,False
+2024,Viet Nam,21,China,184715698.0,184715698.0,False
+2024,Viet Nam,22,China,64119545.0,64119545.0,False
+2024,Viet Nam,23,China,423826628.0,423826628.0,False
+2024,Viet Nam,24,China,68007493.0,68007493.0,False
